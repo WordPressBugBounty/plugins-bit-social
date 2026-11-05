@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Thu Oct 29 2026 11:10:20 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Thu Nov 05 2026 11:23:47 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -44,7 +44,7 @@ msgid "Dev Version On"
 msgstr ""
 
 #: frontend/_plugin-commons/components/License.pro.tsx:117
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:67
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:64
 msgid "Version"
 msgstr ""
 
@@ -209,6 +209,7 @@ msgid "Review Now"
 msgstr ""
 
 #: frontend/_plugin-commons/components/SupportPage/Imporvement.tsx:31
+#: frontend/src/pages/Support/TelemetryConsent.tsx:14
 msgid "Improvement"
 msgstr ""
 
@@ -219,6 +220,8 @@ msgid ""
 msgstr ""
 
 #: frontend/_plugin-commons/components/SupportPage/Imporvement.tsx:43
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:70
+#: frontend/src/pages/Support/TelemetryConsent.tsx:28
 msgid "Privacy Policy"
 msgstr ""
 
@@ -235,7 +238,7 @@ msgstr ""
 msgid "Support"
 msgstr ""
 
-#: frontend/_plugin-commons/components/SupportPage/SupportPage.tsx:41
+#: frontend/_plugin-commons/components/SupportPage/SupportPage.tsx:43
 msgid "About"
 msgstr ""
 
@@ -920,7 +923,7 @@ msgstr ""
 #: frontend/src/pages/Layout/ui/Header/Header.tsx:14
 #: frontend/src/pages/root/DefaultDashboard.tsx:28
 #: frontend/src/pages/Schedules/internals/Accounts/Accounts.tsx:41
-#: frontend/src/pages/ShareNow/ShareBox.tsx:320
+#: frontend/src/pages/ShareNow/ShareBox.tsx:307
 msgid "Accounts"
 msgstr ""
 
@@ -1662,7 +1665,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:246
 #: frontend/src/pages/Schedules/internals/Settings.tsx:93
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:112
-#: frontend/src/pages/ShareNow/ShareBox.tsx:340
+#: frontend/src/pages/ShareNow/ShareBox.tsx:327
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:251
 msgid "Title"
 msgstr ""
@@ -2303,59 +2306,60 @@ msgstr ""
 msgid "Terms and conditions"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:68
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:77
 msgid "Skip"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:72
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:81
 msgid "Accept and Continue"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:62
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:59
 msgid "What's New?"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:88
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:85
 msgid "For More Details"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:95
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/Changelog.tsx:92
 msgid "Click Here"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:10
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:23
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:45
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:70
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:109
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:137
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:167
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:190
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:208
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:228
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:241
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:259
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:284
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:296
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:24
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:37
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:59
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:84
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:123
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:151
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:181
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:204
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:222
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:242
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:255
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:273
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:298
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:310
 msgid "Fixed"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:32
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:57
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:82
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:149
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:184
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:222
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:252
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:270
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:46
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:71
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:96
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:163
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:198
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:236
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:266
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:284
 msgid "Features"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:38
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:63
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:99
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:160
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:201
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:52
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:77
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:113
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:174
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
 msgid "Improvements"
 msgstr ""
 
@@ -3795,19 +3799,19 @@ msgstr ""
 msgid "Once only"
 msgstr ""
 
-#: frontend/src/pages/ShareNow/ShareBox.tsx:344
+#: frontend/src/pages/ShareNow/ShareBox.tsx:331
 msgid "Untitled Share Now"
 msgstr ""
 
-#: frontend/src/pages/ShareNow/ShareBox.tsx:364
+#: frontend/src/pages/ShareNow/ShareBox.tsx:351
 msgid "Something went wrong!"
 msgstr ""
 
-#: frontend/src/pages/ShareNow/ShareBox.tsx:389
+#: frontend/src/pages/ShareNow/ShareBox.tsx:376
 msgid "Edit Schedule"
 msgstr ""
 
-#: frontend/src/pages/ShareNow/ShareBox.tsx:389
+#: frontend/src/pages/ShareNow/ShareBox.tsx:376
 msgid "Setup Schedule"
 msgstr ""
 
@@ -4468,4 +4472,10 @@ msgstr ""
 
 #: frontend/src/pages/SocialTemplates/ui/TemplateSaveStatus.tsx:39
 msgid "Retry now"
+msgstr ""
+
+#: frontend/src/pages/Support/TelemetryConsent.tsx:21
+msgid ""
+"Send usage data to Bit Apps to help us improve the plugin. You can stop "
+"this at any time."
 msgstr ""

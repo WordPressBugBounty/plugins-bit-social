@@ -10,6 +10,7 @@ use BitApps\Social\HTTP\Services\Interfaces\SocialInterface;
 use BitApps\Social\HTTP\Services\Traits\LoggerTrait;
 use BitApps\Social\Model\Schedule;
 use BitApps\Social\Utils\Common;
+use BitApps\Social\Utils\DirectShareAttachments;
 use BitApps\Social\Utils\Hash;
 use Exception;
 
@@ -85,24 +86,11 @@ class PostPublishLinkedinService implements SocialInterface
         }
 
         if ($scheduleType === Schedule::scheduleType['DIRECT_SHARE']) {
-            $templateMedia = array_map(function ($item) {
-                return $item['url'];
-            }, $template->media);
+            $attachments = DirectShareAttachments::resolve($template);
 
             $post_data['content'] = $template->content ?? null;
-            $post_data['media'] = $templateMedia ?? null;
-            $post_data['link'] = $template->link ?? null;
-
-            $template->isFeaturedImage = false;
-            $template->isLinkCard = false;
-
-            if (!empty($templateMedia)) {
-                $template->isFeaturedImage = true;
-            }
-
-            if (empty($templateMedia) && !empty($template->link)) {
-                $template->isLinkCard = true;
-            }
+            $post_data['media'] = $attachments['media'];
+            $post_data['link'] = $attachments['link'];
         } else {
             $template->platform = 'linkedin';
             $post_data = $this->replacePostContent($postId, $template);
@@ -148,6 +136,11 @@ class PostPublishLinkedinService implements SocialInterface
 
             return $this->uploadVideoPost($access_token, $ownerUrn, $uploadVideoUrn, $post_content, $post_id);
         }
+
+        return [
+            'status'  => 0,
+            'message' => __('The post has no text, media, or link.', 'bit-social')
+        ];
     }
 
     public function textPublish($ownerUrn, $post_content, $access_token)

@@ -8,6 +8,7 @@ use BitApps\Social\HTTP\Controllers\AutoPostController;
 use BitApps\Social\HTTP\Controllers\ChangelogController;
 use BitApps\Social\HTTP\Controllers\CustomAppController;
 use BitApps\Social\HTTP\Controllers\LogController;
+use BitApps\Social\HTTP\Controllers\PluginImprovementController;
 use BitApps\Social\HTTP\Controllers\ProxyController;
 use BitApps\Social\HTTP\Controllers\RetryController;
 use BitApps\Social\HTTP\Controllers\ScheduleController;
@@ -16,6 +17,7 @@ use BitApps\Social\HTTP\Controllers\ShareNowController;
 use BitApps\Social\HTTP\Controllers\SocialTemplateController;
 use BitApps\Social\HTTP\Controllers\UserInfoController;
 use BitApps\Social\HTTP\Controllers\WpPostController;
+use BitApps\SocialPro\HTTP\Controllers\PluginImprovementController as ProPluginImprovementController;
 
 if (!defined('ABSPATH')) {
     exit;
@@ -82,5 +84,12 @@ Route::noAuth()->group(
 
         Route::get('all-settings', [SettingsController::class, 'getAllSettings']);
         Route::post('settings/update', [SettingsController::class, 'updateSettings']);
+
+        // The shared tracking hooks call this action name. Only an old Pro version
+        // still has its own route for it, and that route must answer for old Pro.
+        if (!class_exists(ProPluginImprovementController::class)) {
+            Route::get('pro_plugin-improvement', [PluginImprovementController::class, 'getData']);
+            Route::post('pro_plugin-improvement', [PluginImprovementController::class, 'createOrUpdate']);
+        }
     }
 )->middleware('nonce:admin');

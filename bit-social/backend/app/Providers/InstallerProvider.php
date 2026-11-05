@@ -5,7 +5,9 @@ namespace BitApps\Social\Providers;
 use BitApps\Social\Config;
 use BitApps\Social\Deps\BitApps\WPKit\Hooks\Hooks;
 use BitApps\Social\Deps\BitApps\WPKit\Installer;
+use BitApps\Social\Deps\BitApps\WPTelemetry\Telemetry\Telemetry;
 use BitApps\Social\Model\Schedule;
+use BitApps\Social\Utils\TelemetryOptionMigration;
 
 class InstallerProvider
 {
@@ -80,7 +82,19 @@ class InstallerProvider
 
     public static function registerUninstaller($networkWide)
     {
+        self::deleteTelemetryData();
+
         Hooks::doAction(self::$_uninstallHook, $networkWide);
+    }
+
+    /**
+     * Remove the telemetry options and the weekly event. DEV mode does not
+     * start telemetry, but this data must still go when the plugin is deleted.
+     */
+    public static function deleteTelemetryData()
+    {
+        Telemetry::report()->deleteData(Config::VAR_PREFIX);
+        delete_option(Config::withPrefix(TelemetryOptionMigration::DONE_OPTION));
     }
 
     public static function migration()

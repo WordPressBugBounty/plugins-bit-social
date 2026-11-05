@@ -3,9 +3,9 @@
 Contributors: bitpressadmin
 Tags: auto post, cross posting, auto share, social media automation, social media scheduler
 Requires at least: 5.1
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.20.2
+Stable tag: 1.21.0
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -311,6 +311,15 @@ Bit Social provides a complete **Social Media Auto Poster and Scheduler for Word
 * **[Terms of Service](https://bitapps.pro/terms-of-service/)**
 * **[Privacy Policy](https://bitapps.pro/privacy-policy/)**
 
+**BitApps Telemetry** (`wp-api.bitapps.pro`)
+
+* **What it does**: Collects usage data to help us improve the plugin.
+* **What data is sent**: Site name and URL, the admin email and name, server and WordPress details, the active theme, the number of users and active plugins, the plugin version, the platform, type and status of each connected social account, and the number of active accounts, published posts, active schedules and Share Now items. If Bit Social Pro is active, it also sends the Pro version, license status and expiry date, AI prompt types and models, and connected AI platforms. It does not send the license key.
+* **When data is sent**: Only after an administrator opts in. The plugin then sends a report at opt-in and one time each week. To opt out, go to the Bit Social Support page and clear the checkbox. If you deactivate the plugin and send the survey, it sends your site URL, site language and answer.
+* **Why is it required**: This service is optional. The plugin works without it.
+* **[Terms of Service](https://bitapps.pro/terms-of-service/)**
+* **[Privacy Policy](https://bitapps.pro/privacy-policy/)**
+
 ### Why Is My Post Not Publishing Properly?
 
 When publishing your WordPress posts to social media platforms with Bit Social, various issues can cause failures. Understanding these problems can help you fix them. This section explains common reasons why publishing WordPress posts might fail and offers solutions to ensure your content is shared successfully.
@@ -368,6 +377,13 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.21.0 (November 5, 2026) =
+* Fixed:
+   * X: Media uploads now use the X API v2, so X no longer rejects files as unrecognized.
+   * X: Premium accounts can now publish long posts.
+   * Share Now: Posts now use the link or media only when its checkbox is on, so a hidden link no longer removes the selected images on Facebook.
+   * Share Now: Google Business Profile now obeys the Media checkbox.
 
 = v1.20.2 (October 29, 2026) =
 * Fixed:

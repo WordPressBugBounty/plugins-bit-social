@@ -11,12 +11,17 @@ namespace BitApps\Social;
 use BitApps\Social\Deps\BitApps\WPKit\Hooks\Hooks;
 use BitApps\Social\Deps\BitApps\WPKit\Http\RequestType;
 use BitApps\Social\Deps\BitApps\WPKit\Migration\MigrationHelper;
+use BitApps\Social\Deps\BitApps\WPTelemetry\Telemetry\Telemetry;
+use BitApps\Social\Deps\BitApps\WPTelemetry\Telemetry\TelemetryConfig;
 use BitApps\Social\HTTP\Middleware\NonceCheckerMiddleware;
 use BitApps\Social\HTTP\Services\Schedule\CustomSchedule;
 use BitApps\Social\Model\Schedule;
 use BitApps\Social\Providers\HookProvider;
 use BitApps\Social\Providers\InstallerProvider;
 use BitApps\Social\Utils\LogRunBackfill;
+use BitApps\Social\Utils\OldProTelemetry;
+use BitApps\Social\Utils\TelemetryData;
+use BitApps\Social\Utils\TelemetryOptionMigration;
 use BitApps\Social\Views\Layout;
 use BitApps\Social\Views\PluginPageActions;
 use BitApps\SocialPro\Config as ProConfig;
@@ -66,6 +71,36 @@ final class Plugin
 
         Hooks::addAction('plugins_loaded', [$this, 'loaded']);
         Hooks::addAction('plugins_loaded', [$this, 'customScheduleInit'], self::SCHEDULE_MAINTENANCE_PRIORITY);
+
+        // The constructor runs early enough for the library to get the activation hook.
+        $this->initTelemetry();
+    }
+
+    /**
+     * Start telemetry for Free and Pro sites. The library sends nothing until
+     * an admin opts in. Pro only adds its data to this report, through filters.
+     */
+    public function initTelemetry()
+    {
+        if (Config::getEnv('DEV') || OldProTelemetry::isActive()) {
+            return;
+        }
+
+        TelemetryConfig::setSlug(Config::SLUG);
+        TelemetryConfig::setTitle(Config::TITLE);
+        TelemetryConfig::setVersion(Config::VERSION);
+        TelemetryConfig::setPrefix(Config::VAR_PREFIX);
+        TelemetryConfig::setServerBaseUrl(Config::TELEMETRY_SERVER_BASE_URL);
+        TelemetryConfig::setTermsUrl(Config::TELEMETRY_TERMS_URL);
+        TelemetryConfig::setPolicyUrl(Config::TELEMETRY_POLICY_URL);
+
+        Hooks::addFilter(Config::withPrefix('telemetry_additional_data'), [TelemetryData::class, 'additionalData']);
+        Hooks::addFilter(Config::withPrefix('telemetry_data_we_collect'), [TelemetryData::class, 'dataWeCollect']);
+
+        Telemetry::report()->init();
+        Telemetry::feedback()->init();
+
+        TelemetryOptionMigration::run();
     }
 
     public function registerInstaller()

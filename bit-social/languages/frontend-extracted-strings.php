@@ -1811,6 +1811,8 @@ You can add images, links, #hashtags and emojis 😎', 'bit-social'),
 
     'Save failed, retrying…' => __('Save failed, retrying…', 'bit-social'),
 
-    'Retry now' => __('Retry now', 'bit-social')
+    'Retry now' => __('Retry now', 'bit-social'),
+
+    'Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time.' => __('Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time.', 'bit-social')
 ];
 /* THIS IS THE END OF THE GENERATED FILE */

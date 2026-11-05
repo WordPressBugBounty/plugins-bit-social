@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
+class ComposerStaticInite326cefdbf3ed9b619b158780bb37202
 {
     public static $prefixLengthsPsr4 = array (
         'T' =>
@@ -15,6 +15,7 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
         'B' =>
         array (
             'BitApps\\WPValidator\\' => 20,
+            'BitApps\\WPTelemetry\\' => 20,
             'BitApps\\WPKit\\' => 14,
             'BitApps\\WPDatabase\\' => 19,
             'BitApps\\Social\\' => 15,
@@ -33,6 +34,10 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
         'BitApps\\WPValidator\\' =>
         array (
             0 => __DIR__ . '/..' . '/bitapps/wp-validator/src',
+        ),
+        'BitApps\\WPTelemetry\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/bitapps/wp-telemetry/src',
         ),
         'BitApps\\WPKit\\' =>
         array (
@@ -82,6 +87,11 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
         'BitApps\\Social\\Deps\\BitApps\\WPKit\\Shortcode\\Shortcode' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Shortcode/Shortcode.php',
         'BitApps\\Social\\Deps\\BitApps\\WPKit\\Shortcode\\ShortcodeWrapper' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Shortcode/ShortcodeWrapper.php',
         'BitApps\\Social\\Deps\\BitApps\\WPKit\\Utils\\Capabilities' => __DIR__ . '/..' . '/bitapps/wp-kit/src/Utils/Capabilities.php',
+        'BitApps\\Social\\Deps\\BitApps\\WPTelemetry\\Telemetry\\Feedback\\Feedback' => __DIR__ . '/..' . '/bitapps/wp-telemetry/src/Telemetry/Feedback/Feedback.php',
+        'BitApps\\Social\\Deps\\BitApps\\WPTelemetry\\Telemetry\\Report\\Report' => __DIR__ . '/..' . '/bitapps/wp-telemetry/src/Telemetry/Report/Report.php',
+        'BitApps\\Social\\Deps\\BitApps\\WPTelemetry\\Telemetry\\Report\\ReportInfo' => __DIR__ . '/..' . '/bitapps/wp-telemetry/src/Telemetry/Report/ReportInfo.php',
+        'BitApps\\Social\\Deps\\BitApps\\WPTelemetry\\Telemetry\\Telemetry' => __DIR__ . '/..' . '/bitapps/wp-telemetry/src/Telemetry/Telemetry.php',
+        'BitApps\\Social\\Deps\\BitApps\\WPTelemetry\\Telemetry\\TelemetryConfig' => __DIR__ . '/..' . '/bitapps/wp-telemetry/src/Telemetry/TelemetryConfig.php',
         'BitApps\\Social\\Deps\\BitApps\\WPValidator\\ErrorBag' => __DIR__ . '/..' . '/bitapps/wp-validator/src/ErrorBag.php',
         'BitApps\\Social\\Deps\\BitApps\\WPValidator\\Exception\\InvalidArgumentException' => __DIR__ . '/..' . '/bitapps/wp-validator/src/Exception/InvalidArgumentException.php',
         'BitApps\\Social\\Deps\\BitApps\\WPValidator\\Exception\\MethodNotFoundException' => __DIR__ . '/..' . '/bitapps/wp-validator/src/Exception/MethodNotFoundException.php',
@@ -129,6 +139,7 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
         'BitApps\\Social\\HTTP\\Controllers\\CustomAppController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/CustomAppController.php',
         'BitApps\\Social\\HTTP\\Controllers\\DebugLogController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/DebugLogController.php',
         'BitApps\\Social\\HTTP\\Controllers\\LogController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/LogController.php',
+        'BitApps\\Social\\HTTP\\Controllers\\PluginImprovementController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/PluginImprovementController.php',
         'BitApps\\Social\\HTTP\\Controllers\\ProxyController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/ProxyController.php',
         'BitApps\\Social\\HTTP\\Controllers\\RedirectController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/RedirectController.php',
         'BitApps\\Social\\HTTP\\Controllers\\RetryController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/RetryController.php',
@@ -176,14 +187,18 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
         'BitApps\\Social\\Utils\\Common' => __DIR__ . '/../..' . '/backend/app/Utils/Common.php',
         'BitApps\\Social\\Utils\\ConnectError' => __DIR__ . '/../..' . '/backend/app/Utils/ConnectError.php',
         'BitApps\\Social\\Utils\\Creator' => __DIR__ . '/../..' . '/backend/app/Utils/Creator.php',
+        'BitApps\\Social\\Utils\\DirectShareAttachments' => __DIR__ . '/../..' . '/backend/app/Utils/DirectShareAttachments.php',
         'BitApps\\Social\\Utils\\Hash' => __DIR__ . '/../..' . '/backend/app/Utils/Hash.php',
         'BitApps\\Social\\Utils\\LogRun' => __DIR__ . '/../..' . '/backend/app/Utils/LogRun.php',
         'BitApps\\Social\\Utils\\LogRunBackfill' => __DIR__ . '/../..' . '/backend/app/Utils/LogRunBackfill.php',
         'BitApps\\Social\\Utils\\MetaGraph' => __DIR__ . '/../..' . '/backend/app/Utils/MetaGraph.php',
+        'BitApps\\Social\\Utils\\OldProTelemetry' => __DIR__ . '/../..' . '/backend/app/Utils/OldProTelemetry.php',
         'BitApps\\Social\\Utils\\PostInfo' => __DIR__ . '/../..' . '/backend/app/Utils/PostInfo.php',
         'BitApps\\Social\\Utils\\PublishLock' => __DIR__ . '/../..' . '/backend/app/Utils/PublishLock.php',
         'BitApps\\Social\\Utils\\ScheduleSummary' => __DIR__ . '/../..' . '/backend/app/Utils/ScheduleSummary.php',
         'BitApps\\Social\\Utils\\SmartTag' => __DIR__ . '/../..' . '/backend/app/Utils/SmartTag.php',
+        'BitApps\\Social\\Utils\\TelemetryData' => __DIR__ . '/../..' . '/backend/app/Utils/TelemetryData.php',
+        'BitApps\\Social\\Utils\\TelemetryOptionMigration' => __DIR__ . '/../..' . '/backend/app/Utils/TelemetryOptionMigration.php',
         'BitApps\\Social\\Utils\\WpPost' => __DIR__ . '/../..' . '/backend/app/Utils/WpPost.php',
         'BitApps\\Social\\Views\\Body' => __DIR__ . '/../..' . '/backend/app/Views/Body.php',
         'BitApps\\Social\\Views\\Head' => __DIR__ . '/../..' . '/backend/app/Views/Head.php',
@@ -216,9 +231,9 @@ class ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc5ea52338d1ef71c74154e1c11a5628c::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInite326cefdbf3ed9b619b158780bb37202::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInite326cefdbf3ed9b619b158780bb37202::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInite326cefdbf3ed9b619b158780bb37202::$classMap;
 
         }, null, ClassLoader::class);
     }

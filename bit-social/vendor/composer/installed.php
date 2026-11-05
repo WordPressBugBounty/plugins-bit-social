@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'bitapps/social',
-        'pretty_version' => '1.20.2',
-        'version' => '1.20.2.0',
-        'reference' => 'b731dcd4b8d24ea9ee2c3a418f5d69211aa7e639',
+        'pretty_version' => '1.21.0',
+        'version' => '1.21.0.0',
+        'reference' => '39af5a7d852df59fc3a4f88e5a470212117101aa',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'bitapps/social' => array(
-            'pretty_version' => '1.20.2',
-            'version' => '1.20.2.0',
-            'reference' => 'b731dcd4b8d24ea9ee2c3a418f5d69211aa7e639',
+            'pretty_version' => '1.21.0',
+            'version' => '1.21.0.0',
+            'reference' => '39af5a7d852df59fc3a4f88e5a470212117101aa',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -34,6 +34,15 @@
             'reference' => '93e3fc62eb34e44394be87bbee8480e196275d75',
             'type' => 'library',
             'install_path' => __DIR__ . '/../bitapps/wp-kit',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'bitapps/wp-telemetry' => array(
+            'pretty_version' => 'v2.1.0',
+            'version' => '2.1.0.0',
+            'reference' => '7d2595e66b6ee9d82282c15446acaed2156b8fd3',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../bitapps/wp-telemetry',
             'aliases' => array(),
             'dev_requirement' => false,
         ),

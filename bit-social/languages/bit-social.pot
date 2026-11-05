@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bit Social 1.20.2\n"
+"Project-Id-Version: Bit Social 1.21.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bit-social\n"
 "Last-Translator: Bit Apps <developer@bitapps.pro>\n"
 "Language-Team: Bit Apps <support@bitapps.pro>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-29T11:10:20+00:00\n"
+"POT-Creation-Date: 2026-11-05T11:23:47+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -59,6 +59,10 @@ msgstr ""
 msgid "You are not permitted to manage custom apps."
 msgstr ""
 
+#: backend/app/HTTP/Controllers/PluginImprovementController.php:28
+msgid "Telemetry is off in development mode."
+msgstr ""
+
 #: backend/app/HTTP/Services/AutoPost/AutoPostRuleService.php:67
 #: languages/frontend-extracted-strings.php:939
 msgid "Auto post"
@@ -70,12 +74,16 @@ msgstr ""
 msgid "Every %1$s %2$s (Bit Social)"
 msgstr ""
 
-#: backend/app/HTTP/Services/Social/FacebookService/PostPublishFacebookService.php:108
+#: backend/app/HTTP/Services/Social/FacebookService/PostPublishFacebookService.php:97
 msgid "Facebook does not accept the access token. Connect Facebook again and select this account."
 msgstr ""
 
 #: backend/app/HTTP/Services/Social/LinkedinService/LinkedinRefreshTokenService.php:75
 msgid "LinkedIn could not renew the access token."
+msgstr ""
+
+#: backend/app/HTTP/Services/Social/LinkedinService/PostPublishLinkedinService.php:142
+msgid "The post has no text, media, or link."
 msgstr ""
 
 #: backend/app/Utils/Common.php:46
@@ -91,6 +99,18 @@ msgstr ""
 
 #: backend/app/Utils/ScheduleSummary.php:279
 msgid "(no title)"
+msgstr ""
+
+#: backend/app/Utils/TelemetryData.php:55
+msgid "The platform, type and status of each connected social account"
+msgstr ""
+
+#: backend/app/Utils/TelemetryData.php:56
+msgid "The number of active accounts, published posts, active schedules and Share Now items"
+msgstr ""
+
+#: backend/app/Utils/TelemetryData.php:57
+msgid "If Bit Social Pro is active: the Pro version, license status and expiry date, AI prompt types and models, and connected AI platforms"
 msgstr ""
 
 #: backend/app/Views/PluginPageActions.php:19
@@ -3754,6 +3774,10 @@ msgstr ""
 msgid "Retry now"
 msgstr ""
 
+#: languages/frontend-extracted-strings.php:1816
+msgid "Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time."
+msgstr ""
+
 #: pro/backend/app/HTTP/Controllers/AccountPermissionController.php:23
 #: pro/backend/app/HTTP/Controllers/AccountPermissionController.php:49
 #: pro/backend/app/HTTP/Controllers/RoleAccessController.php:20
@@ -3992,7 +4016,7 @@ msgstr ""
 msgid "Tumblr could not renew the access token."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Social/TwitterService/PostPublishTwitterService.php:110
+#: pro/backend/app/HTTP/Services/Social/TwitterService/PostPublishTwitterService.php:116
 msgid "X (Twitter) could not renew the access token."
 msgstr ""
 
