@@ -69,7 +69,9 @@ class CustomAppController
                 'appSecret'   => $validatedData->appSecret,
                 'redirectUri' => $validatedData->redirectUri,
                 'icon_url'    => $appInfo->icon_url ?? null,
-                'apiVersion'  => $apiVersion
+                'apiVersion'  => $apiVersion,
+                // Mastodon only: the server that the app belongs to.
+                'serverUrl'   => isset($validatedData->serverUrl) ? $validatedData->serverUrl : null,
             ])),
             'status' => 1,
         ];
@@ -129,7 +131,8 @@ class CustomAppController
             'appSecret'   => $credentialsData->appSecret,
             'redirectUri' => $credentialsData->redirectUri,
             'icon_url'    => isset($credentialsData->icon_url) ? $credentialsData->icon_url : '',
-            'apiVersion'  => $credentialsData->apiVersion
+            'apiVersion'  => $credentialsData->apiVersion,
+            'serverUrl'   => isset($credentialsData->serverUrl) ? $credentialsData->serverUrl : null,
         ];
     }
 

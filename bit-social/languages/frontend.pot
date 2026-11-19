@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Thu Nov 05 2026 11:23:47 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Thu Nov 19 2026 10:16:23 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -209,7 +209,8 @@ msgid "Review Now"
 msgstr ""
 
 #: frontend/_plugin-commons/components/SupportPage/Imporvement.tsx:31
-#: frontend/src/pages/Support/TelemetryConsent.tsx:14
+#: frontend/src/pages/Support/TelemetryConsent.tsx:15
+#: frontend/src/pages/Support/TelemetryConsent.tsx:25
 msgid "Improvement"
 msgstr ""
 
@@ -221,7 +222,7 @@ msgstr ""
 
 #: frontend/_plugin-commons/components/SupportPage/Imporvement.tsx:43
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/AnalyticsOption.tsx:70
-#: frontend/src/pages/Support/TelemetryConsent.tsx:28
+#: frontend/src/pages/Support/TelemetryConsent.tsx:39
 msgid "Privacy Policy"
 msgstr ""
 
@@ -454,6 +455,13 @@ msgstr ""
 msgid "Not set"
 msgstr ""
 
+#: frontend/src/components/DeveloperInfo.tsx:29
+msgid ""
+"On your Mastodon server, go to Preferences > Development > New application. "
+"Paste the redirect URI above. Select the scopes read:accounts, "
+"write:statuses and write:media. Copy the client key and the client secret."
+msgstr ""
+
 #: frontend/src/components/DeveloperVisitText.tsx:16
 msgid "To get app credentials, Visit"
 msgstr ""
@@ -596,7 +604,7 @@ msgstr ""
 #: frontend/src/components/Note.tsx:66
 #: frontend/src/pages/Layout/ui/Header/Header.tsx:18
 #: frontend/src/pages/Logs/data/logSource.ts:13
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:150
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:154
 #: frontend/src/pages/ShareNow/ShareNow.tsx:41
 msgid "Share Now"
 msgstr ""
@@ -663,7 +671,7 @@ msgstr ""
 
 #: frontend/src/components/ProMissedScheduleSettings.pro.tsx:219
 #: frontend/src/pages/Logs/data/logSource.ts:11
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:149
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:153
 msgid "Auto Post"
 msgstr ""
 
@@ -740,6 +748,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProBlueskyShareNowTemplate.tsx:153
 #: frontend/src/pages/ShareNow/internals/platforms/ProDiscordShareNowTemplate.tsx:127
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:131
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:153
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:131
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:89
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:131
@@ -752,12 +761,16 @@ msgstr ""
 #: frontend/src/components/ScheduleSummary/ScheduleSummary.tsx:74
 #: frontend/src/pages/Schedules/internals/Platforms/ProBlueskyScheduleTemplate.tsx:146
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:159
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:146
 #: frontend/src/pages/ShareNow/internals/platforms/ProBlueskyShareNowTemplate.tsx:132
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:144
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:132
 #: frontend/src/pages/SocialTemplates/internals/BlueskySettings.tsx:60
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:85
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:60
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:93
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:128
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:93
 msgid "First comment"
 msgstr ""
 
@@ -832,7 +845,7 @@ msgstr ""
 msgid "Message"
 msgstr ""
 
-#: frontend/src/components/utilities/DocsLink.tsx:23
+#: frontend/src/components/utilities/DocsLink.tsx:27
 msgid "Doc Link"
 msgstr ""
 
@@ -887,6 +900,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProGoogleBusinessProfileScheduleTemplate .tsx:154
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:166
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:142
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:153
 #: frontend/src/pages/Schedules/internals/Platforms/ProPinterestScheduleTemplate .tsx:132
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:145
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:161
@@ -902,6 +916,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:84
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:169
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:73
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:83
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:59
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:147
 #: frontend/src/pages/ShareNow/internals/platforms/ProTiktokShareNowTemplate.tsx:72
@@ -1066,7 +1081,7 @@ msgstr ""
 #: frontend/src/pages/Accounts/internals/AccountDetailsModal/AccountInfoTab.tsx:69
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:140
 #: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:133
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:176
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:180
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:83
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:93
 msgid "Platform"
@@ -1076,7 +1091,7 @@ msgstr ""
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/LineTokenConnection.tsx:50
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:127
 #: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:127
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:142
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:146
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:66
 #: frontend/src/pages/Logs/internals/runColumns.tsx:89
 msgid "Type"
@@ -1291,6 +1306,10 @@ msgstr ""
 msgid "The connection could not be completed. Please try again."
 msgstr ""
 
+#: frontend/src/pages/Accounts/internals/AppConnectCard/helper/mastodon/mastodonAppsOAuth2.ts:58
+msgid "The Mastodon app secret is not available. Try again."
+msgstr ""
+
 #: frontend/src/pages/Accounts/internals/AppConnectCard/helper/notifyAuthorizeError.ts:31
 msgid "Connection failed"
 msgstr ""
@@ -1303,16 +1322,16 @@ msgstr ""
 msgid "This account"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:58
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:59
 #: frontend/src/pages/AiHub/ui/PlatformCard.tsx:63
 msgid "No"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:59
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:60
 msgid "Are you sure to delete this app?"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:61
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:62
 #: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:158
 #: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:229
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:403
@@ -1321,7 +1340,7 @@ msgstr ""
 msgid "Yes, Delete"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:64
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:65
 #: frontend/src/pages/AiHub/ui/PlatformCard.tsx:69
 msgid "Delete the app"
 msgstr ""
@@ -1337,45 +1356,57 @@ msgstr ""
 msgid "Connect"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:126
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:132
 msgid "Homepage URI"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:139
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:158
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:141
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:160
 msgid "Click to copy"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:144
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:151
 msgid "Redirect URI"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:165
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:172
 msgid "Api Version"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:177
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:184
 msgid "App Name"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:195
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:199
+msgid "The server where you made the app."
+msgstr ""
+
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:200
+msgid "Server URL"
+msgstr ""
+
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:202
+msgid "Enter your Mastodon server URL."
+msgstr ""
+
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:213
 msgid "App Key or Client ID"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:203
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:221
 msgid "App Secret or Client Secret"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:223
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:241
 #: frontend/src/pages/Accounts/shared/Group/AddGroupModal.tsx:105
 msgid "Add"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:229
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:247
 msgid "Connected Apps"
 msgstr ""
 
-#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:247
+#: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:265
 msgid "No App Found"
 msgstr ""
 
@@ -1471,9 +1502,9 @@ msgstr ""
 #: frontend/src/pages/Accounts/internals/Platforms/ui/ProfileList.tsx:36
 #: frontend/src/pages/AutoPost/ui/AccountTree.tsx:62
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:52
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:101
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:147
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:160
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:105
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:151
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:164
 msgid "All"
 msgstr ""
 
@@ -2327,39 +2358,43 @@ msgid "Click Here"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:10
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:24
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:37
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:59
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:84
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:123
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:151
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:181
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:204
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:222
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:242
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:255
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:273
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:298
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:310
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:32
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:44
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:58
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:71
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:93
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:118
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:157
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:185
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:238
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:256
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:276
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:289
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:307
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:332
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:344
 msgid "Fixed"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:46
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:71
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:96
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:163
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:198
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:236
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:266
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:284
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:19
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:80
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:105
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:130
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:197
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:232
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:270
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:300
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:318
 msgid "Features"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:52
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:77
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:113
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:174
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:26
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:86
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:111
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:147
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:208
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:249
 msgid "Improvements"
 msgstr ""
 
@@ -2380,8 +2415,8 @@ msgid "No message returned — open for the full response"
 msgstr ""
 
 #: frontend/src/pages/Logs/data/logSource.ts:12
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:148
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:168
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:152
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:172
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:78
 #: frontend/src/pages/ShareNow/ShareNowScheduleModal.tsx:176
 msgid "Schedule"
@@ -2423,26 +2458,30 @@ msgstr ""
 msgid "Threads"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:120
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:92
+msgid "Mastodon"
+msgstr ""
+
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:124
 msgid "Filter"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:126
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:130
 #: frontend/src/pages/ShareNow/ShareNowScheduleModal.tsx:166
 msgid "Reset"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:131
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:135
 msgid "Logs filter"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:135
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:139
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:61
 #: frontend/src/pages/Logs/internals/runColumns.tsx:104
 msgid "Date"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:155
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:159
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:71
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:94
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:334
@@ -2450,18 +2489,18 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:161
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:165
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:16
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:53
 msgid "Success"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:162
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:166
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:15
 msgid "Error"
 msgstr ""
 
-#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:163
+#: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:167
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:17
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:54
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:306
@@ -2719,6 +2758,8 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:198
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:89
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:174
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:88
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:185
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:88
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:177
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:88
@@ -2733,6 +2774,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProGoogleBusinessProfileScheduleTemplate .tsx:109
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:108
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:101
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:100
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:100
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:100
 msgid "Select Custom Images"
@@ -2745,6 +2787,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProGoogleBusinessProfileScheduleTemplate .tsx:147
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:152
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:135
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:139
 #: frontend/src/pages/Schedules/internals/Platforms/ProPinterestScheduleTemplate .tsx:125
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:138
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:140
@@ -2761,6 +2804,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProGoogleBusinessProfileScheduleTemplate .tsx:173
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:185
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:161
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:172
 #: frontend/src/pages/Schedules/internals/Platforms/ProPinterestScheduleTemplate .tsx:151
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:164
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:180
@@ -2773,6 +2817,7 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:98
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:115
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:80
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:80
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:88
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:80
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:80
@@ -2788,6 +2833,7 @@ msgstr ""
 #: frontend/src/pages/Schedules/internals/Platforms/ProGoogleBusinessProfileScheduleTemplate .tsx:183
 #: frontend/src/pages/Schedules/internals/Platforms/ProInstagramScheduleTemplate.tsx:195
 #: frontend/src/pages/Schedules/internals/Platforms/ProLineScheduleTemplate.tsx:171
+#: frontend/src/pages/Schedules/internals/Platforms/ProMastodonScheduleTemplate.tsx:182
 #: frontend/src/pages/Schedules/internals/Platforms/ProTelegramScheduleTemplate.tsx:174
 #: frontend/src/pages/Schedules/internals/Platforms/ProThreadsScheduleTemplate.tsx:190
 msgid "Custom Images"
@@ -2859,6 +2905,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProGoogleBusinessProfileShareNowTemplate.tsx:133
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:192
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:152
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:174
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:163
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:111
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:152
@@ -3635,6 +3682,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProGoogleBusinessProfileShareNowTemplate.tsx:84
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:132
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:110
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:120
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:120
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:68
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:87
@@ -3650,6 +3698,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProGoogleBusinessProfileShareNowTemplate.tsx:89
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:137
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:115
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:125
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:125
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:73
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:92
@@ -3663,6 +3712,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProBlueskyShareNowTemplate.tsx:157
 #: frontend/src/pages/ShareNow/internals/platforms/ProDiscordShareNowTemplate.tsx:131
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:135
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:157
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:93
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:135
 #: frontend/src/pages/ShareNow/internals/platforms/ProTumblrShareNowTemplate.tsx:131
@@ -3677,6 +3727,7 @@ msgstr ""
 #: frontend/src/pages/ShareNow/internals/platforms/ProGoogleBusinessProfileShareNowTemplate.tsx:129
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:188
 #: frontend/src/pages/ShareNow/internals/platforms/ProLineShareNowTemplate.tsx:148
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:170
 #: frontend/src/pages/ShareNow/internals/platforms/ProPinterestShareNowTemplate.tsx:159
 #: frontend/src/pages/ShareNow/internals/platforms/ProTelegramShareNowTemplate.tsx:107
 #: frontend/src/pages/ShareNow/internals/platforms/ProThreadsShareNowTemplate.tsx:148
@@ -3687,6 +3738,7 @@ msgstr ""
 
 #: frontend/src/pages/ShareNow/internals/platforms/ProBlueskyShareNowTemplate.tsx:137
 #: frontend/src/pages/ShareNow/internals/platforms/ProInstagramShareNowTemplate.tsx:149
+#: frontend/src/pages/ShareNow/internals/platforms/ProMastodonShareNowTemplate.tsx:137
 msgid "Make comment"
 msgstr ""
 
@@ -3950,12 +4002,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:43
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:34
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:94
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:34
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:42
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:68
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:59
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:50
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:58
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:50
@@ -3977,12 +4031,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:43
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:34
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:94
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:34
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:42
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:68
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:59
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:50
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:58
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:50
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:50
@@ -4004,12 +4060,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:56
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:47
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:106
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:47
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:55
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:81
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:72
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:63
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:71
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:63
@@ -4031,12 +4089,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:56
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:47
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:106
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:47
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:55
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:81
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:72
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:63
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:71
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:63
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:63
@@ -4053,8 +4113,10 @@ msgstr ""
 
 #: frontend/src/pages/SocialTemplates/internals/BlueskySettings.tsx:60
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:85
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:60
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:93
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:128
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:93
 msgid "Your comment"
 msgstr ""
 
@@ -4065,12 +4127,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:100
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:68
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:139
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:75
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:71
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:108
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:96
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:128
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:143
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:101
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:108
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:128
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:101
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:125
@@ -4092,12 +4156,14 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/InstagramSettings.tsx:110
 #: frontend/src/pages/SocialTemplates/internals/LineSettings.tsx:78
 #: frontend/src/pages/SocialTemplates/internals/LinkedinSettings.tsx:152
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:85
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:103
 #: frontend/src/pages/SocialTemplates/internals/ProBlueskySettings.tsx:121
 #: frontend/src/pages/SocialTemplates/internals/ProDiscordSettings.tsx:110
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:142
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:156
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:114
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:121
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:141
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:114
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:138
@@ -4128,6 +4194,7 @@ msgstr ""
 #: frontend/src/pages/SocialTemplates/internals/ProGoogleBusinessProfileSettings.tsx:97
 #: frontend/src/pages/SocialTemplates/internals/ProInstagramSettings.tsx:114
 #: frontend/src/pages/SocialTemplates/internals/ProLineSettings.tsx:79
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:79
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:87
 #: frontend/src/pages/SocialTemplates/internals/ProTelegramSettings.tsx:79
 #: frontend/src/pages/SocialTemplates/internals/ProThreadsSettings.tsx:79
@@ -4180,6 +4247,11 @@ msgstr ""
 msgid "Linkedin Template Settings"
 msgstr ""
 
+#: frontend/src/pages/SocialTemplates/internals/MastodonSettings.tsx:30
+#: frontend/src/pages/SocialTemplates/internals/ProMastodonSettings.tsx:44
+msgid "Mastodon Template Settings"
+msgstr ""
+
 #: frontend/src/pages/SocialTemplates/internals/PinterestSettings.tsx:38
 #: frontend/src/pages/SocialTemplates/internals/ProPinterestSettings.tsx:52
 msgid "Pinterest Template Settings"
@@ -4202,6 +4274,7 @@ msgstr ""
 
 #: frontend/src/pages/SocialTemplates/internals/preview/BlueskyPreview.tsx:16
 #: frontend/src/pages/SocialTemplates/internals/preview/DiscordPreview.tsx:17
+#: frontend/src/pages/SocialTemplates/internals/preview/MastodonPreview.tsx:16
 #: frontend/src/pages/SocialTemplates/internals/preview/TumblrPreview.tsx:17
 #: frontend/src/pages/SocialTemplates/internals/preview/TwitterPreview.tsx:16
 msgid "Reply"
@@ -4317,6 +4390,18 @@ msgstr ""
 
 #: frontend/src/pages/SocialTemplates/internals/preview/LinkedinPreview.tsx:120
 msgid "4 comments • 1 repost"
+msgstr ""
+
+#: frontend/src/pages/SocialTemplates/internals/preview/MastodonPreview.tsx:17
+msgid "Boost"
+msgstr ""
+
+#: frontend/src/pages/SocialTemplates/internals/preview/MastodonPreview.tsx:18
+msgid "Favorite"
+msgstr ""
+
+#: frontend/src/pages/SocialTemplates/internals/preview/MastodonPreview.tsx:21
+msgid "@username@mastodon.social"
 msgstr ""
 
 #: frontend/src/pages/SocialTemplates/internals/preview/PreviewDummy.tsx:10
@@ -4474,7 +4559,13 @@ msgstr ""
 msgid "Retry now"
 msgstr ""
 
-#: frontend/src/pages/Support/TelemetryConsent.tsx:21
+#: frontend/src/pages/Support/TelemetryConsent.tsx:17
+msgid ""
+"Your Bit Social Pro version controls the usage data setting. Update Bit "
+"Social Pro to change it here."
+msgstr ""
+
+#: frontend/src/pages/Support/TelemetryConsent.tsx:32
 msgid ""
 "Send usage data to Bit Apps to help us improve the plugin. You can stop "
 "this at any time."

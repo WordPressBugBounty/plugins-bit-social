@@ -210,6 +210,8 @@ return [
 
     'Not set' => __('Not set', 'bit-social'),
 
+    'On your Mastodon server, go to Preferences > Development > New application. Paste the redirect URI above. Select the scopes read:accounts, write:statuses and write:media. Copy the client key and the client secret.' => __('On your Mastodon server, go to Preferences > Development > New application. Paste the redirect URI above. Select the scopes read:accounts, write:statuses and write:media. Copy the client key and the client secret.', 'bit-social'),
+
     'To get app credentials, Visit' => __('To get app credentials, Visit', 'bit-social'),
 
     'Developer' => __('Developer', 'bit-social'),
@@ -539,6 +541,8 @@ return [
 
     'The connection could not be completed. Please try again.' => __('The connection could not be completed. Please try again.', 'bit-social'),
 
+    'The Mastodon app secret is not available. Try again.' => __('The Mastodon app secret is not available. Try again.', 'bit-social'),
+
     'Connection failed' => __('Connection failed', 'bit-social'),
 
     'Already connected' => __('Already connected', 'bit-social'),
@@ -566,6 +570,12 @@ return [
     'Api Version' => __('Api Version', 'bit-social'),
 
     'App Name' => __('App Name', 'bit-social'),
+
+    'The server where you made the app.' => __('The server where you made the app.', 'bit-social'),
+
+    'Server URL' => __('Server URL', 'bit-social'),
+
+    'Enter your Mastodon server URL.' => __('Enter your Mastodon server URL.', 'bit-social'),
 
     'App Key or Client ID' => __('App Key or Client ID', 'bit-social'),
 
@@ -1050,6 +1060,8 @@ return [
     'Instagram' => __('Instagram', 'bit-social'),
 
     'Threads' => __('Threads', 'bit-social'),
+
+    'Mastodon' => __('Mastodon', 'bit-social'),
 
     'Filter' => __('Filter', 'bit-social'),
 
@@ -1694,6 +1706,8 @@ return [
 
     'Linkedin Template Settings' => __('Linkedin Template Settings', 'bit-social'),
 
+    'Mastodon Template Settings' => __('Mastodon Template Settings', 'bit-social'),
+
     'Pinterest Template Settings' => __('Pinterest Template Settings', 'bit-social'),
 
     'Custom post title.' => __('Custom post title.', 'bit-social'),
@@ -1745,6 +1759,12 @@ You can add images, links, #hashtags and emojis 😎', 'bit-social'),
     'John Doe and 169 others' => __('John Doe and 169 others', 'bit-social'),
 
     '4 comments • 1 repost' => __('4 comments • 1 repost', 'bit-social'),
+
+    'Boost' => __('Boost', 'bit-social'),
+
+    'Favorite' => __('Favorite', 'bit-social'),
+
+    '@username@mastodon.social' => __('@username@mastodon.social', 'bit-social'),
 
     'Preview (Coming Soon)' => __('Preview (Coming Soon)', 'bit-social'),
 
@@ -1812,6 +1832,8 @@ You can add images, links, #hashtags and emojis 😎', 'bit-social'),
     'Save failed, retrying…' => __('Save failed, retrying…', 'bit-social'),
 
     'Retry now' => __('Retry now', 'bit-social'),
+
+    'Your Bit Social Pro version controls the usage data setting. Update Bit Social Pro to change it here.' => __('Your Bit Social Pro version controls the usage data setting. Update Bit Social Pro to change it here.', 'bit-social'),
 
     'Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time.' => __('Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time.', 'bit-social')
 ];

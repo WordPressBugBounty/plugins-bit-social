@@ -17,7 +17,7 @@ use BitApps\Social\HTTP\Controllers\ShareNowController;
 use BitApps\Social\HTTP\Controllers\SocialTemplateController;
 use BitApps\Social\HTTP\Controllers\UserInfoController;
 use BitApps\Social\HTTP\Controllers\WpPostController;
-use BitApps\SocialPro\HTTP\Controllers\PluginImprovementController as ProPluginImprovementController;
+use BitApps\Social\Utils\OldProTelemetry;
 
 if (!defined('ABSPATH')) {
     exit;
@@ -85,9 +85,15 @@ Route::noAuth()->group(
         Route::get('all-settings', [SettingsController::class, 'getAllSettings']);
         Route::post('settings/update', [SettingsController::class, 'updateSettings']);
 
-        // The shared tracking hooks call this action name. Only an old Pro version
-        // still has its own route for it, and that route must answer for old Pro.
-        if (!class_exists(ProPluginImprovementController::class)) {
+        // Telemetry consent. Free owns this route for Free and Pro sites.
+        Route::get('plugin-improvement', [PluginImprovementController::class, 'getData']);
+        Route::post('plugin-improvement', [PluginImprovementController::class, 'createOrUpdate']);
+
+        // Deprecated alias. A licensed Pro 1.21.x serves an old bundle that calls this name.
+        // Pro 1.20.x or older has its own route with the same action name, and that route
+        // must answer, because Free telemetry does not start for that version.
+        // Remove the alias when the minimum supported Pro version is 1.22.0 or later.
+        if (!OldProTelemetry::isActive()) {
             Route::get('pro_plugin-improvement', [PluginImprovementController::class, 'getData']);
             Route::post('pro_plugin-improvement', [PluginImprovementController::class, 'createOrUpdate']);
         }

@@ -21,6 +21,7 @@ trait Common
         'instagram'             => 2200,
         'bluesky'               => 300,
         'line'                  => 5000,
+        'mastodon'              => 500,
         'telegram'              => 1024,
         'threads'               => 500,
     ];

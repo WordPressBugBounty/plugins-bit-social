@@ -137,7 +137,6 @@ class ComposerStaticInite326cefdbf3ed9b619b158780bb37202
         'BitApps\\Social\\HTTP\\Controllers\\ChangelogController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/ChangelogController.php',
         'BitApps\\Social\\HTTP\\Controllers\\CommonController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/CommonController.php',
         'BitApps\\Social\\HTTP\\Controllers\\CustomAppController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/CustomAppController.php',
-        'BitApps\\Social\\HTTP\\Controllers\\DebugLogController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/DebugLogController.php',
         'BitApps\\Social\\HTTP\\Controllers\\LogController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/LogController.php',
         'BitApps\\Social\\HTTP\\Controllers\\PluginImprovementController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/PluginImprovementController.php',
         'BitApps\\Social\\HTTP\\Controllers\\ProxyController' => __DIR__ . '/../..' . '/backend/app/HTTP/Controllers/ProxyController.php',

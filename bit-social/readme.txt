@@ -5,7 +5,7 @@ Tags: auto post, cross posting, auto share, social media automation, social medi
 Requires at least: 5.1
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.21.0
+Stable tag: 1.22.1
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -377,6 +377,20 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.22.1 (November 19, 2026) =
+* Fixed:
+   * Some issues are fixed.
+
+= v1.22.0 (November 19, 2026) =
+* Features:
+   * Mastodon (Pro): Connect a Mastodon account with one click, or with your own app for any Mastodon server.
+   * Mastodon (Pro): Publish a post with text, up to 4 images, a link and a first comment.
+* Improvements:
+   * Accounts: The Connect Account list no longer shows a Doc Link for a platform that has no doc page.
+* Fixed:
+   * Security: Users who are not logged in can no longer read the Bit Social lines of the debug log.
+   * Telemetry: The Free consent no longer shows while an old Bit Social Pro is active.
 
 = v1.21.0 (November 5, 2026) =
 * Fixed:

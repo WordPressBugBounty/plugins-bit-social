@@ -3,6 +3,7 @@
 namespace BitApps\Social\Utils;
 
 use BitApps\Social\Config;
+use BitApps\Social\Deps\BitApps\WPKit\Hooks\Hooks;
 
 /**
  * An old Pro version keeps its own telemetry, options and consent route. Free
@@ -18,6 +19,8 @@ final class OldProTelemetry
     public const MARKER_FILE = Config::PRO_PLUGIN_SLUG . '/backend/app/HTTP/Controllers/PluginImprovementController.php';
 
     /**
+     * The bit_social_old_pro_telemetry_active filter can change the result. Tests use it.
+     *
      * @param null|string $pluginDir the plugins folder
      *
      * @return bool
@@ -26,7 +29,9 @@ final class OldProTelemetry
     {
         $pluginDir = $pluginDir ?? WP_PLUGIN_DIR;
 
-        return self::isProActive() && file_exists($pluginDir . '/' . self::MARKER_FILE);
+        $isActive = self::isProActive() && file_exists($pluginDir . '/' . self::MARKER_FILE);
+
+        return (bool) Hooks::applyFilter(Config::withPrefix('old_pro_telemetry_active'), $isActive);
     }
 
     /**

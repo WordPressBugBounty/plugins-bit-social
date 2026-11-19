@@ -89,7 +89,6 @@ return array(
     'BitApps\\Social\\HTTP\\Controllers\\ChangelogController' => $baseDir . '/backend/app/HTTP/Controllers/ChangelogController.php',
     'BitApps\\Social\\HTTP\\Controllers\\CommonController' => $baseDir . '/backend/app/HTTP/Controllers/CommonController.php',
     'BitApps\\Social\\HTTP\\Controllers\\CustomAppController' => $baseDir . '/backend/app/HTTP/Controllers/CustomAppController.php',
-    'BitApps\\Social\\HTTP\\Controllers\\DebugLogController' => $baseDir . '/backend/app/HTTP/Controllers/DebugLogController.php',
     'BitApps\\Social\\HTTP\\Controllers\\LogController' => $baseDir . '/backend/app/HTTP/Controllers/LogController.php',
     'BitApps\\Social\\HTTP\\Controllers\\PluginImprovementController' => $baseDir . '/backend/app/HTTP/Controllers/PluginImprovementController.php',
     'BitApps\\Social\\HTTP\\Controllers\\ProxyController' => $baseDir . '/backend/app/HTTP/Controllers/ProxyController.php',

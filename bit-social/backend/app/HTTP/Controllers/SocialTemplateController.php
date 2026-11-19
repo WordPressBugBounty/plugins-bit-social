@@ -70,6 +70,12 @@ class SocialTemplateController
             'comment'     => '',
             'trimMessage' => true
         ],
+        'mastodon' => [
+            'postingType' => 'onlyMessage',
+            'content'     => '{post_title}',
+            'comment'     => '',
+            'trimMessage' => true
+        ],
         'line' => [
             'postingType' => 'onlyMessage',
             'content'     => '{post_title}',
