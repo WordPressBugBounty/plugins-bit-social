@@ -830,7 +830,7 @@ final class LogController
             $accounts = Account::whereIn('account_id', array_values(array_unique($accountIds)))
                 ->get(['account_id', 'details']);
 
-            foreach ((array) $accounts as $account) {
+            foreach ($accounts as $account) {
                 $iconMap[(string) $account->account_id] = isset($account->details->icon) ? $account->details->icon : null;
             }
         }

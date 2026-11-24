@@ -23,11 +23,28 @@ class Config
 
     public const VAR_PREFIX = 'bit_social_';
 
-    public const VERSION = '1.22.1';
+    public const VERSION = '1.22.2';
 
     public const DB_VERSION = '1.2.1';
 
-    public const REQUIRED_PHP_VERSION = '7.4';
+    /**
+     * Major version of bitapps/wp-database that this build is written for.
+     *
+     * Pro reads it to find a Free build that is older than its database layer.
+     * Increase it only when Free moves to a new major version of the library.
+     */
+    public const DB_LIBRARY_MAJOR = 2;
+
+    /**
+     * The lowest Pro DB_LIBRARY_MAJOR that works with this build.
+     *
+     * Free and Pro use the same database models. A Pro build written for an
+     * older major version of bitapps/wp-database reads their results wrong, so
+     * Free asks the user to update Pro. See isProOutdated().
+     */
+    public const MIN_PRO_DB_LIBRARY_MAJOR = 2;
+
+    public const REQUIRED_PHP_VERSION = '8.0';
 
     public const REQUIRED_WP_VERSION = '5.1';
 
@@ -141,6 +158,28 @@ class Config
         }
 
         return false;
+    }
+
+    /**
+     * Whether an installed Pro build is too old for this Free build.
+     *
+     * Free updates from wordpress.org, often automatically, and Pro is updated
+     * by hand. A Pro build from before Pro declared DB_LIBRARY_MAJOR (1.22.1
+     * and earlier) was written for wp-database 1.x and fails on some screens,
+     * for example the calendar. This does not test the version numbers: both
+     * plugins can carry the same number while only one of them is updated.
+     *
+     * @return bool
+     */
+    public static function isProOutdated()
+    {
+        if (!class_exists(ProConfig::class)) {
+            return false;
+        }
+
+        $marker = ProConfig::class . '::DB_LIBRARY_MAJOR';
+
+        return !\defined($marker) || (int) \constant($marker) < self::MIN_PRO_DB_LIBRARY_MAJOR;
     }
 
     /**

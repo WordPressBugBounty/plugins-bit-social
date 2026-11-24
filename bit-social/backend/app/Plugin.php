@@ -24,6 +24,7 @@ use BitApps\Social\Utils\TelemetryData;
 use BitApps\Social\Utils\TelemetryOptionMigration;
 use BitApps\Social\Views\Layout;
 use BitApps\Social\Views\PluginPageActions;
+use BitApps\Social\Views\ProUpdateNotice;
 use BitApps\SocialPro\Config as ProConfig;
 
 final class Plugin
@@ -116,6 +117,7 @@ final class Plugin
     {
         Hooks::doAction(Config::withPrefix('loaded'));
         Hooks::addAction('init', [$this, 'registerProviders'], 11);
+        (new ProUpdateNotice())->register();
         Hooks::addFilter('plugin_action_links_' . Config::get('BASENAME'), [new PluginPageActions(), 'renderActionLinks']);
         $this->recordCronHeartbeat();
         $this->cleanupLegacyTrackingOption();

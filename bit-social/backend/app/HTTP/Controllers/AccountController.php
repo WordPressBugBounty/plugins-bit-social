@@ -13,6 +13,7 @@ use BitApps\Social\Model\Account;
 use BitApps\Social\Model\Group;
 use BitApps\Social\Model\Schedule;
 use BitApps\Social\Utils\Hash;
+use BitApps\Social\Utils\Rows;
 use Exception;
 
 class AccountController
@@ -59,7 +60,9 @@ class AccountController
         // permissions), so a restricted account is invisible to users who cannot
         // publish through it — on the Accounts page and in every picker built from
         // this list. Free leaves the list untouched.
-        $allPageAndGroup = Hooks::applyFilter(Config::withPrefix('accounts_list'), $allPageAndGroup);
+        // Pass a plain array. Pro's filter tests for an array, and a Pro
+        // release older than this Free hands any other value back unfiltered.
+        $allPageAndGroup = Hooks::applyFilter(Config::withPrefix('accounts_list'), Rows::toList($allPageAndGroup));
 
         return Response::success($allPageAndGroup);
     }
@@ -89,6 +92,12 @@ class AccountController
         // access publishes through accounts but never provisions or removes them.
         if (!current_user_can('manage_options')) {
             return Response::error(['message' => __('You are not permitted to delete accounts.', 'bit-social')])->httpStatus(403);
+        }
+
+        // Route binding fills in the key alone, which is enough to delete the
+        // row. delete() on a row that is gone has no WHERE clause, so stop here.
+        if (!$account->exists()) {
+            return Response::error(__('The account does not exist.', 'bit-social'))->httpStatus(404);
         }
 
         $scheduleIds = $this->findScheduleByAccountId($account->id);
@@ -129,6 +138,13 @@ class AccountController
             return Response::error(['message' => __('You are not permitted to change account status.', 'bit-social')])->httpStatus(403);
         }
 
+        // Route binding fills in the key alone, so the row itself is read here.
+        $account = Account::findOne(['id' => $account->id]);
+
+        if (!$account) {
+            return Response::error(__('The account does not exist.', 'bit-social'))->httpStatus(404);
+        }
+
         $validatedData = (object) $request->validate([
             'status' => ['nullable', 'integer']
         ]);
@@ -164,17 +180,13 @@ class AccountController
         $schedules = Schedule::get(['id', 'config']);
         $schedulesIds = [];
 
-        if (\is_array($schedules)) {
-            foreach ($schedules as $schedule) {
-                if (isset($schedule->config['accounts']['accountIds'])) {
-                    $accountIds = $schedule->config['accounts']['accountIds'];
-                }
+        foreach ($schedules as $schedule) {
+            $accountIds = isset($schedule->config['accounts']['accountIds'])
+                ? $schedule->config['accounts']['accountIds']
+                : [];
 
-                $isAccount = array_search($accountId, $accountIds);
-
-                if ($isAccount !== false) {
-                    $schedulesIds[] = $schedule->id;
-                }
+            if (\in_array($accountId, $accountIds)) {
+                $schedulesIds[] = $schedule->id;
             }
         }
 
@@ -190,9 +202,12 @@ class AccountController
         $variables = '';
 
         if (\count($scheduleIds) >= 1) {
-            $schedules = Schedule::whereIn('id', $scheduleIds)->get();
+            // get() hands back a Collection, and end() needs a real array, so
+            // take the list once and mark the last row by its position.
+            $schedules = Schedule::whereIn('id', $scheduleIds)->get()->all();
+            $lastIndex = \count($schedules) - 1;
 
-            foreach ($schedules as $schedule) {
+            foreach ($schedules as $index => $schedule) {
                 $scheduleConfig = $schedule['config'];
                 $scheduleConfig['accounts']['accountIds'] = array_values(
                     array_diff($scheduleConfig['accounts']['accountIds'], [$accountId])
@@ -203,7 +218,7 @@ class AccountController
                 $placeholders .= '%d';
                 $variables .= $schedule->id . '${bs}' . json_encode($scheduleConfig);
 
-                if (end($schedules) !== $schedule) {
+                if ($index !== $lastIndex) {
                     $variables .= '${bs}';
                     $placeholders .= ',';
                 }
@@ -231,7 +246,7 @@ class AccountController
             if (\count($result) > 1) {
                 array_unshift($result, 'all');
             }
-            if ($platformName) {
+            if (\count($platformName) > 0) {
                 return Response::success($result);
             }
         }
@@ -249,7 +264,9 @@ class AccountController
         // Pro drops accounts the current user's role isn't permitted on
         // (per-account permissions), so restricted accounts never appear in
         // the Share Now / Schedules / Auto Post pickers for that user.
-        $activeAccounts = Hooks::applyFilter(Config::withPrefix('active_accounts'), $activeAccounts);
+        // Pass a plain array. Pro's filter tests for an array, and a Pro
+        // release older than this Free hands any other value back unfiltered.
+        $activeAccounts = Hooks::applyFilter(Config::withPrefix('active_accounts'), Rows::toList($activeAccounts));
 
         return Response::success($activeAccounts);
     }
@@ -272,9 +289,9 @@ class AccountController
     public function getAIPlatformAccounts()
     {
         $accounts = Account::where('account_type', Account::accountType['AI_PLATFORM'])
-            ->get(['id,platform', 'details']);
+            ->get(['id', 'platform', 'details']);
 
-        if (empty($accounts)) {
+        if (\count($accounts) === 0) {
             return [];
         }
 

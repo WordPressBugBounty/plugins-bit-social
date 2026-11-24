@@ -2,34 +2,35 @@
     "packages": [
         {
             "name": "bitapps/wp-database",
-            "version": "1.5",
-            "version_normalized": "1.5.0.0",
+            "version": "2.0.5",
+            "version_normalized": "2.0.5.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Bit-Apps-Pro/wp-database.git",
-                "reference": "993f8e3736d2319ecaf2739cb1c78cb32262412b"
+                "url": "https://github.com/bit-apps-pro/wp-database.git",
+                "reference": "fc0df2257374fcd493dd0126ad7e1edff0eea71b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Bit-Apps-Pro/wp-database/zipball/993f8e3736d2319ecaf2739cb1c78cb32262412b",
-                "reference": "993f8e3736d2319ecaf2739cb1c78cb32262412b",
+                "url": "https://api.github.com/repos/bit-apps-pro/wp-database/zipball/fc0df2257374fcd493dd0126ad7e1edff0eea71b",
+                "reference": "fc0df2257374fcd493dd0126ad7e1edff0eea71b",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.4 || ^8.0"
+                "php": ">=8.0"
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^0.7",
                 "friendsofphp/php-cs-fixer": "^3.10",
                 "phpcompatibility/phpcompatibility-wp": "*",
+                "phpunit/phpunit": "^11.5",
                 "sirbrillig/phpcs-variable-analysis": "*"
             },
-            "time": "2024-07-07T11:30:42+00:00",
-            "published-time": "2024-07-07T12:04:32+00:00",
+            "time": "2026-09-03T13:41:37+00:00",
+            "published-time": "2026-09-03T13:45:46+00:00",
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "1.x-dev"
+                    "dev-main": "2.x-dev"
                 }
             },
             "installation-source": "dist",
@@ -62,30 +63,35 @@
         },
         {
             "name": "bitapps/wp-kit",
-            "version": "2.3.1",
-            "version_normalized": "2.3.1.0",
+            "version": "2.5.0",
+            "version_normalized": "2.5.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bit-apps-pro/wp-kit.git",
-                "reference": "93e3fc62eb34e44394be87bbee8480e196275d75"
+                "reference": "2637391ae74b0c800a0a5b25434361e1cddbf60b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bit-apps-pro/wp-kit/zipball/93e3fc62eb34e44394be87bbee8480e196275d75",
-                "reference": "93e3fc62eb34e44394be87bbee8480e196275d75",
+                "url": "https://api.github.com/repos/bit-apps-pro/wp-kit/zipball/2637391ae74b0c800a0a5b25434361e1cddbf60b",
+                "reference": "2637391ae74b0c800a0a5b25434361e1cddbf60b",
                 "shasum": ""
             },
             "require": {
-                "bitapps/wp-validator": "^1.0"
+                "bitapps/wp-validator": "^1.0",
+                "php": ">=8.0"
             },
             "require-dev": {
+                "captainhook/captainhook": "^5.29",
+                "captainhook/hook-installer": "^1.0",
                 "dealerdirect/phpcodesniffer-composer-installer": "^0.7",
                 "friendsofphp/php-cs-fixer": "^3.10",
                 "phpcompatibility/phpcompatibility-wp": "*",
+                "phpunit/phpunit": "^9.6",
+                "rector/rector": "2.7.0",
                 "sirbrillig/phpcs-variable-analysis": "*"
             },
-            "time": "2026-07-19T05:39:32+00:00",
-            "published-time": "2026-07-20T05:45:56+00:00",
+            "time": "2026-10-28T11:36:12+00:00",
+            "published-time": "2026-10-29T05:36:56+00:00",
             "type": "library",
             "extra": {
                 "branch-alias": {
@@ -110,7 +116,7 @@
             ],
             "support": {
                 "issues": "https://github.com/bit-apps-pro/wp-kit/issues",
-                "source": "https://github.com/bit-apps-pro/wp-kit/tree/2.3.1"
+                "source": "https://github.com/bit-apps-pro/wp-kit/tree/2.5.0"
             },
             "install-path": "../bitapps/wp-kit"
         },
@@ -172,17 +178,17 @@
         },
         {
             "name": "bitapps/wp-validator",
-            "version": "1.2.3",
-            "version_normalized": "1.2.3.0",
+            "version": "1.2.4",
+            "version_normalized": "1.2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bit-apps-pro/wp-validator.git",
-                "reference": "43a6f68414f5c580122f136cda45624e9fcaf837"
+                "reference": "f11daf31d16a128109199185c07509df95f6cddf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bit-apps-pro/wp-validator/zipball/43a6f68414f5c580122f136cda45624e9fcaf837",
-                "reference": "43a6f68414f5c580122f136cda45624e9fcaf837",
+                "url": "https://api.github.com/repos/bit-apps-pro/wp-validator/zipball/f11daf31d16a128109199185c07509df95f6cddf",
+                "reference": "f11daf31d16a128109199185c07509df95f6cddf",
                 "shasum": ""
             },
             "require": {
@@ -194,8 +200,8 @@
                 "rector/rector": "^1.2",
                 "squizlabs/php_codesniffer": "*"
             },
-            "time": "2026-03-31T05:04:09+00:00",
-            "published-time": "2026-03-31T05:05:20+00:00",
+            "time": "2026-09-05T11:10:28+00:00",
+            "published-time": "2026-09-05T11:11:41+00:00",
             "type": "library",
             "extra": {
                 "branch-alias": {

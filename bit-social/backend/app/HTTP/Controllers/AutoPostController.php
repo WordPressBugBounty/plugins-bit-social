@@ -13,6 +13,7 @@ use BitApps\Social\HTTP\Services\Social\Social;
 use BitApps\Social\Model\Account;
 use BitApps\Social\Utils\Common;
 use BitApps\Social\Utils\LogRun;
+use BitApps\Social\Utils\Rows;
 use BitApps\SocialPro\HTTP\Services\AutoPost\AutoPostService;
 use BitApps\SocialPro\Model\GroupsAccount;
 use Throwable;
@@ -629,20 +630,18 @@ class AutoPostController
             ->where('status', Account::ACCOUNT_STATUS['active'])
             ->get();
 
-        if (!\is_array($accounts)) {
-            return [];
-        }
-
         // Pro drops the accounts the acting user's role isn't permitted on.
         // Free passes the list through.
+        // Pass a plain array. Pro's filter tests for an array, and a Pro
+        // release older than this Free hands any other value back unfiltered.
         $accounts = Hooks::applyFilter(
             Config::withPrefix('autopost_accounts'),
-            $accounts,
+            Rows::toList($accounts),
             $this->actingUserId($postId),
             $postId
         );
 
-        return \is_array($accounts) ? $accounts : [];
+        return Rows::toList($accounts);
     }
 
     /**

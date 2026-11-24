@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bit Social 1.22.1\n"
+"Project-Id-Version: Bit Social 1.22.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bit-social\n"
 "Last-Translator: Bit Apps <developer@bitapps.pro>\n"
 "Language-Team: Bit Apps <support@bitapps.pro>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T10:16:24+00:00\n"
+"POT-Creation-Date: 2026-11-24T10:38:36+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -39,15 +39,20 @@ msgstr ""
 msgid "https://bitapps.pro"
 msgstr ""
 
-#: backend/app/HTTP/Controllers/AccountController.php:73
+#: backend/app/HTTP/Controllers/AccountController.php:76
 msgid "You are not permitted to connect accounts."
 msgstr ""
 
-#: backend/app/HTTP/Controllers/AccountController.php:91
+#: backend/app/HTTP/Controllers/AccountController.php:94
 msgid "You are not permitted to delete accounts."
 msgstr ""
 
-#: backend/app/HTTP/Controllers/AccountController.php:129
+#: backend/app/HTTP/Controllers/AccountController.php:100
+#: backend/app/HTTP/Controllers/AccountController.php:145
+msgid "The account does not exist."
+msgstr ""
+
+#: backend/app/HTTP/Controllers/AccountController.php:138
 msgid "You are not permitted to change account status."
 msgstr ""
 
@@ -55,7 +60,11 @@ msgstr ""
 msgid "You are not permitted to connect AI platforms."
 msgstr ""
 
-#: backend/app/HTTP/Controllers/CustomAppController.php:162
+#: backend/app/HTTP/Controllers/CustomAppController.php:144
+msgid "The custom app does not exist."
+msgstr ""
+
+#: backend/app/HTTP/Controllers/CustomAppController.php:164
 msgid "You are not permitted to manage custom apps."
 msgstr ""
 
@@ -65,6 +74,13 @@ msgstr ""
 
 #: backend/app/HTTP/Controllers/PluginImprovementController.php:37
 msgid "Update Bit Social Pro to change this setting."
+msgstr ""
+
+#: backend/app/HTTP/Controllers/ScheduleController.php:86
+#: backend/app/HTTP/Controllers/ScheduleController.php:134
+#: backend/app/HTTP/Controllers/ScheduleController.php:203
+#: backend/app/HTTP/Controllers/ScheduleController.php:272
+msgid "The schedule does not exist."
 msgstr ""
 
 #: backend/app/HTTP/Services/AutoPost/AutoPostRuleService.php:67
@@ -105,15 +121,15 @@ msgstr ""
 msgid "(no title)"
 msgstr ""
 
-#: backend/app/Utils/TelemetryData.php:55
+#: backend/app/Utils/TelemetryData.php:54
 msgid "The platform, type and status of each connected social account"
 msgstr ""
 
-#: backend/app/Utils/TelemetryData.php:56
+#: backend/app/Utils/TelemetryData.php:55
 msgid "The number of active accounts, published posts, active schedules and Share Now items"
 msgstr ""
 
-#: backend/app/Utils/TelemetryData.php:57
+#: backend/app/Utils/TelemetryData.php:56
 msgid "If Bit Social Pro is active: the Pro version, license status and expiry date, AI prompt types and models, and connected AI platforms"
 msgstr ""
 
@@ -126,6 +142,25 @@ msgstr ""
 #: backend/app/Views/PluginPageActions.php:23
 #: languages/frontend-extracted-strings.php:111
 msgid "Support"
+msgstr ""
+
+#: backend/app/Views/ProUpdateNotice.php:38
+#: backend/app/Views/ProUpdateNotice.php:49
+msgid "Update Bit Social Pro"
+msgstr ""
+
+#: backend/app/Views/ProUpdateNotice.php:39
+#: backend/app/Views/ProUpdateNotice.php:50
+msgid "This version of Bit Social needs a newer version of Bit Social Pro. Until you update Bit Social Pro, some Pro features do not work. For example, the calendar does not load."
+msgstr ""
+
+#: backend/app/Views/ProUpdateNotice.php:41
+#: pro/backend/app/Views/FreeUpdateNotice.php:35
+msgid "Go to Plugins"
+msgstr ""
+
+#: backend/app/Views/ProUpdateNotice.php:51
+msgid "Ask your network administrator to update Bit Social Pro."
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:45
@@ -158,10 +193,10 @@ msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:91
 #: languages/frontend-extracted-strings.php:269
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:652
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:660
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:681
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:702
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:653
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:661
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:682
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:703
 msgid "Share Now"
 msgstr ""
 
@@ -759,9 +794,9 @@ msgid "A delay here is about spacing, not an exact time — late is usually fine
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:297
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:665
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:682
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:702
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:666
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:683
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:703
 msgid "Auto Post"
 msgstr ""
 
@@ -1072,14 +1107,14 @@ msgid "Are you sure?"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:454
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:89
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:345
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:765
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:90
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:346
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:766
 msgid "Platform"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:456
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:764
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:765
 msgid "Type"
 msgstr ""
 
@@ -2196,15 +2231,15 @@ msgid "Click Here"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1030
-msgid "Fixed"
+msgid "Improvements"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1032
-msgid "Features"
+msgid "Fixed"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1034
-msgid "Improvements"
+msgid "Features"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1036
@@ -2216,9 +2251,9 @@ msgid "The schedule slot passed without a publish attempt"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1040
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:346
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:721
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:925
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:347
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:722
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:926
 msgid "Published"
 msgstr ""
 
@@ -2227,7 +2262,7 @@ msgid "No message returned — open for the full response"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1044
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:91
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:92
 msgid "Schedule"
 msgstr ""
 
@@ -2296,8 +2331,8 @@ msgid "Success"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1078
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:98
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:768
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:99
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:769
 msgid "Error"
 msgstr ""
 
@@ -2342,15 +2377,15 @@ msgid "Retrying…"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1100
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:347
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:722
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:926
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:348
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:723
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:927
 msgid "Failed"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1102
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:90
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:766
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:91
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:767
 msgid "Account"
 msgstr ""
 
@@ -3267,8 +3302,8 @@ msgid "Notifications"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1560
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:88
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:763
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:89
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:764
 msgid "Post"
 msgstr ""
 
@@ -3837,6 +3872,19 @@ msgstr ""
 msgid "Account not found."
 msgstr ""
 
+#: pro/backend/app/HTTP/Controllers/AiPromptConfigController.php:70
+msgid "The AI prompt does not exist."
+msgstr ""
+
+#: pro/backend/app/HTTP/Controllers/CalendarController.php:19
+msgid "The month must be in the \"month/year\" format, for example \"11/2026\"."
+msgstr ""
+
+#: pro/backend/app/HTTP/Controllers/GroupController.php:145
+#: pro/backend/app/HTTP/Controllers/GroupController.php:159
+msgid "The group does not exist."
+msgstr ""
+
 #: pro/backend/app/HTTP/Controllers/SettingsController.php:30
 msgid "Invalid notification settings!"
 msgstr ""
@@ -3846,98 +3894,97 @@ msgid "Please add at least one valid email address."
 msgstr ""
 
 #. translators: 1: platform name, 2: post title
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:85
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:86
 #, php-format
 msgid "[Bit Social] Post failed on %1$s — \"%2$s\""
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:95
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:96
 msgid "A social post failed to publish"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:96
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:97
 msgid "Your scheduled post could not be published. Details are below."
 msgstr ""
 
 #. translators: %d: number of posts that were not published.
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:128
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:129
 #, php-format
 msgid "[Bit Social] %d post was not published"
 msgid_plural "[Bit Social] %d posts were not published"
 msgstr[0] ""
 msgstr[1] ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:138
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:139
 msgid "Scheduled posts were not published"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:139
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:140
 msgid "WP-Cron did not run in time, so these posts were marked Missed instead of being published."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:148
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:149
 msgid "Time unknown"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:151
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:152
 msgid "Missed posts"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:155
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:156
 msgid "Nothing was deleted — you can still publish each one by hand from the Schedules or Share Now list. To stop this happening, set up a real server cron."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:173
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:174
 msgid "Digest report is turned off."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:178
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:179
 msgid "No valid recipient email address is configured."
 msgstr ""
 
 #. translators: 1: published count, 2: failed count
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:218
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:219
 #, php-format
 msgid "[Bit Social] Report — %1$d published, %2$d failed"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:224
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:225
 msgid "Your social posting report"
 msgstr ""
 
 #. translators: 1: a date range, 2: period label e.g. "last 30 days"
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:227
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:228
 #, php-format
 msgid "%1$s · %2$s"
 msgstr ""
 
 #. translators: %s: a formatted date/time
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:231
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:232
 #, php-format
 msgid "Last report: %s"
 msgstr ""
 
-#. translators: %s: a formatted date/time
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:232
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:233
 msgid "never (first report)"
 msgstr ""
 
 #. translators: 1: published count, 2: failed count
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:249
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:250
 #, php-format
 msgid "Digest report sent — %1$d published, %2$d failed."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:256
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:257
 msgid "The email could not be sent. Please check your SMTP setup."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:342
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:343
 msgid "By platform"
 msgstr ""
 
 #. translators: %d: number of days
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:380
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:381
 #, php-format
 msgid "%d day"
 msgid_plural "%d days"
@@ -3945,7 +3992,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of months
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:383
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:384
 #, php-format
 msgid "%d month"
 msgid_plural "%d months"
@@ -3953,7 +4000,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of weeks
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:386
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:387
 #, php-format
 msgid "%d week"
 msgid_plural "%d weeks"
@@ -3961,67 +4008,67 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: a period like "7 days"
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:390
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:391
 #, php-format
 msgid "last %s"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:454
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:455
 msgid "Image upload failed: "
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:467
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:468
 msgid "Post publication failed"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:595
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:596
 msgid "(unknown post)"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:629
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:630
 msgid "Direct share"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:668
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:683
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:702
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:669
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:684
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:703
 msgid "WP Schedule"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:717
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:718
 msgid "By operation"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:720
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:721
 msgid "Operation"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:760
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:761
 msgid "Failed posts"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:767
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:768
 msgid "When"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:810
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:811
 msgid "Published posts"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:892
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:893
 msgid "Review logs in dashboard"
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:898
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:899
 msgid "This is an automated message from Bit Social."
 msgstr ""
 
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:927
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:928
 msgid "Success rate"
 msgstr ""
 
 #. translators: %d: number of additional rows not shown in the email
-#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:1058
+#: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:1059
 #, php-format
 msgid "See %d more in logs"
 msgid_plural "See %d more in logs"
@@ -4129,9 +4176,22 @@ msgstr ""
 msgid "Bit Social License will expire in %s days"
 msgstr ""
 
-#. translators: %s: number of days until license expiry
 #: pro/backend/app/Update/Updater.php:63
 msgid "Bit Social License is expired"
+msgstr ""
+
+#: pro/backend/app/Views/FreeUpdateNotice.php:32
+#: pro/backend/app/Views/FreeUpdateNotice.php:43
+msgid "Update Bit Social"
+msgstr ""
+
+#: pro/backend/app/Views/FreeUpdateNotice.php:33
+#: pro/backend/app/Views/FreeUpdateNotice.php:44
+msgid "This version of Bit Social Pro needs a newer version of Bit Social. Bit Social Pro stays off until you update Bit Social."
+msgstr ""
+
+#: pro/backend/app/Views/FreeUpdateNotice.php:45
+msgid "Ask your network administrator to update Bit Social."
 msgstr ""
 
 #: pro/backend/bootstrap.php:16

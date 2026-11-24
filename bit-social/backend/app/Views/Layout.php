@@ -13,6 +13,7 @@ class Layout
     public function __construct()
     {
         Hooks::addAction('in_admin_header', [$this, 'removeAdminNotices']);
+        Hooks::addAction('in_admin_header', [$this, 'keepProUpdateNotice'], PHP_INT_MAX);
         Hooks::addAction('admin_menu', [new SideBarMenu(), 'addMenu']);
         // Hooks::addAction('admin_menu', [new SideBarMenu(), 'addOfferMenuItem']);
         // Hooks::addAction('admin_head', [new SideBarMenu(), 'addOfferButtonStyle']);
@@ -63,6 +64,22 @@ class Layout
 
         remove_all_actions('admin_notices');
         remove_all_actions('all_admin_notices');
+    }
+
+    /**
+     * Adds the Pro update notice again on the plugin's own screen.
+     *
+     * Free and Pro both remove all notices on this screen. This runs after both
+     * of them, so the one notice that explains why a Pro screen fails stays.
+     */
+    public function keepProUpdateNotice()
+    {
+        global $plugin_page;
+        if (empty($plugin_page) || strpos($plugin_page, Config::SLUG) === false) {
+            return;
+        }
+
+        (new ProUpdateNotice())->register();
     }
 
     /**

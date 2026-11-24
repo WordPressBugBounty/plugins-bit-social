@@ -285,8 +285,8 @@ class ScheduleSummary
     }
 
     /**
-     * The query builder hands back a bare model for a single row and `false`
-     * for none, so every caller needs the result as a list.
+     * The query builder hands back a Collection, and older call paths can still
+     * hand back a bare model or `false`, so every caller needs it as a list.
      *
      * @param mixed $result
      *
@@ -294,10 +294,6 @@ class ScheduleSummary
      */
     private static function rows($result)
     {
-        if (empty($result)) {
-            return [];
-        }
-
-        return \is_array($result) ? $result : [$result];
+        return Rows::toList($result);
     }
 }

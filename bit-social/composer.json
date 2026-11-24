@@ -18,8 +18,8 @@
     "reset": "composer clean && composer install",
     "lint": "./vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php",
     "unused:variable": "phpcs -p --standard=VariableAnalysis ./backend",
-    "free-compat": "./vendor/bin/phpcs -p ./backend --standard=PHPCompatibilityWP --runtime-set testVersion 7.4-",
-    "pro-compat": "./vendor/bin/phpcs -p ./pro/backend --standard=PHPCompatibilityWP --runtime-set testVersion 7.4-",
+    "free-compat": "./vendor/bin/phpcs -p ./backend --standard=PHPCompatibilityWP --runtime-set testVersion 8.0-",
+    "pro-compat": "./vendor/bin/phpcs -p ./pro/backend --standard=PHPCompatibilityWP --runtime-set testVersion 8.0-",
     "test:unit": "./vendor/bin/phpunit --testdox --colors=always tests/ --exclude-group db",
     "compat": "composer free-compat && composer pro-compat",
     "social": "./vendor/wp-cli/wp-cli/bin/wp bit-social",
@@ -45,10 +45,11 @@
     }
   },
   "require": {
-    "bitapps/wp-validator": "1.2.3",
-    "bitapps/wp-database": "1.5",
+    "php": ">=8.0",
+    "bitapps/wp-validator": "1.2.4",
+    "bitapps/wp-database": "^2.0",
     "typisttech/imposter-plugin": "*",
-    "bitapps/wp-kit": "^2.1",
+    "bitapps/wp-kit": "^2.5",
     "bitapps/wp-telemetry": "^2.1"
   },
   "extra": {

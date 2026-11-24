@@ -67,7 +67,7 @@ trait Common
 
         $schedules = Schedule::whereIn('id', (array) $scheduleIds)->get(['id', 'config']);
 
-        foreach ((array) $schedules as $schedule) {
+        foreach ($schedules as $schedule) {
             $accountsConfig = $schedule->config['accounts'] ?? [];
 
             if (!$this->canUseRequestedAccounts($accountsConfig)) {

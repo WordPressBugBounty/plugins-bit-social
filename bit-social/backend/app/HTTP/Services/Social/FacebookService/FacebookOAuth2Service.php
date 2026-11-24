@@ -155,10 +155,6 @@ class FacebookOAuth2Service implements AuthServiceInterface
             $accountIds = $arr->pluck($pageAndGroup, 'account_id');
             $existAccountIds = Account::whereIn('account_id', $accountIds)->get('account_id');
 
-            if (!\is_array($existAccountIds)) {
-                $existAccountIds = [];
-            }
-
             $existAccountIds = $arr->pluck($existAccountIds, 'account_id');
 
             foreach ($pageAndGroup as $item) {

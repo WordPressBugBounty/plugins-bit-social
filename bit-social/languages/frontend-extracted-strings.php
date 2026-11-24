@@ -1027,11 +1027,11 @@ return [
 
     'Click Here' => __('Click Here', 'bit-social'),
 
+    'Improvements' => __('Improvements', 'bit-social'),
+
     'Fixed' => __('Fixed', 'bit-social'),
 
     'Features' => __('Features', 'bit-social'),
-
-    'Improvements' => __('Improvements', 'bit-social'),
 
     'More' => __('More', 'bit-social'),
 

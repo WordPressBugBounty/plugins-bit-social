@@ -71,7 +71,7 @@ class CustomAppController
                 'icon_url'    => $appInfo->icon_url ?? null,
                 'apiVersion'  => $apiVersion,
                 // Mastodon only: the server that the app belongs to.
-                'serverUrl'   => isset($validatedData->serverUrl) ? $validatedData->serverUrl : null,
+                'serverUrl' => isset($validatedData->serverUrl) ? $validatedData->serverUrl : null,
             ])),
             'status' => 1,
         ];
@@ -97,20 +97,16 @@ class CustomAppController
 
         $customAppList = [];
 
-        if (\is_array($customApps)) {
-            foreach ($customApps as $customApp) {
-                $platformCredential = $this->extractCredentials($customApp->credential);
+        foreach ($customApps as $customApp) {
+            $platformCredential = $this->extractCredentials($customApp->credential);
 
-                $customApp = [
-                    'id'         => $customApp->id,
-                    'name'       => $customApp->name,
-                    'platform'   => $customApp->platform,
-                    'credential' => $platformCredential,
-                    'status'     => $customApp->status,
-                ];
-
-                $customAppList[] = $customApp;
-            }
+            $customAppList[] = [
+                'id'         => $customApp->id,
+                'name'       => $customApp->name,
+                'platform'   => $customApp->platform,
+                'credential' => $platformCredential,
+                'status'     => $customApp->status,
+            ];
         }
 
         if (empty($customAppList)) {
@@ -140,6 +136,12 @@ class CustomAppController
     {
         if ($denied = $this->requireAdmin()) {
             return $denied;
+        }
+
+        // Route binding fills in the key alone, which is enough to delete the
+        // row. delete() on a row that is gone has no WHERE clause, so stop here.
+        if (!$customApp->exists()) {
+            return Response::error(__('The custom app does not exist.', 'bit-social'))->httpStatus(404);
         }
 
         if ($customApp->delete()) {

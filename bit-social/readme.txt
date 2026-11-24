@@ -4,8 +4,8 @@ Contributors: bitpressadmin
 Tags: auto post, cross posting, auto share, social media automation, social media scheduler
 Requires at least: 5.1
 Tested up to: 7.1
-Requires PHP: 7.4
-Stable tag: 1.22.1
+Requires PHP: 8.0
+Stable tag: 1.22.2
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -377,6 +377,13 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.22.2 (November 24, 2026) =
+* Improvements:
+   * PHP: Bit Social now needs PHP 8.0 or later. If your site uses an older version, ask your host to update PHP first.
+* Fixed:
+   * Accounts: If you delete an account or a group in two browser tabs, your other accounts and groups now stay safe.
+   * Accounts, Schedules and AI Prompts: If you change an item that is already deleted, you now see a clear message.
 
 = v1.22.1 (November 19, 2026) =
 * Fixed:

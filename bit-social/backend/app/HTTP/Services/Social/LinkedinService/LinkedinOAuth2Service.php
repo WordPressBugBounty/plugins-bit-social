@@ -9,6 +9,7 @@ use BitApps\Social\HTTP\Services\Traits\LoggerTrait;
 use BitApps\Social\Model\Account;
 use BitApps\Social\Utils\Common;
 use BitApps\Social\Utils\ConnectError;
+use BitApps\Social\Utils\Rows;
 use BitApps\SocialPro\Config as ProConfig;
 
 class LinkedinOAuth2Service
@@ -131,11 +132,7 @@ class LinkedinOAuth2Service
             ->where('details', 'like', '%"urn":"' . $userAccount['urn'] . '"%')
             ->get(['id', 'account_id']);
 
-        if (!\is_array($legacyRows)) {
-            $legacyRows = empty($legacyRows) ? [] : [$legacyRows];
-        }
-
-        foreach ($legacyRows as $row) {
+        foreach (Rows::toList($legacyRows) as $row) {
             if ((string) $row->account_id === (string) $userAccount['account_id']) {
                 continue;
             }
@@ -177,10 +174,6 @@ class LinkedinOAuth2Service
         $accountIds = $arr->pluck($allAccounts, 'account_id');
 
         $existAccountIds = Account::whereIn('account_id', $accountIds)->get('account_id');
-
-        if (!\is_array($existAccountIds)) {
-            $existAccountIds = [];
-        }
 
         $existAccountIds = $arr->pluck($existAccountIds, 'account_id');
 

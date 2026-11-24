@@ -22,7 +22,6 @@ final class TelemetryData
     public static function additionalData($additionalData)
     {
         $accounts = Account::get(['platform', 'account_type', 'status']);
-        $accounts = \is_array($accounts) ? $accounts : [];
         $platformSummary = [];
 
         foreach ($accounts as $account) {

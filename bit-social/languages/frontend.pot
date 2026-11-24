@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Thu Nov 19 2026 10:16:23 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Tue Nov 24 2026 10:38:36 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -2358,44 +2358,46 @@ msgid "Click Here"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:10
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:32
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:44
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:58
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:71
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:93
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:118
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:157
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:185
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:238
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:104
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:129
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:165
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:226
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:265
+msgid "Improvements"
+msgstr ""
+
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:16
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:28
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:50
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:62
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:76
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:89
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:111
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:136
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:175
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:203
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:233
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:256
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:276
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:289
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:307
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:332
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:344
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:272
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:292
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:305
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:323
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:348
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:360
 msgid "Fixed"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:19
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:80
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:105
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:130
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:197
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:232
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:270
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:300
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:318
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:37
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:98
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:123
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:148
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:250
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:286
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:316
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:334
 msgid "Features"
-msgstr ""
-
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:26
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:86
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:111
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:147
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:208
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:249
-msgid "Improvements"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/MoreOptionButton.tsx:99

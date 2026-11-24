@@ -79,11 +79,14 @@ class ScheduleController
 
     public function show(Schedule $schedule)
     {
-        if ($schedule->exists()) {
-            return $schedule;
+        // Route binding fills in the key alone, so the row itself is read here.
+        $schedule = Schedule::findOne(['id' => $schedule->id]);
+
+        if (!$schedule) {
+            return Response::error(__('The schedule does not exist.', 'bit-social'))->httpStatus(404);
         }
 
-        return Response::error($schedule);
+        return $schedule;
     }
 
     public function store(ScheduleStoreRequest $request)
@@ -124,6 +127,13 @@ class ScheduleController
 
     public function update(ScheduleStoreRequest $request, Schedule $schedule)
     {
+        // Route binding fills in the key alone, so the row itself is read here.
+        $schedule = Schedule::findOne(['id' => $schedule->id]);
+
+        if (!$schedule) {
+            return Response::error(__('The schedule does not exist.', 'bit-social'))->httpStatus(404);
+        }
+
         if (!$this->canUseRequestedAccounts($request->accounts)) {
             return $this->accountsNotPermittedResponse();
         }
@@ -186,6 +196,13 @@ class ScheduleController
 
     public function updateStatus(Request $request, Schedule $schedule)
     {
+        // Route binding fills in the key alone, so the row itself is read here.
+        $schedule = Schedule::findOne(['id' => $schedule->id]);
+
+        if (!$schedule) {
+            return Response::error(__('The schedule does not exist.', 'bit-social'))->httpStatus(404);
+        }
+
         // Only manage a schedule whose accounts the current user may use —
         // same per-account gate as creating it (admins/free pass).
         if (!$this->canManageSchedules([$schedule->id])) {
@@ -248,6 +265,13 @@ class ScheduleController
      */
     public function retry(Schedule $schedule)
     {
+        // Route binding fills in the key alone, so the row itself is read here.
+        $schedule = Schedule::findOne(['id' => $schedule->id]);
+
+        if (!$schedule) {
+            return Response::error(__('The schedule does not exist.', 'bit-social'))->httpStatus(404);
+        }
+
         if ((int) $schedule->status !== Schedule::status['MISSED']) {
             return Response::error('Only a missed post can be published again.');
         }
