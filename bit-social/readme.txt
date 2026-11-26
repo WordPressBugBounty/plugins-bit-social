@@ -5,7 +5,7 @@ Tags: auto post, cross posting, auto share, social media automation, social medi
 Requires at least: 5.1
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.22.2
+Stable tag: 1.22.3
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -377,6 +377,10 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.22.3 (November 26, 2026) =
+* Fixed:
+   * AI Prompts: AI images work again. OpenAI removed GPT Image 1, so your saved image prompts now use GPT Image 1.5.
 
 = v1.22.2 (November 24, 2026) =
 * Improvements:

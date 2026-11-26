@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Tue Nov 24 2026 10:38:36 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Thu Nov 26 2026 10:49:55 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1080,7 +1080,7 @@ msgstr ""
 
 #: frontend/src/pages/Accounts/internals/AccountDetailsModal/AccountInfoTab.tsx:69
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:140
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:133
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:113
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:180
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:83
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:93
@@ -1090,7 +1090,7 @@ msgstr ""
 #: frontend/src/pages/Accounts/internals/AccountDetailsModal/AccountInfoTab.tsx:74
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/LineTokenConnection.tsx:50
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:127
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:127
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:107
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:146
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:66
 #: frontend/src/pages/Logs/internals/runColumns.tsx:89
@@ -1332,8 +1332,8 @@ msgid "Are you sure to delete this app?"
 msgstr ""
 
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/AppCard.tsx:62
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:158
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:229
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:138
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:209
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:403
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:511
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:359
@@ -1622,7 +1622,7 @@ msgid "Create a group to publish to several accounts at once."
 msgstr ""
 
 #: frontend/src/pages/AiHub/AiHub.free.tsx:22
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:248
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:228
 msgid "How to use AI Prompts?"
 msgstr ""
 
@@ -1673,12 +1673,12 @@ msgid "Failed to create prompt"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:86
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:124
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:104
 msgid "Text"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:87
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:124
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:104
 msgid "Image"
 msgstr ""
 
@@ -1691,7 +1691,7 @@ msgid "Create New Prompt"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:115
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:116
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:96
 #: frontend/src/pages/Logs/internals/runColumns.tsx:78
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:246
 #: frontend/src/pages/Schedules/internals/Settings.tsx:93
@@ -1730,7 +1730,7 @@ msgid "Please enter a prompt"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/AiPromptConfigModal.tsx:157
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:148
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:128
 msgid "Prompt"
 msgstr ""
 
@@ -1738,172 +1738,176 @@ msgstr ""
 msgid "Fallback Content"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:110
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:90
 msgid "ID"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:138
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:128
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:118
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:140
 msgid "Model"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:156
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:136
 msgid "Are you sure you want to delete this prompt config?"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:161
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:141
 #: frontend/src/pages/Schedules/internals/ScheduleCard.tsx:103
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:406
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:362
 msgid "Delete?"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:169
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:149
 #: frontend/src/pages/Logs/internals/RunAccounts/RunAccounts.tsx:96
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:423
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:414
 msgid "Action"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:217
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:197
 msgid "Search prompts"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:225
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:205
 msgid "Selected"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:225
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:205
 msgid "items"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:227
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:207
 msgid "Are you sure to delete these prompt configs?"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:232
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:212
 msgid "Delete Prompt Configs"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:256
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:236
 #: frontend/src/pages/Logs/Logs.tsx:290
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:541
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:521
 msgid "Refresh"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:260
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:240
 msgid "Create Prompt"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:288
+#: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:268
 msgid "No prompt configs found!"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:81
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:185
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:217
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:93
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:197
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:229
 msgid "Auto"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:130
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:142
 msgid "Please select a model"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:135
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:147
 msgid "Select your model"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:141
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:153
 msgid "Temperature"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:158
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:170
 msgid ""
 "Temperature controls how creative or predictable the AI’s response is: "
 "lower = predictable, higher = creative. For GPT-5 models, temperature is "
 "set to 1.0 by default."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:166
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:178
 msgid "Image Size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:167
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:179
 msgid "Please select an image size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:172
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:184
 msgid "Select image size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:179
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:191
 msgid "Quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:180
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:192
 msgid "Please select quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:186
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:198
 msgid "Low"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:187
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:199
 msgid "Medium"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:188
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:200
 msgid "High"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:190
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:202
 msgid "Select quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:194
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:206
 msgid ""
 "Higher quality generates more detailed images but may take longer to "
 "process."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:199
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:211
 msgid "Output Format"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:207
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:219
 msgid "Select output format"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:213
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:225
 msgid "Background"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:218
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:230
 msgid "Opaque"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:219
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:233
 msgid "Transparent"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:221
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:237
 msgid "Select background"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:225
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:242
 msgid "Transparent background requires PNG or WebP format."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:230
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:243
+msgid "This model does not support a transparent background."
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:248
 msgid "Keep image in media library"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:237
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:255
 msgid "Image will be auto-deleted 5 minutes after posting."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:238
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:256
 msgid "Image will be kept in the media library after posting."
 msgstr ""
 
@@ -2358,45 +2362,47 @@ msgid "Click Here"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:10
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:44
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:104
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:129
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:165
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:226
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:265
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:30
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:64
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:124
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:149
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:185
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:246
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:285
 msgid "Improvements"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:16
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:28
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:50
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:62
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:76
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:89
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:111
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:136
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:175
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:203
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:233
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:256
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:272
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:17
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:36
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:48
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:70
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:82
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:96
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:109
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:131
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:156
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:195
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:223
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:253
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:276
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:292
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:305
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:323
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:348
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:360
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:312
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:325
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:343
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:368
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:380
 msgid "Fixed"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:37
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:98
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:123
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:148
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:215
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:250
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:286
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:316
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:334
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:57
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:118
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:143
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:168
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:235
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:270
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:306
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:336
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:354
 msgid "Features"
 msgstr ""
 

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bit Social 1.22.2\n"
+"Project-Id-Version: Bit Social 1.22.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bit-social\n"
 "Last-Translator: Bit Apps <developer@bitapps.pro>\n"
 "Language-Team: Bit Apps <support@bitapps.pro>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-24T10:38:36+00:00\n"
+"POT-Creation-Date: 2026-11-26T10:49:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -84,7 +84,7 @@ msgid "The schedule does not exist."
 msgstr ""
 
 #: backend/app/HTTP/Services/AutoPost/AutoPostRuleService.php:67
-#: languages/frontend-extracted-strings.php:949
+#: languages/frontend-extracted-strings.php:951
 msgid "Auto post"
 msgstr ""
 
@@ -135,7 +135,7 @@ msgstr ""
 
 #: backend/app/Views/PluginPageActions.php:19
 #: backend/app/Views/SideBarMenu.php:119
-#: languages/frontend-extracted-strings.php:929
+#: languages/frontend-extracted-strings.php:931
 msgid "Settings"
 msgstr ""
 
@@ -177,17 +177,17 @@ msgid "Accounts"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:70
-#: languages/frontend-extracted-strings.php:1002
+#: languages/frontend-extracted-strings.php:1004
 msgid "AI Prompts"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:77
-#: languages/frontend-extracted-strings.php:1004
+#: languages/frontend-extracted-strings.php:1006
 msgid "WP Auto Post"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:84
-#: languages/frontend-extracted-strings.php:1006
+#: languages/frontend-extracted-strings.php:1008
 msgid "WP Post Schedules"
 msgstr ""
 
@@ -201,17 +201,17 @@ msgid "Share Now"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:98
-#: languages/frontend-extracted-strings.php:1008
+#: languages/frontend-extracted-strings.php:1010
 msgid "Calendar"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:105
-#: languages/frontend-extracted-strings.php:1010
+#: languages/frontend-extracted-strings.php:1012
 msgid "Templates"
 msgstr ""
 
 #: backend/app/Views/SideBarMenu.php:112
-#: languages/frontend-extracted-strings.php:1012
+#: languages/frontend-extracted-strings.php:1014
 msgid "Logs"
 msgstr ""
 
@@ -1829,2035 +1829,2039 @@ msgid "Transparent background requires PNG or WebP format."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:813
-msgid "Keep image in media library"
+msgid "This model does not support a transparent background."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:815
-msgid "Image will be auto-deleted 5 minutes after posting."
+msgid "Keep image in media library"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:817
-msgid "Image will be kept in the media library after posting."
+msgid "Image will be auto-deleted 5 minutes after posting."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:819
-msgid "Connect your key"
+msgid "Image will be kept in the media library after posting."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:821
-msgid "Are you sure to delete connection?"
+msgid "Connect your key"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:823
-msgid "Yes, Disconnect"
+msgid "Are you sure to delete connection?"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:825
-msgid "Disconnect"
+msgid "Yes, Disconnect"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:827
-msgid "Api Key"
+msgid "Disconnect"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:829
-msgid "Enter your api key"
+msgid "Api Key"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:831
-msgid "You can find your API key in"
+msgid "Enter your api key"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:833
-msgid "settings"
+msgid "You can find your API key in"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:835
-msgid "immediately"
+msgid "settings"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:837
-msgid "all posts"
+msgid "immediately"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:839
-msgid "in"
+msgid "all posts"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:841
-msgid "term"
+msgid "in"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:843
-msgid "terms"
+msgid "term"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:845
-msgid "not in"
+msgid "terms"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:847
-msgid "Select All"
+msgid "not in"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:849
-msgid "Facebook, X, Instagram, LinkedIn, Pinterest and more."
+msgid "Select All"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:851
-msgid "Connect an account"
+msgid "Facebook, X, Instagram, LinkedIn, Pinterest and more."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:853
-msgid "Which posts it shares, where they go and what they say."
+msgid "Connect an account"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:855
-msgid "Add a rule"
+msgid "Which posts it shares, where they go and what they say."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:857
-msgid "Every post matching a rule shares itself from then on."
+msgid "Add a rule"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:859
-msgid "Publish a post"
+msgid "Every post matching a rule shares itself from then on."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:861
-msgid "Share every new post automatically"
+msgid "Publish a post"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:863
-msgid "Auto post watches for posts you publish and shares them to the social accounts you choose — no scheduling, no copying links."
+msgid "Share every new post automatically"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:865
-msgid "Ask an administrator to connect a social account to get started."
+msgid "Auto post watches for posts you publish and shares them to the social accounts you choose — no scheduling, no copying links."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:867
-msgid "How auto post works"
+msgid "Ask an administrator to connect a social account to get started."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:869
-msgid "Add a rule first!"
+msgid "How auto post works"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:871
-msgid "Rule"
+msgid "Add a rule first!"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:873
-msgid "Auto Post Settings"
+msgid "Rule"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:875
-msgid "All auto post related settings here."
+msgid "Auto Post Settings"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:877
-msgid "Doc here"
+msgid "All auto post related settings here."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:879
-msgid "The master switch. With it off, no rule shares anything when you publish a post."
+msgid "Doc here"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:881
-msgid "Share posts automatically"
+msgid "The master switch. With it off, no rule shares anything when you publish a post."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:883
-msgid "You have to add a rule first to enable this option!"
+msgid "Share posts automatically"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:885
-msgid "If you don't want to keep the shared post logs, you need to disable the option. Disabling the option prevents you view your insights and you might encounter duplicate posts when you use the schedule module."
+msgid "You have to add a rule first to enable this option!"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:887
-msgid "Enable auto post log"
+msgid "If you don't want to keep the shared post logs, you need to disable the option. Disabling the option prevents you view your insights and you might encounter duplicate posts when you use the schedule module."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:889
-msgid "Auto post rules"
+msgid "Enable auto post log"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:891
-msgid "Each rule picks its own posts, accounts and post content — a post matching two rules is shared by both."
+msgid "Auto post rules"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:893
-msgid "Add rule"
+msgid "Each rule picks its own posts, accounts and post content — a post matching two rules is shared by both."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:895
-msgid "The update could not be started."
+msgid "Add rule"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:897
-msgid "Finish updating Bit Social"
+msgid "The update could not be started."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:899
-msgid "Bit Social and Bit Social Pro are from different versions right now. Auto post reads its settings from both, so it waits for the two to match — your rules and accounts are untouched in the meantime."
+msgid "Finish updating Bit Social"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:901
-msgid "Update now"
+msgid "Bit Social and Bit Social Pro are from different versions right now. Auto post reads its settings from both, so it waits for the two to match — your rules and accounts are untouched in the meantime."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:903
-msgid "You can also update both plugins from the WordPress Plugins screen."
+msgid "Update now"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:905
-msgid "No rules yet. Add one to start sharing new posts automatically."
+msgid "You can also update both plugins from the WordPress Plugins screen."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:907
-msgid "Draft"
+msgid "No rules yet. Add one to start sharing new posts automatically."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:909
-msgid "Rule is active"
+msgid "Draft"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:911
-msgid "Edit"
+msgid "Rule is active"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:913
-msgid "Delete this rule?"
+msgid "Edit"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:915
-msgid "Name required"
+msgid "Delete this rule?"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:917
-msgid "No account selected"
+msgid "Name required"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:919
-msgid "Save as draft"
+msgid "No account selected"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:921
-msgid "Publish rule"
+msgid "Save as draft"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:923
-msgid "Update rule"
+msgid "Publish rule"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:925
-msgid "Add auto post rule"
+msgid "Update rule"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:927
+msgid "Add auto post rule"
+msgstr ""
+
+#: languages/frontend-extracted-strings.php:929
 msgid "Edit auto post rule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:931
+#: languages/frontend-extracted-strings.php:933
 msgid "Accounts & Template"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:933
+#: languages/frontend-extracted-strings.php:935
 msgid "Post filter"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:935
+#: languages/frontend-extracted-strings.php:937
 msgid "Share every post of the types above, or only the ones carrying the categories and tags you pick."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:937
+#: languages/frontend-extracted-strings.php:939
 msgid "All posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:939
+#: languages/frontend-extracted-strings.php:941
 msgid "If post contains any of these taxonomies …"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:941
+#: languages/frontend-extracted-strings.php:943
 msgid "If post doesn't contain any of these taxonomies …"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:943
+#: languages/frontend-extracted-strings.php:945
 msgid "Select categories, tags or terms…"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:945
+#: languages/frontend-extracted-strings.php:947
 msgid "Pick at least one post type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:947
+#: languages/frontend-extracted-strings.php:949
 msgid "Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:951
+#: languages/frontend-extracted-strings.php:953
 msgid "Post Type: Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:953
+#: languages/frontend-extracted-strings.php:955
 msgid "Publishing one of these shares the post."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:955
+#: languages/frontend-extracted-strings.php:957
 msgid "Share posts type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:957
+#: languages/frontend-extracted-strings.php:959
 msgid "Immediately"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:959
+#: languages/frontend-extracted-strings.php:961
 msgid "Delay"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:961
+#: languages/frontend-extracted-strings.php:963
 msgid "Share right away, or wait a while first."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:963
+#: languages/frontend-extracted-strings.php:965
 msgid "Share post delay"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:965
+#: languages/frontend-extracted-strings.php:967
 msgid "Add schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:967
+#: languages/frontend-extracted-strings.php:969
 msgid "Start Date:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:969
+#: languages/frontend-extracted-strings.php:971
 msgid "Post Type:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:971
+#: languages/frontend-extracted-strings.php:973
 msgid "Post Time:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:973
+#: languages/frontend-extracted-strings.php:975
 msgid "Run Times:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:975
+#: languages/frontend-extracted-strings.php:977
 msgid "Click here to know more about Calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:977
+#: languages/frontend-extracted-strings.php:979
 msgid "Bit Social Pro adds a calendar view of everything queued and already shared."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:979
+#: languages/frontend-extracted-strings.php:981
 msgid "See scheduled and published posts month by month"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:981
+#: languages/frontend-extracted-strings.php:983
 msgid "Spot gaps and clashes across all your accounts at once"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:983
+#: languages/frontend-extracted-strings.php:985
 msgid "Open any post from the calendar to edit it"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:985
+#: languages/frontend-extracted-strings.php:987
 msgid "Your schedules and their history are already listed on the"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:987
+#: languages/frontend-extracted-strings.php:989
 msgid "Schedules page"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:989
+#: languages/frontend-extracted-strings.php:991
 msgid "Content calendar"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:991
+#: languages/frontend-extracted-strings.php:993
 msgid "Preview of the Calendar screen in Bit Social Pro"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:993
+#: languages/frontend-extracted-strings.php:995
 msgid "Oops !"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:995
+#: languages/frontend-extracted-strings.php:997
 msgid "404 - Not Found"
 msgstr ""
 
 #. translators: %s: placeholder value
-#: languages/frontend-extracted-strings.php:998
+#: languages/frontend-extracted-strings.php:1000
 #, php-format
 msgid "Redirecting Home in %s second"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1000
+#: languages/frontend-extracted-strings.php:1002
 msgid "Go The Home"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1014
+#: languages/frontend-extracted-strings.php:1016
 msgid "Opt-In For Plugin Improvement"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1016
+#: languages/frontend-extracted-strings.php:1018
 msgid "Accept and continue to help improve the plugin with usage data. You can skip or change your preference anytime."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1018
+#: languages/frontend-extracted-strings.php:1020
 msgid "Terms and conditions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1020
+#: languages/frontend-extracted-strings.php:1022
 msgid "Skip"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1022
+#: languages/frontend-extracted-strings.php:1024
 msgid "Accept and Continue"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1024
+#: languages/frontend-extracted-strings.php:1026
 msgid "What's New?"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1026
+#: languages/frontend-extracted-strings.php:1028
 msgid "For More Details"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1028
+#: languages/frontend-extracted-strings.php:1030
 msgid "Click Here"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1030
+#: languages/frontend-extracted-strings.php:1032
 msgid "Improvements"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1032
+#: languages/frontend-extracted-strings.php:1034
 msgid "Fixed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1034
+#: languages/frontend-extracted-strings.php:1036
 msgid "Features"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1036
+#: languages/frontend-extracted-strings.php:1038
 msgid "More"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1038
+#: languages/frontend-extracted-strings.php:1040
 msgid "The schedule slot passed without a publish attempt"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1040
+#: languages/frontend-extracted-strings.php:1042
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:347
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:722
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:926
 msgid "Published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1042
+#: languages/frontend-extracted-strings.php:1044
 msgid "No message returned — open for the full response"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1044
+#: languages/frontend-extracted-strings.php:1046
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:92
 msgid "Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1046
+#: languages/frontend-extracted-strings.php:1048
 msgid "Facebook"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1048
+#: languages/frontend-extracted-strings.php:1050
 msgid "Linkedin"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1050
+#: languages/frontend-extracted-strings.php:1052
 msgid "Google Business Profile"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1052
+#: languages/frontend-extracted-strings.php:1054
 msgid "Pinterest"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1054
+#: languages/frontend-extracted-strings.php:1056
 msgid "Discord"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1056
+#: languages/frontend-extracted-strings.php:1058
 msgid "Tumblr"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1058
+#: languages/frontend-extracted-strings.php:1060
 msgid "X (twitter)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1060
+#: languages/frontend-extracted-strings.php:1062
 msgid "Instagram"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1062
+#: languages/frontend-extracted-strings.php:1064
 msgid "Threads"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1064
+#: languages/frontend-extracted-strings.php:1066
 msgid "Mastodon"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1066
+#: languages/frontend-extracted-strings.php:1068
 msgid "Filter"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1068
+#: languages/frontend-extracted-strings.php:1070
 msgid "Reset"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1070
+#: languages/frontend-extracted-strings.php:1072
 msgid "Logs filter"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1072
+#: languages/frontend-extracted-strings.php:1074
 msgid "Date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1074
+#: languages/frontend-extracted-strings.php:1076
 msgid "Status"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1076
+#: languages/frontend-extracted-strings.php:1078
 msgid "Success"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1078
+#: languages/frontend-extracted-strings.php:1080
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:99
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:769
 msgid "Error"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1080
+#: languages/frontend-extracted-strings.php:1082
 msgid "Missed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1082
+#: languages/frontend-extracted-strings.php:1084
 msgid "Filter:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1084
+#: languages/frontend-extracted-strings.php:1086
 msgid "Search"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1086
+#: languages/frontend-extracted-strings.php:1088
 msgid "to"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1088
+#: languages/frontend-extracted-strings.php:1090
 msgid "Search logs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1090
+#: languages/frontend-extracted-strings.php:1092
 msgid "Search by account, post, schedule or error"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1092
+#: languages/frontend-extracted-strings.php:1094
 msgid "published"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1094
+#: languages/frontend-extracted-strings.php:1096
 msgid "failed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1096
+#: languages/frontend-extracted-strings.php:1098
 msgid "missed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1098
+#: languages/frontend-extracted-strings.php:1100
 msgid "Retrying…"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1100
+#: languages/frontend-extracted-strings.php:1102
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:348
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:723
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:927
 msgid "Failed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1102
+#: languages/frontend-extracted-strings.php:1104
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:91
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:767
 msgid "Account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1104
+#: languages/frontend-extracted-strings.php:1106
 msgid "Unknown account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1106
+#: languages/frontend-extracted-strings.php:1108
 msgid "Copy details"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1108
+#: languages/frontend-extracted-strings.php:1110
 msgid "Stored response"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1110
+#: languages/frontend-extracted-strings.php:1112
 msgid "No details recorded"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1112
+#: languages/frontend-extracted-strings.php:1114
 msgid "Open the published post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1114
+#: languages/frontend-extracted-strings.php:1116
 msgid "No post link was recorded"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1116
+#: languages/frontend-extracted-strings.php:1118
 msgid "Visit"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1118
+#: languages/frontend-extracted-strings.php:1120
 msgid "Publish this account again"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1120
+#: languages/frontend-extracted-strings.php:1122
 msgid "Related schedule was deleted"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1122
+#: languages/frontend-extracted-strings.php:1124
 msgid "Retry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1124
+#: languages/frontend-extracted-strings.php:1126
 msgid "By"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1126
+#: languages/frontend-extracted-strings.php:1128
 msgid "Created by"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1128
+#: languages/frontend-extracted-strings.php:1130
 msgid "Result"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1130
+#: languages/frontend-extracted-strings.php:1132
 msgid "Publishing to the accounts that did not go out"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1132
+#: languages/frontend-extracted-strings.php:1134
 msgid "Retry every account that did not publish"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1134
+#: languages/frontend-extracted-strings.php:1136
 msgid "Actions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1136
+#: languages/frontend-extracted-strings.php:1138
 msgid "Deleted schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1138
+#: languages/frontend-extracted-strings.php:1140
 msgid "Auto post - Post ID:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1140
+#: languages/frontend-extracted-strings.php:1142
 msgid "Custom written content"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1142
+#: languages/frontend-extracted-strings.php:1144
 msgid "No post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1144
+#: languages/frontend-extracted-strings.php:1146
 msgid "Hide accounts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1146
+#: languages/frontend-extracted-strings.php:1148
 msgid "Show accounts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1148
+#: languages/frontend-extracted-strings.php:1150
 msgid "Retry sent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1150
+#: languages/frontend-extracted-strings.php:1152
 msgid "Retry failed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1152
+#: languages/frontend-extracted-strings.php:1154
 msgid "Details copied"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1154
+#: languages/frontend-extracted-strings.php:1156
 msgid "Could not copy — select the text and copy it"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1156
+#: languages/frontend-extracted-strings.php:1158
 msgid "selected"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1158
+#: languages/frontend-extracted-strings.php:1160
 msgid "1 account entry"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1160
+#: languages/frontend-extracted-strings.php:1162
 msgid "account entries"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1162
+#: languages/frontend-extracted-strings.php:1164
 msgid "account entries will be permanently deleted."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1164
+#: languages/frontend-extracted-strings.php:1166
 msgid "logs?"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1166
+#: languages/frontend-extracted-strings.php:1168
 msgid "Documentation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1168
+#: languages/frontend-extracted-strings.php:1170
 msgid "Nothing published yet — runs show up here as your schedules fire"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1170
+#: languages/frontend-extracted-strings.php:1172
 msgid "Active Account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1172
+#: languages/frontend-extracted-strings.php:1174
 msgid "Published Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1174
+#: languages/frontend-extracted-strings.php:1176
 msgid "Active Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1176
+#: languages/frontend-extracted-strings.php:1178
 msgid "Welcome to Bit Social"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1178
+#: languages/frontend-extracted-strings.php:1180
 msgid "Thanks for using Bit Social"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1180
+#: languages/frontend-extracted-strings.php:1182
 msgid "Smart solution for WordPress post Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1182
+#: languages/frontend-extracted-strings.php:1184
 msgid "Minute"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1184
+#: languages/frontend-extracted-strings.php:1186
 msgid "Hour"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1186
+#: languages/frontend-extracted-strings.php:1188
 msgid "Day"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1188
+#: languages/frontend-extracted-strings.php:1190
 msgid "Week"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1190
+#: languages/frontend-extracted-strings.php:1192
 msgid "Month"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1192
+#: languages/frontend-extracted-strings.php:1194
 msgid "Year"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1194
+#: languages/frontend-extracted-strings.php:1196
 msgid "Select Images"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1196
+#: languages/frontend-extracted-strings.php:1198
 msgid "Select Custom Images"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1198
+#: languages/frontend-extracted-strings.php:1200
 msgid "Customize post message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1200
+#: languages/frontend-extracted-strings.php:1202
 msgid "Prompt Name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1202
+#: languages/frontend-extracted-strings.php:1204
 msgid "Custom Images"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1204
+#: languages/frontend-extracted-strings.php:1206
 msgid "Add a button"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1206
+#: languages/frontend-extracted-strings.php:1208
 msgid "Customize post title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1208
+#: languages/frontend-extracted-strings.php:1210
 msgid "Post Link"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1210
+#: languages/frontend-extracted-strings.php:1212
 msgid "Share the post link on Pinterest"
 msgstr ""
 
 #. translators: %s: placeholder value
-#: languages/frontend-extracted-strings.php:1213
+#: languages/frontend-extracted-strings.php:1215
 #, php-format
 msgid "Bit Social Pro writes and schedules the %s post for every account you connect."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1215
+#: languages/frontend-extracted-strings.php:1217
 msgid "A custom message, image and posting type per platform"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1217
+#: languages/frontend-extracted-strings.php:1219
 msgid "Auto post and scheduled posts to every connected account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1219
+#: languages/frontend-extracted-strings.php:1221
 msgid "A preview of the post as that platform will show it"
 msgstr ""
 
 #. translators: %s: placeholder value
-#: languages/frontend-extracted-strings.php:1222
+#: languages/frontend-extracted-strings.php:1224
 #, php-format
 msgid "The free version posts to Facebook and LinkedIn. %s accounts stay connected and keep their settings, but they are skipped until Pro is active again."
 msgstr ""
 
 #. translators: %s: placeholder value
-#: languages/frontend-extracted-strings.php:1225
+#: languages/frontend-extracted-strings.php:1227
 #, php-format
 msgid "%s templates are a Pro feature"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1227
+#: languages/frontend-extracted-strings.php:1229
 msgid "First reply"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1229
+#: languages/frontend-extracted-strings.php:1231
 msgid "Add video"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1231
+#: languages/frontend-extracted-strings.php:1233
 msgid "Upload"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1233
+#: languages/frontend-extracted-strings.php:1235
 msgid "Privacy settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1235
+#: languages/frontend-extracted-strings.php:1237
 msgid "Public to everyone"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1237
+#: languages/frontend-extracted-strings.php:1239
 msgid "Mutual follow friends"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1239
+#: languages/frontend-extracted-strings.php:1241
 msgid "Follower of creator"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1241
+#: languages/frontend-extracted-strings.php:1243
 msgid "Self only"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1243
+#: languages/frontend-extracted-strings.php:1245
 msgid "Others"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1245
+#: languages/frontend-extracted-strings.php:1247
 msgid "Allow Comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1247
+#: languages/frontend-extracted-strings.php:1249
 msgid "Allow Duet"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1249
+#: languages/frontend-extracted-strings.php:1251
 msgid "Allow Stitch"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1251
+#: languages/frontend-extracted-strings.php:1253
 msgid "Schedule Share"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1253
+#: languages/frontend-extracted-strings.php:1255
 msgid "Scheduled Direct Share"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1255
+#: languages/frontend-extracted-strings.php:1257
 msgid "All times"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1257
+#: languages/frontend-extracted-strings.php:1259
 msgid "Today"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1259
+#: languages/frontend-extracted-strings.php:1261
 msgid "last 7 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1261
+#: languages/frontend-extracted-strings.php:1263
 msgid "last 15 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1263
+#: languages/frontend-extracted-strings.php:1265
 msgid "last 30 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1265
+#: languages/frontend-extracted-strings.php:1267
 msgid "last 90 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1267
+#: languages/frontend-extracted-strings.php:1269
 msgid "last 180 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1269
+#: languages/frontend-extracted-strings.php:1271
 msgid "last 365 days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1271
+#: languages/frontend-extracted-strings.php:1273
 msgid "custom date range"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1273
+#: languages/frontend-extracted-strings.php:1275
 msgid "By the published time of the posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1275
+#: languages/frontend-extracted-strings.php:1277
 msgid "Select publish date"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1277
+#: languages/frontend-extracted-strings.php:1279
 msgid "By post type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1279
+#: languages/frontend-extracted-strings.php:1281
 msgid "Select post type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1281
+#: languages/frontend-extracted-strings.php:1283
 msgid "By the post category and tag"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1283
+#: languages/frontend-extracted-strings.php:1285
 msgid "Select category or tag"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1285
+#: languages/frontend-extracted-strings.php:1287
 msgid "Select Specific Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1287
+#: languages/frontend-extracted-strings.php:1289
 msgid "Post ID: Post Title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1289
+#: languages/frontend-extracted-strings.php:1291
 msgid "Posts matched by current filters"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1291
+#: languages/frontend-extracted-strings.php:1293
 msgid "Start"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1293
+#: languages/frontend-extracted-strings.php:1295
 msgid "Next post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1295
+#: languages/frontend-extracted-strings.php:1297
 msgid "Are you sure you want to delete this schedule?"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1297
+#: languages/frontend-extracted-strings.php:1299
 msgid "Randomly, without repeats"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1299
+#: languages/frontend-extracted-strings.php:1301
 msgid "Randomly"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1301
+#: languages/frontend-extracted-strings.php:1303
 msgid "Oldest post first"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1303
+#: languages/frontend-extracted-strings.php:1305
 msgid "Newest post first"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1305
+#: languages/frontend-extracted-strings.php:1307
 msgid "Oldest post first, including upcoming posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1307
+#: languages/frontend-extracted-strings.php:1309
 msgid "Starts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1309
+#: languages/frontend-extracted-strings.php:1311
 msgid "Posts every"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1311
+#: languages/frontend-extracted-strings.php:1313
 msgid "Once, then stops"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1313
+#: languages/frontend-extracted-strings.php:1315
 msgid "Order"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1315
+#: languages/frontend-extracted-strings.php:1317
 msgid "Quiet hours"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1317
+#: languages/frontend-extracted-strings.php:1319
 msgid "Skips"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1319
+#: languages/frontend-extracted-strings.php:1321
 msgid "Hide details"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1321
+#: languages/frontend-extracted-strings.php:1323
 msgid "Show details"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1323
+#: languages/frontend-extracted-strings.php:1325
 msgid "Created At"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1325
+#: languages/frontend-extracted-strings.php:1327
 msgid "Interval"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1327
+#: languages/frontend-extracted-strings.php:1329
 msgid "Next Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1329
+#: languages/frontend-extracted-strings.php:1331
 msgid "In Progress"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1331
+#: languages/frontend-extracted-strings.php:1333
 msgid "Completed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1333
+#: languages/frontend-extracted-strings.php:1335
 msgid "Nothing was published — WP-Cron ran after the scheduled time. Open the logs to retry it, and set up a real server cron to keep posts on time."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1335
+#: languages/frontend-extracted-strings.php:1337
 msgid "Paused"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1337
+#: languages/frontend-extracted-strings.php:1339
 msgid "Auto Post shares one post, so there is nothing to repeat. Retry it from the logs."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1339
+#: languages/frontend-extracted-strings.php:1341
 msgid "Re-schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1341
+#: languages/frontend-extracted-strings.php:1343
 msgid "See logs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1343
+#: languages/frontend-extracted-strings.php:1345
 msgid "Search schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1345
+#: languages/frontend-extracted-strings.php:1347
 msgid "Are you sure to delete this logs?"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1347
+#: languages/frontend-extracted-strings.php:1349
 msgid "Delete Logs"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1349
+#: languages/frontend-extracted-strings.php:1351
 msgid "How to create schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1351
+#: languages/frontend-extracted-strings.php:1353
 msgid "Create Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1353
+#: languages/frontend-extracted-strings.php:1355
 msgid "No schedule found!"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1355
+#: languages/frontend-extracted-strings.php:1357
 msgid "Monday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1357
+#: languages/frontend-extracted-strings.php:1359
 msgid "Tuesday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1359
+#: languages/frontend-extracted-strings.php:1361
 msgid "Wednesday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1361
+#: languages/frontend-extracted-strings.php:1363
 msgid "Thursday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1363
+#: languages/frontend-extracted-strings.php:1365
 msgid "Friday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1365
+#: languages/frontend-extracted-strings.php:1367
 msgid "Saturday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1367
+#: languages/frontend-extracted-strings.php:1369
 msgid "Sunday"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1369
+#: languages/frontend-extracted-strings.php:1371
 msgid "Enter a name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1371
+#: languages/frontend-extracted-strings.php:1373
 msgid "Start date & time"
 msgstr ""
 
 #. translators: 1: placeholder value, 2: placeholder value
-#: languages/frontend-extracted-strings.php:1374
+#: languages/frontend-extracted-strings.php:1376
 #, php-format
 msgid "Local time: %1$s ; Time Zone: (%2$s)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1376
+#: languages/frontend-extracted-strings.php:1378
 msgid "Post interval"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1378
+#: languages/frontend-extracted-strings.php:1380
 msgid "If your start time has passed, updating the interval will set your next post to local time plus the new interval! For example, current time 06:00 PM, updated Post interval: 2 hours. Next post will be at 08:00 PM."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1380
+#: languages/frontend-extracted-strings.php:1382
 msgid "Visit our documentation"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1382
+#: languages/frontend-extracted-strings.php:1384
 msgid "Order posts by"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1384
+#: languages/frontend-extracted-strings.php:1386
 msgid "Random order. Each post is used only once."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1386
+#: languages/frontend-extracted-strings.php:1388
 msgid "Randomly without duplicates"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1388
+#: languages/frontend-extracted-strings.php:1390
 msgid "Random order. Posts may repeat."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1390
+#: languages/frontend-extracted-strings.php:1392
 msgid "Starts from earliest posts and moves forward."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1392
+#: languages/frontend-extracted-strings.php:1394
 msgid "Start from the oldest to new posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1394
+#: languages/frontend-extracted-strings.php:1396
 msgid "Publishes from past posts toward newly added / future posts."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1396
+#: languages/frontend-extracted-strings.php:1398
 msgid "Starts from the oldest posts and continues to the latest (including upcoming posts)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1398
+#: languages/frontend-extracted-strings.php:1400
 msgid "Starts from the most recently added posts (based on schedule start date), then goes back to older ones."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1400
+#: languages/frontend-extracted-strings.php:1402
 msgid "Start from the latest to old posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1402
+#: languages/frontend-extracted-strings.php:1404
 msgid "Set a sleep timer"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1404
+#: languages/frontend-extracted-strings.php:1406
 msgid "Set sleep days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1406
+#: languages/frontend-extracted-strings.php:1408
 msgid "Select sleep days"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1408
+#: languages/frontend-extracted-strings.php:1410
 msgid "Please select an account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1410
+#: languages/frontend-extracted-strings.php:1412
 msgid "Cron Setup"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1412
+#: languages/frontend-extracted-strings.php:1414
 msgid "All settings here"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1414
+#: languages/frontend-extracted-strings.php:1416
 msgid "For more accurate results, you must establish a genuine"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1416
+#: languages/frontend-extracted-strings.php:1418
 msgid "Cron job"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1418
+#: languages/frontend-extracted-strings.php:1420
 msgid "on your hosting or server and enable this option to disregard the built-in Cron job.Otherwise, the auto-post and scheduling tools might not operate promptly, and you might have delays."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1420
+#: languages/frontend-extracted-strings.php:1422
 msgid "Cron Job settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1422
+#: languages/frontend-extracted-strings.php:1424
 msgid "For your website, the Cron Job command is:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1424
+#: languages/frontend-extracted-strings.php:1426
 msgid "Activate Bit Social's external cron feature for continuous cron job operation even if there is no user's hit on your website. This cron will automatically awake your website externally and your scheduled post will automatically publish on your desired social platforms!"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1426
+#: languages/frontend-extracted-strings.php:1428
 msgid "Email Notifications"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1428
+#: languages/frontend-extracted-strings.php:1430
 msgid "Get notified by email when a post fails to publish, and receive scheduled reports of your successes and failures."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1430
+#: languages/frontend-extracted-strings.php:1432
 msgid "Bit Social Pro emails you when something goes wrong, so you do not have to go looking."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1432
+#: languages/frontend-extracted-strings.php:1434
 msgid "Email the recipients you choose the moment a post fails"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1434
+#: languages/frontend-extracted-strings.php:1436
 msgid "Email you when WP-Cron ran too late and posts were missed"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1436
+#: languages/frontend-extracted-strings.php:1438
 msgid "Schedule a digest of successes and failures every few days or weeks"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1438
+#: languages/frontend-extracted-strings.php:1440
 msgid "Send a digest on demand to check it works"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1440
+#: languages/frontend-extracted-strings.php:1442
 msgid "Every success and failure is already recorded on the"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1442
+#: languages/frontend-extracted-strings.php:1444
 msgid "Logs page"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1444
+#: languages/frontend-extracted-strings.php:1446
 msgid "Email notifications"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1446
+#: languages/frontend-extracted-strings.php:1448
 msgid "Roles & Access"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1448
+#: languages/frontend-extracted-strings.php:1450
 msgid "Choose which WordPress roles can access Bit Social and trigger auto-post when publishing content. Administrators always have access."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1450
+#: languages/frontend-extracted-strings.php:1452
 msgid "Bit Social Pro opens the plugin up to the roles you choose, instead of administrators alone."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1452
+#: languages/frontend-extracted-strings.php:1454
 msgid "Let editors or authors manage posts and schedules"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1454
+#: languages/frontend-extracted-strings.php:1456
 msgid "Decide which roles trigger auto-post when they publish"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1456
+#: languages/frontend-extracted-strings.php:1458
 msgid "Restrict individual accounts to specific roles"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1458
+#: languages/frontend-extracted-strings.php:1460
 msgid "In the free version only administrators can open Bit Social, so there is no other role to grant access to."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1460
+#: languages/frontend-extracted-strings.php:1462
 msgid "Role-based access"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1462
+#: languages/frontend-extracted-strings.php:1464
 msgid "Please check the form and try again."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1464
+#: languages/frontend-extracted-strings.php:1466
 msgid "Failed to save settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1466
+#: languages/frontend-extracted-strings.php:1468
 msgid "Your notification settings have been updated."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1468
+#: languages/frontend-extracted-strings.php:1470
 msgid "Settings saved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1470
+#: languages/frontend-extracted-strings.php:1472
 msgid "Digest report sent"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1472
+#: languages/frontend-extracted-strings.php:1474
 msgid "Could not send digest report"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1474
+#: languages/frontend-extracted-strings.php:1476
 msgid "Save your changes before sending."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1476
+#: languages/frontend-extracted-strings.php:1478
 msgid "Enable the digest report and save before sending."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1478
+#: languages/frontend-extracted-strings.php:1480
 msgid "Enable email notifications first."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1480
+#: languages/frontend-extracted-strings.php:1482
 msgid "Turn on the digest report to set how often it is sent."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1482
+#: languages/frontend-extracted-strings.php:1484
 msgid "Last sent:"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1484
+#: languages/frontend-extracted-strings.php:1486
 msgid "Never"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1486
+#: languages/frontend-extracted-strings.php:1488
 msgid "Activate Bit SMTP"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1488
+#: languages/frontend-extracted-strings.php:1490
 msgid "Install Bit SMTP"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1490
+#: languages/frontend-extracted-strings.php:1492
 msgid "No SMTP service was detected. By default WordPress emails are often blocked or marked as spam, so failure alerts and digest reports may not be delivered. We recommend Bit SMTP — our free WordPress SMTP plugin — to send emails reliably."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1492
+#: languages/frontend-extracted-strings.php:1494
 msgid "SMTP is not set up"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1494
+#: languages/frontend-extracted-strings.php:1496
 msgid "Enable email notifications"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1496
+#: languages/frontend-extracted-strings.php:1498
 msgid "Comma separated email addresses that should receive notifications."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1498
+#: languages/frontend-extracted-strings.php:1500
 msgid "Recipients"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1500
+#: languages/frontend-extracted-strings.php:1502
 msgid "Receive an email every time a scheduled post fails to publish on a social platform."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1502
+#: languages/frontend-extracted-strings.php:1504
 msgid "Email on failure"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1504
+#: languages/frontend-extracted-strings.php:1506
 msgid "Receive an email when scheduled posts were not published because WP-Cron ran too late."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1506
+#: languages/frontend-extracted-strings.php:1508
 msgid "Email on missed posts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1508
+#: languages/frontend-extracted-strings.php:1510
 msgid "Receive a scheduled summary email with both success and error reports."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1510
+#: languages/frontend-extracted-strings.php:1512
 msgid "Digest report"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1512
+#: languages/frontend-extracted-strings.php:1514
 msgid "Day(s)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1514
+#: languages/frontend-extracted-strings.php:1516
 msgid "Week(s)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1516
+#: languages/frontend-extracted-strings.php:1518
 msgid "Month(s)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1518
+#: languages/frontend-extracted-strings.php:1520
 msgid "Check now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1520
+#: languages/frontend-extracted-strings.php:1522
 msgid "Open Bit Social and view the accounts they are permitted on"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1522
+#: languages/frontend-extracted-strings.php:1524
 msgid "Publish, schedule and share through those accounts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1524
+#: languages/frontend-extracted-strings.php:1526
 msgid "Auto-post their own published content"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1526
+#: languages/frontend-extracted-strings.php:1528
 msgid "Create and manage account groups"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1528
+#: languages/frontend-extracted-strings.php:1530
 msgid "Create and use AI prompts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1530
+#: languages/frontend-extracted-strings.php:1532
 msgid "Connect, reconnect or delete accounts"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1532
+#: languages/frontend-extracted-strings.php:1534
 msgid "Enable or disable an account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1534
+#: languages/frontend-extracted-strings.php:1536
 msgid "Choose which roles may use each account"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1536
+#: languages/frontend-extracted-strings.php:1538
 msgid "Connect or disconnect AI platforms"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1538
+#: languages/frontend-extracted-strings.php:1540
 msgid "Roles allowed to access Bit Social have been updated."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1540
+#: languages/frontend-extracted-strings.php:1542
 msgid "Deselect all"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1542
+#: languages/frontend-extracted-strings.php:1544
 msgid "Select all"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1544
+#: languages/frontend-extracted-strings.php:1546
 msgid "Choose which WordPress roles can access Bit Social. Administrators always have full access."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1546
+#: languages/frontend-extracted-strings.php:1548
 msgid "Allowed roles can"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1548
+#: languages/frontend-extracted-strings.php:1550
 msgid "Only administrators can"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1550
+#: languages/frontend-extracted-strings.php:1552
 msgid "Search and select the roles that can use Bit Social."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1552
+#: languages/frontend-extracted-strings.php:1554
 msgid "Allowed roles"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1554
+#: languages/frontend-extracted-strings.php:1556
 msgid "Search and select roles…"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1556
+#: languages/frontend-extracted-strings.php:1558
 msgid "Cron"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1558
+#: languages/frontend-extracted-strings.php:1560
 msgid "Notifications"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1560
+#: languages/frontend-extracted-strings.php:1562
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:89
 #: pro/backend/app/HTTP/Services/Notification/EmailNotificationService.php:764
 msgid "Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1562
+#: languages/frontend-extracted-strings.php:1564
 msgid "Write your custom post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1564
+#: languages/frontend-extracted-strings.php:1566
 msgid "https://example.com"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1566
+#: languages/frontend-extracted-strings.php:1568
 msgid "Add Image"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1568
+#: languages/frontend-extracted-strings.php:1570
 msgid "Make comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1570
+#: languages/frontend-extracted-strings.php:1572
 msgid "Add a button (optional)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1572
+#: languages/frontend-extracted-strings.php:1574
 msgid "Select Button"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1574
+#: languages/frontend-extracted-strings.php:1576
 msgid "Link for your button*"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1576
+#: languages/frontend-extracted-strings.php:1578
 msgid "Enable to selected image shared"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1578
+#: languages/frontend-extracted-strings.php:1580
 msgid "Add a title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1580
+#: languages/frontend-extracted-strings.php:1582
 msgid "Add a link"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1582
+#: languages/frontend-extracted-strings.php:1584
 msgid "Telegram Media"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1584
+#: languages/frontend-extracted-strings.php:1586
 msgid "Bit Social Pro composes and shares to every connected platform from Share Now."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1586
+#: languages/frontend-extracted-strings.php:1588
 msgid "Write a custom post per platform before sharing"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1588
+#: languages/frontend-extracted-strings.php:1590
 msgid "Attach images and pick the posting type each platform supports"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1590
+#: languages/frontend-extracted-strings.php:1592
 msgid "Share to all of them in one go"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1592
+#: languages/frontend-extracted-strings.php:1594
 msgid "The free version posts to Facebook and LinkedIn; accounts on the other platforms stay connected and keep their settings, but they are skipped until Pro is active again."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1594
+#: languages/frontend-extracted-strings.php:1596
 msgid "Share Now for this platform"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1596
+#: languages/frontend-extracted-strings.php:1598
 msgid "Threads Media"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1598
+#: languages/frontend-extracted-strings.php:1600
 msgid "Add a topic"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1600
+#: languages/frontend-extracted-strings.php:1602
 msgid "e.g. #example"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1602
+#: languages/frontend-extracted-strings.php:1604
 msgid "Write your first reply"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1604
+#: languages/frontend-extracted-strings.php:1606
 msgid "Description"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1606
+#: languages/frontend-extracted-strings.php:1608
 msgid "Share more about your video here"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1608
+#: languages/frontend-extracted-strings.php:1610
 msgid "Enable to the link shared as a card"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1610
+#: languages/frontend-extracted-strings.php:1612
 msgid "Scheduled for"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1612
+#: languages/frontend-extracted-strings.php:1614
 msgid "As soon as it was saved"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1614
+#: languages/frontend-extracted-strings.php:1616
 msgid "Repeats"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1616
+#: languages/frontend-extracted-strings.php:1618
 msgid "Every"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1618
+#: languages/frontend-extracted-strings.php:1620
 msgid "Once only"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1620
+#: languages/frontend-extracted-strings.php:1622
 msgid "Untitled Share Now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1622
+#: languages/frontend-extracted-strings.php:1624
 msgid "Something went wrong!"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1624
+#: languages/frontend-extracted-strings.php:1626
 msgid "Edit Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1626
+#: languages/frontend-extracted-strings.php:1628
 msgid "Setup Schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1628
+#: languages/frontend-extracted-strings.php:1630
 msgid "Edit Share Now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1630
+#: languages/frontend-extracted-strings.php:1632
 msgid "This post was not published because WP-Cron ran after its scheduled time. Set up a real server cron to keep posts on time."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1632
+#: languages/frontend-extracted-strings.php:1634
 msgid "Re-post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1634
+#: languages/frontend-extracted-strings.php:1636
 msgid "It will be posted to the connected accounts right now."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1636
+#: languages/frontend-extracted-strings.php:1638
 msgid "Yes, Publish"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1638
+#: languages/frontend-extracted-strings.php:1640
 msgid "Publish this missed post now?"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1640
+#: languages/frontend-extracted-strings.php:1642
 msgid "Publish now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1642
+#: languages/frontend-extracted-strings.php:1644
 msgid "Confirm"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1644
+#: languages/frontend-extracted-strings.php:1646
 msgid "How to share a post instantly"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1646
+#: languages/frontend-extracted-strings.php:1648
 msgid "Share Post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1648
+#: languages/frontend-extracted-strings.php:1650
 msgid "No Share Post found!"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1650
+#: languages/frontend-extracted-strings.php:1652
 msgid "Continue"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1652
+#: languages/frontend-extracted-strings.php:1654
 msgid "Edit schedule"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1654
+#: languages/frontend-extracted-strings.php:1656
 msgid "Please, insert a valid start date & time first!"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1656
+#: languages/frontend-extracted-strings.php:1658
 msgid "Repeat"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1658
+#: languages/frontend-extracted-strings.php:1660
 msgid "If your start time has passed, updating the interval will set your next post to local time plus the new interval! For example, current time 06:00 PM, updated Post interval:2 hours. Next post will be at 08:00 PM."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1660
+#: languages/frontend-extracted-strings.php:1662
 msgid "Only custom message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1662
+#: languages/frontend-extracted-strings.php:1664
 msgid "Feature image"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1664
+#: languages/frontend-extracted-strings.php:1666
 msgid "Product Image"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1666
+#: languages/frontend-extracted-strings.php:1668
 msgid "All Images"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1668
+#: languages/frontend-extracted-strings.php:1670
 msgid "Prompt Image"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1670
+#: languages/frontend-extracted-strings.php:1672
 msgid "Bluesky Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1672
+#: languages/frontend-extracted-strings.php:1674
 msgid "Custom message settings."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1674
+#: languages/frontend-extracted-strings.php:1676
 msgid "Custom Message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1676
+#: languages/frontend-extracted-strings.php:1678
 msgid "Post styling and type setup."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1678
+#: languages/frontend-extracted-strings.php:1680
 msgid "Posting type"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1680
+#: languages/frontend-extracted-strings.php:1682
 msgid "Your comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1682
+#: languages/frontend-extracted-strings.php:1684
 msgid "Trim Message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1684
+#: languages/frontend-extracted-strings.php:1686
 msgid "Preview"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1686
+#: languages/frontend-extracted-strings.php:1688
 msgid "Discord Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1688
+#: languages/frontend-extracted-strings.php:1690
 msgid "Facebook Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1690
+#: languages/frontend-extracted-strings.php:1692
 msgid "Select an AI prompt for image generation."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1692
+#: languages/frontend-extracted-strings.php:1694
 msgid "Google Business Profile Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1694
+#: languages/frontend-extracted-strings.php:1696
 msgid "Select a post link button."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1696
+#: languages/frontend-extracted-strings.php:1698
 msgid "Instagram Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1698
+#: languages/frontend-extracted-strings.php:1700
 msgid "Instagram media images must be 1.91:1 to 4:5 aspect ratio, 320-1440px resolution (recommended 1080px), and under 8MB."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1700
+#: languages/frontend-extracted-strings.php:1702
 msgid "How images that are too tall or too wide for Instagram are prepared."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1702
+#: languages/frontend-extracted-strings.php:1704
 msgid "Line Template Settings"
 msgstr ""
 
 #. translators: 1: placeholder value
-#: languages/frontend-extracted-strings.php:1705
+#: languages/frontend-extracted-strings.php:1707
 #, php-format
 msgid "Line restricts the length of a post to %1$d characters. If you enable this option, the first %1$d characters of your personalized message will be shared; if not, the limit prevents the post from being shared"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1707
+#: languages/frontend-extracted-strings.php:1709
 msgid "Linkedin Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1709
+#: languages/frontend-extracted-strings.php:1711
 msgid "Mastodon Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1711
+#: languages/frontend-extracted-strings.php:1713
 msgid "Pinterest Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1713
+#: languages/frontend-extracted-strings.php:1715
 msgid "Custom post title."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1715
+#: languages/frontend-extracted-strings.php:1717
 msgid "Post Title"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1717
+#: languages/frontend-extracted-strings.php:1719
 msgid "Post link"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1719
+#: languages/frontend-extracted-strings.php:1721
 msgid "Reply"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1721
+#: languages/frontend-extracted-strings.php:1723
 msgid "Repost"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1723
+#: languages/frontend-extracted-strings.php:1725
 msgid "Like"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1725
+#: languages/frontend-extracted-strings.php:1727
 msgid "@handle.bsky.social"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1727
+#: languages/frontend-extracted-strings.php:1729
 msgid "React"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1729
+#: languages/frontend-extracted-strings.php:1731
 msgid "Forward"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1731
+#: languages/frontend-extracted-strings.php:1733
 msgid "Profile name"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1733
+#: languages/frontend-extracted-strings.php:1735
 msgid "Just Now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1735
+#: languages/frontend-extracted-strings.php:1737
 msgid "Comment"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1737
+#: languages/frontend-extracted-strings.php:1739
 msgid "Share"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1739
+#: languages/frontend-extracted-strings.php:1741
 msgid "Call"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1741
+#: languages/frontend-extracted-strings.php:1743
 msgid "Website"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1743
+#: languages/frontend-extracted-strings.php:1745
 msgid "Directions"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1745
+#: languages/frontend-extracted-strings.php:1747
 msgid "hide"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1747
+#: languages/frontend-extracted-strings.php:1749
 msgid "…see more"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1750
+#: languages/frontend-extracted-strings.php:1752
 msgid ""
 "Start writing and your post will appear here..\n"
 "You can add images, links, #hashtags and emojis 😎"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1753
+#: languages/frontend-extracted-strings.php:1755
 msgid "Send"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1755
+#: languages/frontend-extracted-strings.php:1757
 msgid "Your headline"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1757
+#: languages/frontend-extracted-strings.php:1759
 msgid "Now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1759
+#: languages/frontend-extracted-strings.php:1761
 msgid "John Doe and 169 others"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1761
+#: languages/frontend-extracted-strings.php:1763
 msgid "4 comments • 1 repost"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1763
+#: languages/frontend-extracted-strings.php:1765
 msgid "Boost"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1765
+#: languages/frontend-extracted-strings.php:1767
 msgid "Favorite"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1767
+#: languages/frontend-extracted-strings.php:1769
 msgid "@username@mastodon.social"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1769
+#: languages/frontend-extracted-strings.php:1771
 msgid "Preview (Coming Soon)"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1771
+#: languages/frontend-extracted-strings.php:1773
 msgid "Coming Soon"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1773
+#: languages/frontend-extracted-strings.php:1775
 msgid "Views"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1775
+#: languages/frontend-extracted-strings.php:1777
 msgid "Reblog"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1777
+#: languages/frontend-extracted-strings.php:1779
 msgid "Bookmark"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1779
+#: languages/frontend-extracted-strings.php:1781
 msgid "@username"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1781
+#: languages/frontend-extracted-strings.php:1783
 msgid "Telegram Template Settings"
 msgstr ""
 
 #. translators: 1: placeholder value
-#: languages/frontend-extracted-strings.php:1784
+#: languages/frontend-extracted-strings.php:1786
 #, php-format
 msgid "Telegram restricts the length of a post to %1$d characters. If you enable this option, the first %1$d characters of your personalized message will be shared; if not, the limit prevents the post from being shared"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1786
+#: languages/frontend-extracted-strings.php:1788
 msgid "threads Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1788
+#: languages/frontend-extracted-strings.php:1790
 msgid "Your reply"
 msgstr ""
 
 #. translators: 1: placeholder value
-#: languages/frontend-extracted-strings.php:1791
+#: languages/frontend-extracted-strings.php:1793
 #, php-format
 msgid "Threads restricts the length of a post to %1$d characters. If you enable this option, the first %1$d characters of your personalized message will be shared; if not, the limit prevents the post from being shared"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1793
+#: languages/frontend-extracted-strings.php:1795
 msgid "Only Message"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1795
+#: languages/frontend-extracted-strings.php:1797
 msgid "PUBLIC TO EVERYONE"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1797
+#: languages/frontend-extracted-strings.php:1799
 msgid "MUTUAL FOLLOW FRIENDS"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1799
+#: languages/frontend-extracted-strings.php:1801
 msgid "FOLLOWER OF CREATOR"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1801
+#: languages/frontend-extracted-strings.php:1803
 msgid "SELF ONLY"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1803
+#: languages/frontend-extracted-strings.php:1805
 msgid "Tiktok Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1805
+#: languages/frontend-extracted-strings.php:1807
 msgid "Who can see your post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1807
+#: languages/frontend-extracted-strings.php:1809
 msgid "Turn this on to let viewers share feedback or engage with your post through comments."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1809
+#: languages/frontend-extracted-strings.php:1811
 msgid "Allow comments"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1811
+#: languages/frontend-extracted-strings.php:1813
 msgid "Enable this to let others create side-by-side reaction or collaboration videos with your post"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1813
+#: languages/frontend-extracted-strings.php:1815
 msgid "Allow others to clip up to 5 seconds of your post for their own content"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1815
+#: languages/frontend-extracted-strings.php:1817
 msgid "Tumblr Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1817
+#: languages/frontend-extracted-strings.php:1819
 msgid "X (Twitter) Template Settings"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1819
+#: languages/frontend-extracted-strings.php:1821
 msgid "Threads Template Settings"
 msgstr ""
 
 #. translators: %s: placeholder value
-#: languages/frontend-extracted-strings.php:1822
+#: languages/frontend-extracted-strings.php:1824
 #, php-format
 msgid "You can setup %s post settings below."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1824
+#: languages/frontend-extracted-strings.php:1826
 msgid "Doc here."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1826
+#: languages/frontend-extracted-strings.php:1828
 msgid "Saving…"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1828
+#: languages/frontend-extracted-strings.php:1830
 msgid "Unsaved changes"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1830
+#: languages/frontend-extracted-strings.php:1832
 msgid "Could not save. Check your connection."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1832
+#: languages/frontend-extracted-strings.php:1834
 msgid "Save failed, retrying…"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1834
+#: languages/frontend-extracted-strings.php:1836
 msgid "Retry now"
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1836
+#: languages/frontend-extracted-strings.php:1838
 msgid "Your Bit Social Pro version controls the usage data setting. Update Bit Social Pro to change it here."
 msgstr ""
 
-#: languages/frontend-extracted-strings.php:1838
+#: languages/frontend-extracted-strings.php:1840
 msgid "Send usage data to Bit Apps to help us improve the plugin. You can stop this at any time."
 msgstr ""
 

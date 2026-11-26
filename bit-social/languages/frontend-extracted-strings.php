@@ -810,6 +810,8 @@ return [
 
     'Transparent background requires PNG or WebP format.' => __('Transparent background requires PNG or WebP format.', 'bit-social'),
 
+    'This model does not support a transparent background.' => __('This model does not support a transparent background.', 'bit-social'),
+
     'Keep image in media library' => __('Keep image in media library', 'bit-social'),
 
     'Image will be auto-deleted 5 minutes after posting.' => __('Image will be auto-deleted 5 minutes after posting.', 'bit-social'),
