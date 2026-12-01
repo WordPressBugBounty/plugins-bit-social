@@ -74,6 +74,7 @@ class PostPublishFacebookService implements SocialInterface
             $post_data['content'] = $template->content ?? null;
             $post_data['media'] = $attachments['media'];
             $post_data['link'] = $attachments['link'];
+            $post_data['comment'] = $template->comment ?? null;
         } else {
             $template->platform = 'facebook';
             $post_data = $this->replacePostContent($post['ID'], $template);
@@ -111,6 +112,12 @@ class PostPublishFacebookService implements SocialInterface
 
         if ($publishPostImageError) {
             $logData['details']['imagePostError'] = $publishPostImageError;
+        }
+
+        $commentError = $this->publishFirstComment($publishPostResponse, $post_data, $accessToken);
+
+        if ($commentError) {
+            $logData['details']['commentError'] = [$commentError];
         }
 
         $logData['status'] = $publishPostResponse->id ? 1 : 0;
@@ -246,5 +253,34 @@ class PostPublishFacebookService implements SocialInterface
         $publishPostUrlWithParams = $publishPostUrl . http_build_query($params);
 
         return $this->httpHandler->request($publishPostUrlWithParams, 'POST', []);
+    }
+
+    /**
+     * Gives the new post to Pro, which posts the template's first comment.
+     *
+     * Free does not call the comments endpoint. If Pro is not active, no
+     * callback is attached to the filter, and no comment is posted.
+     *
+     * @param mixed  $publishPostResponse the Graph API response for the post
+     * @param array  $postData            the prepared post data
+     * @param string $accessToken         the Page access token
+     *
+     * @return mixed the comment error from the Graph API, or null
+     */
+    private function publishFirstComment($publishPostResponse, $postData, $accessToken)
+    {
+        if (empty($publishPostResponse->id) || empty($postData['comment'])) {
+            return;
+        }
+
+        $commentResponse = Hooks::applyFilter(
+            Config::withPrefix('facebook_first_comment'),
+            null,
+            $publishPostResponse->id,
+            $postData['comment'],
+            $accessToken
+        );
+
+        return isset($commentResponse->error) ? $commentResponse->error : null;
     }
 }

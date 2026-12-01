@@ -5,7 +5,7 @@ Tags: auto post, cross posting, auto share, social media automation, social medi
 Requires at least: 5.1
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.22.3
+Stable tag: 1.23.0
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -377,6 +377,12 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.23.0 (December 1, 2026) =
+* Features:
+   * Facebook (Pro): You can now add a first comment to a Facebook post. Bit Social adds the comment after it publishes the post. If you connected your Facebook account before this version, connect it again.
+* Fixed:
+   * Templates: If a message is too long for the platform, Bit Social now shortens only the post content. The post link and the hashtags stay in the post.
 
 = v1.22.3 (November 26, 2026) =
 * Fixed:

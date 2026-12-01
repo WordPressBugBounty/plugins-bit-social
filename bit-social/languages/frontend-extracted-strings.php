@@ -228,6 +228,10 @@ return [
 
     'Go to Dashboard' => __('Go to Dashboard', 'bit-social'),
 
+    'First comment' => __('First comment', 'bit-social'),
+
+    'Write a comment' => __('Write a comment', 'bit-social'),
+
     'Late post handling' => __('Late post handling', 'bit-social'),
 
     'A post WP-Cron runs more than an hour late is marked Missed rather than published stale.' => __('A post WP-Cron runs more than an hour late is marked Missed rather than published stale.', 'bit-social'),
@@ -325,8 +329,6 @@ return [
     '%d attachment(s)' => __('%d attachment(s)', 'bit-social'),
 
     'Link' => __('Link', 'bit-social'),
-
-    'First comment' => __('First comment', 'bit-social'),
 
     'Topic' => __('Topic', 'bit-social'),
 
@@ -1029,11 +1031,11 @@ return [
 
     'Click Here' => __('Click Here', 'bit-social'),
 
-    'Improvements' => __('Improvements', 'bit-social'),
+    'Features' => __('Features', 'bit-social'),
 
     'Fixed' => __('Fixed', 'bit-social'),
 
-    'Features' => __('Features', 'bit-social'),
+    'Improvements' => __('Improvements', 'bit-social'),
 
     'More' => __('More', 'bit-social'),
 

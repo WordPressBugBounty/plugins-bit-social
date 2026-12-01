@@ -8,6 +8,7 @@ use BitApps\Social\Deps\BitApps\WPKit\Http\Response;
 use BitApps\Social\HTTP\Controllers\AccountController;
 use BitApps\Social\Model\Schedule;
 use finfo;
+use WP_Post;
 
 trait Common
 {
@@ -142,6 +143,7 @@ trait Common
         ];
 
         if (property_exists($template, 'trimMessage') && $template->trimMessage) {
+            $content = $this->fitBodyToLimit($template->platform, $template->content, $content, $post);
             $content = $this->clipText($template->platform, $content, $link);
             $comment = $this->clipText($template->platform, $comment, '');
         }
@@ -294,7 +296,8 @@ trait Common
         $maxLength = $this->platformLimitations[$platform] ?? $textLength;
 
         if ($textLength > $maxLength) {
-            return substr($content, 0, $maxLength);
+            // mb_strcut does not cut a multibyte character in half. Some APIs (Telegram) reject invalid UTF-8.
+            return mb_strcut($content, 0, $maxLength, 'UTF-8');
         }
 
         return $content;
@@ -349,6 +352,72 @@ trait Common
 
         if ($createOthers && !isset($result['others'])) {
             $result['others'] = [];
+        }
+
+        return $result;
+    }
+
+    /**
+     * Shorten only the post body tags when the message is too long.
+     *
+     * clipText() cuts the end of the message. A template such as
+     * "{post_content_full} {post_link} {hashtags_[post_tags]}" then loses
+     * the link and the hashtags. This method keeps the other template parts
+     * and gives the remaining space to the body tags.
+     *
+     * @param string  $platform
+     * @param string  $templateText the template before the smart tags are replaced
+     * @param string  $content      the template after the smart tags are replaced
+     * @param WP_Post $post
+     *
+     * @return string
+     */
+    protected function fitBodyToLimit($platform, $templateText, $content, $post)
+    {
+        $maxLength = $this->platformLimitations[$platform] ?? null;
+
+        if ($maxLength === null || !\is_string($templateText) || \strlen($content) <= $maxLength) {
+            return $content;
+        }
+
+        $bodyTags = ['{post_content_full}', '{post_excerpt}'];
+        $marker = "\u{E000}";
+        $skeleton = str_replace($bodyTags, $marker, $templateText, $bodyCount);
+
+        if ($bodyCount === 0) {
+            return $content;
+        }
+
+        $skeleton = $this->replaceTagValue($skeleton, $post);
+        $markerCount = substr_count($skeleton, $marker);
+
+        if ($markerCount === 0) {
+            return $content;
+        }
+
+        $ellipsis = '...';
+        $available = $maxLength - \strlen(str_replace($marker, '', $skeleton));
+        $budget = intdiv($available, $markerCount) - \strlen($ellipsis);
+
+        if ($budget <= 0) {
+            return $content;
+        }
+
+        $parts = explode($marker, $skeleton);
+        $result = array_shift($parts);
+        $tagIndex = 0;
+
+        preg_match_all('/\{post_content_full\}|\{post_excerpt\}/', $templateText, $matches);
+
+        foreach ($parts as $part) {
+            $tag = trim($matches[0][$tagIndex++] ?? '{post_content_full}', '{}');
+            $body = $this->replaceTagValue('{' . $tag . '}', $post);
+
+            if (\strlen($body) > $budget) {
+                $body = rtrim(mb_strcut($body, 0, $budget, 'UTF-8')) . $ellipsis;
+            }
+
+            $result .= $body . $part;
         }
 
         return $result;

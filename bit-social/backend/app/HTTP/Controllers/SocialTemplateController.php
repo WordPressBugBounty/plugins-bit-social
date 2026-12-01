@@ -12,6 +12,7 @@ class SocialTemplateController
         'facebook' => [
             'postingType' => 'onlyMessage',
             'content'     => '{post_title}',
+            'comment'     => '',
             'trimMessage' => true
         ],
         'linkedin' => [
