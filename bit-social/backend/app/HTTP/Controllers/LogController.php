@@ -698,6 +698,7 @@ final class LogController
                 'source'          => $meta ? $meta['source'] : $this->sourceWithoutSchedule($scheduleId),
                 'created_by_name' => $creator['name'],
                 'created_by_role' => $creator['role'],
+                'created_via'     => $meta ? $meta['created_via'] : null,
                 'created_at'      => $group['created_at'],
                 'post_id'         => $postId,
                 'post_title'      => $postId ? get_the_title($postId) : null,
@@ -718,7 +719,7 @@ final class LogController
      *
      * @param array $scheduleIds
      *
-     * @return array<int, array{name: string, source: string, created_by: int}>
+     * @return array<int, array{name: string, source: string, created_by: int, created_via: null|string}>
      */
     private function scheduleMeta($scheduleIds)
     {
@@ -735,9 +736,10 @@ final class LogController
         if (is_countable($schedules)) {
             foreach ($schedules as $schedule) {
                 $meta[$schedule['id']] = [
-                    'name'       => $schedule['name'],
-                    'source'     => $this->sourceOf($schedule),
-                    'created_by' => Creator::idFromConfig($schedule['config']),
+                    'name'        => $schedule['name'],
+                    'source'      => $this->sourceOf($schedule),
+                    'created_by'  => Creator::idFromConfig($schedule['config']),
+                    'created_via' => Creator::viaFromConfig($schedule['config']),
                 ];
             }
         }

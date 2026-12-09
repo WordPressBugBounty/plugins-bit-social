@@ -45,7 +45,12 @@ trait Common
 
     public function accountsNotPermittedResponse()
     {
-        return Response::error(__('You are not permitted to publish through one or more of the selected accounts.', 'bit-social'));
+        return Response::error($this->accountsNotPermittedMessage());
+    }
+
+    public function accountsNotPermittedMessage()
+    {
+        return __('You are not permitted to publish through one or more of the selected accounts.', 'bit-social');
     }
 
     /**

@@ -5,7 +5,7 @@ Tags: auto post, cross posting, auto share, social media automation, social medi
 Requires at least: 5.1
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.23.0
+Stable tag: 1.24.0
 License: GPLv2 or later
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
@@ -377,6 +377,12 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.24.0 (December 9, 2026) =
+* Features:
+   * MCP Server (Pro): Connect an AI app, such as Claude or ChatGPT, to Bit Social. The AI app can read your accounts, logs and schedules, and it can share posts and make schedules if you allow it.
+* Improvements:
+   * MCP Server (Pro): The MCP server is now a Pro feature. If you used it in version 1.22.0, turn it on again in Settings > MCP Server. The server starts in read-only mode.
 
 = v1.23.0 (December 1, 2026) =
 * Features:

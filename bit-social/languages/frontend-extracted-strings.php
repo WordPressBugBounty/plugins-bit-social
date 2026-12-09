@@ -164,6 +164,8 @@ return [
 
     'Unknown' => __('Unknown', 'bit-social'),
 
+    'AI assistant' => __('AI assistant', 'bit-social'),
+
     'Disabled' => __('Disabled', 'bit-social'),
 
     'Not running' => __('Not running', 'bit-social'),
@@ -1033,9 +1035,9 @@ return [
 
     'Features' => __('Features', 'bit-social'),
 
-    'Fixed' => __('Fixed', 'bit-social'),
-
     'Improvements' => __('Improvements', 'bit-social'),
+
+    'Fixed' => __('Fixed', 'bit-social'),
 
     'More' => __('More', 'bit-social'),
 
@@ -1411,6 +1413,82 @@ return [
 
     'Please select an account' => __('Please select an account', 'bit-social'),
 
+    'Read' => __('Read', 'bit-social'),
+
+    'Show the connected social accounts.' => __('Show the connected social accounts.', 'bit-social'),
+
+    'Show the schedules and Share Now posts.' => __('Show the schedules and Share Now posts.', 'bit-social'),
+
+    'Show one schedule with its settings.' => __('Show one schedule with its settings.', 'bit-social'),
+
+    'Show the post logs and their results.' => __('Show the post logs and their results.', 'bit-social'),
+
+    'Show the counts of accounts, posts and schedules.' => __('Show the counts of accounts, posts and schedules.', 'bit-social'),
+
+    'Publish and schedule' => __('Publish and schedule', 'bit-social'),
+
+    'Publish a post to the selected accounts.' => __('Publish a post to the selected accounts.', 'bit-social'),
+
+    'Change a Share Now post.' => __('Change a Share Now post.', 'bit-social'),
+
+    'Create a schedule for WordPress posts.' => __('Create a schedule for WordPress posts.', 'bit-social'),
+
+    'Change a schedule.' => __('Change a schedule.', 'bit-social'),
+
+    'Pause or start a schedule.' => __('Pause or start a schedule.', 'bit-social'),
+
+    'Delete schedules.' => __('Delete schedules.', 'bit-social'),
+
+    'Show the posts that publish in a month.' => __('Show the posts that publish in a month.', 'bit-social'),
+
+    'Write post text with the connected OpenAI account.' => __('Write post text with the connected OpenAI account.', 'bit-social'),
+
+    'Logs and retry' => __('Logs and retry', 'bit-social'),
+
+    'Show the result of each account in one publish run.' => __('Show the result of each account in one publish run.', 'bit-social'),
+
+    'Publish a failed run again.' => __('Publish a failed run again.', 'bit-social'),
+
+    'Publish a missed post now.' => __('Publish a missed post now.', 'bit-social'),
+
+    'Delete logs.' => __('Delete logs.', 'bit-social'),
+
+    'Content' => __('Content', 'bit-social'),
+
+    'Show the WordPress post types.' => __('Show the WordPress post types.', 'bit-social'),
+
+    'Show the categories and tags of a post type.' => __('Show the categories and tags of a post type.', 'bit-social'),
+
+    'Find WordPress posts.' => __('Find WordPress posts.', 'bit-social'),
+
+    'Show the smart tags for template text.' => __('Show the smart tags for template text.', 'bit-social'),
+
+    'Find images and videos in the media library.' => __('Find images and videos in the media library.', 'bit-social'),
+
+    'Show the social templates.' => __('Show the social templates.', 'bit-social'),
+
+    'Change the social templates.' => __('Change the social templates.', 'bit-social'),
+
+    'Show the auto post rules.' => __('Show the auto post rules.', 'bit-social'),
+
+    'Change the auto post rules.' => __('Change the auto post rules.', 'bit-social'),
+
+    'Show the account groups.' => __('Show the account groups.', 'bit-social'),
+
+    'Create or change an account group.' => __('Create or change an account group.', 'bit-social'),
+
+    'Delete an account group.' => __('Delete an account group.', 'bit-social'),
+
+    'Show the AI prompts.' => __('Show the AI prompts.', 'bit-social'),
+
+    'Create or change an AI prompt.' => __('Create or change an AI prompt.', 'bit-social'),
+
+    'Delete AI prompts.' => __('Delete AI prompts.', 'bit-social'),
+
+    'Enable or disable an account.' => __('Enable or disable an account.', 'bit-social'),
+
+    'Disconnect an account.' => __('Disconnect an account.', 'bit-social'),
+
     'Cron Setup' => __('Cron Setup', 'bit-social'),
 
     'All settings here' => __('All settings here', 'bit-social'),
@@ -1462,6 +1540,217 @@ return [
     'In the free version only administrators can open Bit Social, so there is no other role to grant access to.' => __('In the free version only administrators can open Bit Social, so there is no other role to grant access to.', 'bit-social'),
 
     'Role-based access' => __('Role-based access', 'bit-social'),
+
+    'Needs confirmation' => __('Needs confirmation', 'bit-social'),
+
+    'Refused' => __('Refused', 'bit-social'),
+
+    'Done' => __('Done', 'bit-social'),
+
+    'Activity log' => __('Activity log', 'bit-social'),
+
+    /* translators: %d: placeholder value */
+    'Each tool call from AI apps. The site keeps the entries for %d days.' => __('Each tool call from AI apps. The site keeps the entries for %d days.', 'bit-social'),
+
+    'All entries are deleted. You cannot undo this.' => __('All entries are deleted. You cannot undo this.', 'bit-social'),
+
+    'Clear log' => __('Clear log', 'bit-social'),
+
+    'Clear the activity log?' => __('Clear the activity log?', 'bit-social'),
+
+    'All tools' => __('All tools', 'bit-social'),
+
+    'All results' => __('All results', 'bit-social'),
+
+    'Time' => __('Time', 'bit-social'),
+
+    'Tool' => __('Tool', 'bit-social'),
+
+    'App' => __('App', 'bit-social'),
+
+    /* translators: %d: placeholder value */
+    '%d ms' => __('%d ms', 'bit-social'),
+
+    'Time taken' => __('Time taken', 'bit-social'),
+
+    'No tool calls yet.' => __('No tool calls yet.', 'bit-social'),
+
+    'Open the Apps settings in ChatGPT.' => __('Open the Apps settings in ChatGPT.', 'bit-social'),
+
+    'Click Add.' => __('Click Add.', 'bit-social'),
+
+    'Click Add custom MCP server.' => __('Click Add custom MCP server.', 'bit-social'),
+
+    'Paste the name and the URL below.' => __('Paste the name and the URL below.', 'bit-social'),
+
+    'Sign in to this site.' => __('Sign in to this site.', 'bit-social'),
+
+    'Select what ChatGPT can do.' => __('Select what ChatGPT can do.', 'bit-social'),
+
+    'Connect ChatGPT' => __('Connect ChatGPT', 'bit-social'),
+
+    'Open the MCP or connector settings of the app.' => __('Open the MCP or connector settings of the app.', 'bit-social'),
+
+    'Add a new server.' => __('Add a new server.', 'bit-social'),
+
+    'If the app asks for a type, select Streamable HTTP or Remote.' => __('If the app asks for a type, select Streamable HTTP or Remote.', 'bit-social'),
+
+    'Select what the app can do.' => __('Select what the app can do.', 'bit-social'),
+
+    'Connect another app' => __('Connect another app', 'bit-social'),
+
+    /* translators: %s: placeholder value */
+    'Copy %s' => __('Copy %s', 'bit-social'),
+
+    'Open ChatGPT' => __('Open ChatGPT', 'bit-social'),
+
+    'MCP server URL' => __('MCP server URL', 'bit-social'),
+
+    'For apps that use a configuration file' => __('For apps that use a configuration file', 'bit-social'),
+
+    'Copy the configuration' => __('Copy the configuration', 'bit-social'),
+
+    'If the app asks for a username and a password, use your WordPress username and an Application Password from your profile.' => __('If the app asks for a username and a password, use your WordPress username and an Application Password from your profile.', 'bit-social'),
+
+    'Opens Claude with Bit Social filled in. Click Add, then sign in to this site.' => __('Opens Claude with Bit Social filled in. Click Add, then sign in to this site.', 'bit-social'),
+
+    'Add Bit Social as a custom MCP server in ChatGPT.' => __('Add Bit Social as a custom MCP server in ChatGPT.', 'bit-social'),
+
+    'Get the steps and the server URL for Cursor, VS Code, Claude Desktop and other apps.' => __('Get the steps and the server URL for Cursor, VS Code, Claude Desktop and other apps.', 'bit-social'),
+
+    'Other app' => __('Other app', 'bit-social'),
+
+    'Write' => __('Write', 'bit-social'),
+
+    'Application Passwords are off on this site. AI apps can still sign in with OAuth.' => __('Application Passwords are off on this site. AI apps can still sign in with OAuth.', 'bit-social'),
+
+    'AI apps need HTTPS to sign in. Turn on HTTPS before you connect an app on a live site.' => __('AI apps need HTTPS to sign in. Turn on HTTPS before you connect an app on a live site.', 'bit-social'),
+
+    'Not used yet' => __('Not used yet', 'bit-social'),
+
+    'The URL is copied.' => __('The URL is copied.', 'bit-social'),
+
+    'Copied.' => __('Copied.', 'bit-social'),
+
+    'Select the text and copy it.' => __('Select the text and copy it.', 'bit-social'),
+
+    'Copy' => __('Copy', 'bit-social'),
+
+    'After you connect, approve the app on the sign-in screen of this site.' => __('After you connect, approve the app on the sign-in screen of this site.', 'bit-social'),
+
+    'Turn on the MCP server to connect an app.' => __('Turn on the MCP server to connect an app.', 'bit-social'),
+
+    'Connect an app' => __('Connect an app', 'bit-social'),
+
+    'All connected apps lose access at once.' => __('All connected apps lose access at once.', 'bit-social'),
+
+    'Disconnect all' => __('Disconnect all', 'bit-social'),
+
+    'Disconnect all apps?' => __('Disconnect all apps?', 'bit-social'),
+
+    'Disconnect an app to stop its access at once.' => __('Disconnect an app to stop its access at once.', 'bit-social'),
+
+    'The server is off, so these apps cannot use it. Disconnect an app to remove its access.' => __('The server is off, so these apps cannot use it. Disconnect an app to remove its access.', 'bit-social'),
+
+    'Connected apps' => __('Connected apps', 'bit-social'),
+
+    /* translators: 1: placeholder value, 2: placeholder value */
+    'Approved by %1$s on %2$s' => __('Approved by %1$s on %2$s', 'bit-social'),
+
+    'Read and write' => __('Read and write', 'bit-social'),
+
+    'Read only' => __('Read only', 'bit-social'),
+
+    'Access' => __('Access', 'bit-social'),
+
+    'Last used' => __('Last used', 'bit-social'),
+
+    'The app loses access at once.' => __('The app loses access at once.', 'bit-social'),
+
+    /* translators: %s: placeholder value */
+    'Disconnect %s?' => __('Disconnect %s?', 'bit-social'),
+
+    'These settings apply to all connected apps.' => __('These settings apply to all connected apps.', 'bit-social'),
+
+    'Apps can publish and schedule posts, and change settings. If this is off, apps can only read.' => __('Apps can publish and schedule posts, and change settings. If this is off, apps can only read.', 'bit-social'),
+
+    'Allow changes' => __('Allow changes', 'bit-social'),
+
+    'Apps can delete schedules, logs, groups and accounts. If this is off, apps cannot delete.' => __('Apps can delete schedules, logs, groups and accounts. If this is off, apps cannot delete.', 'bit-social'),
+
+    'Allow deletes' => __('Allow deletes', 'bit-social'),
+
+    'The app stops and asks you before it deletes.' => __('The app stops and asks you before it deletes.', 'bit-social'),
+
+    'Ask before each delete' => __('Ask before each delete', 'bit-social'),
+
+    'If this is off, apps see masked emails and login names.' => __('If this is off, apps see masked emails and login names.', 'bit-social'),
+
+    'Show personal data' => __('Show personal data', 'bit-social'),
+
+    'On' => __('On', 'bit-social'),
+
+    'What apps can do' => __('What apps can do', 'bit-social'),
+
+    /* translators: 1: placeholder value, 2: placeholder value */
+    '%1$d of %2$d tools on' => __('%1$d of %2$d tools on', 'bit-social'),
+
+    'The MCP server is not available' => __('The MCP server is not available', 'bit-social'),
+
+    'The request failed. Load this page again and try again.' => __('The request failed. Load this page again and try again.', 'bit-social'),
+
+    'The setting was not saved' => __('The setting was not saved', 'bit-social'),
+
+    'The app was not disconnected' => __('The app was not disconnected', 'bit-social'),
+
+    'The app is disconnected' => __('The app is disconnected', 'bit-social'),
+
+    'The log was not cleared' => __('The log was not cleared', 'bit-social'),
+
+    'The activity log is cleared' => __('The activity log is cleared', 'bit-social'),
+
+    'MCP Server' => __('MCP Server', 'bit-social'),
+
+    'Connect an AI assistant, for example Claude, Cursor or VS Code, to Bit Social. The assistant can then read your accounts, schedules and logs, and publish posts for you.' => __('Connect an AI assistant, for example Claude, Cursor or VS Code, to Bit Social. The assistant can then read your accounts, schedules and logs, and publish posts for you.', 'bit-social'),
+
+    'Bit Social Pro gives your AI assistant the tools below.' => __('Bit Social Pro gives your AI assistant the tools below.', 'bit-social'),
+
+    'Ask about your accounts, schedules and failed posts' => __('Ask about your accounts, schedules and failed posts', 'bit-social'),
+
+    'Write, publish and schedule posts from a chat' => __('Write, publish and schedule posts from a chat', 'bit-social'),
+
+    'Publish failed posts again and change your settings' => __('Publish failed posts again and change your settings', 'bit-social'),
+
+    /* translators: %d: placeholder value */
+    'The MCP server has %d tools. All the tools are in Pro.' => __('The MCP server has %d tools. All the tools are in Pro.', 'bit-social'),
+
+    'MCP server for AI assistants' => __('MCP server for AI assistants', 'bit-social'),
+
+    'Update the Bit Social plugin to the latest version to use the MCP server.' => __('Update the Bit Social plugin to the latest version to use the MCP server.', 'bit-social'),
+
+    /* translators: 1: placeholder value, 2: placeholder value */
+    'The MCP server needs PHP %1$s or higher. This site uses PHP %2$s. Ask your host to update PHP.' => __('The MCP server needs PHP %1$s or higher. This site uses PHP %2$s. Ask your host to update PHP.', 'bit-social'),
+
+    'The MCP server did not start. Load this page again. If the problem continues, contact support.' => __('The MCP server did not start. Load this page again. If the problem continues, contact support.', 'bit-social'),
+
+    'Try again' => __('Try again', 'bit-social'),
+
+    'The MCP server settings did not load' => __('The MCP server settings did not load', 'bit-social'),
+
+    'Off' => __('Off', 'bit-social'),
+
+    'MCP server' => __('MCP server', 'bit-social'),
+
+    'The site configuration turns off the MCP server.' => __('The site configuration turns off the MCP server.', 'bit-social'),
+
+    'Only an administrator can change the MCP server settings. You can disconnect your own apps.' => __('Only an administrator can change the MCP server settings. You can disconnect your own apps.', 'bit-social'),
+
+    'Server' => __('Server', 'bit-social'),
+
+    /* translators: %d: placeholder value */
+    '%d tools' => __('%d tools', 'bit-social'),
+
+    'Tools the assistant can use' => __('Tools the assistant can use', 'bit-social'),
 
     'Please check the form and try again.' => __('Please check the form and try again.', 'bit-social'),
 
@@ -1531,6 +1820,8 @@ return [
 
     'Create and use AI prompts' => __('Create and use AI prompts', 'bit-social'),
 
+    'Connect an AI app and use the MCP tools on the accounts they are permitted on' => __('Connect an AI app and use the MCP tools on the accounts they are permitted on', 'bit-social'),
+
     'Connect, reconnect or delete accounts' => __('Connect, reconnect or delete accounts', 'bit-social'),
 
     'Enable or disable an account' => __('Enable or disable an account', 'bit-social'),
@@ -1538,6 +1829,8 @@ return [
     'Choose which roles may use each account' => __('Choose which roles may use each account', 'bit-social'),
 
     'Connect or disconnect AI platforms' => __('Connect or disconnect AI platforms', 'bit-social'),
+
+    'Turn the MCP server on or off and change what AI apps can do' => __('Turn the MCP server on or off and change what AI apps can do', 'bit-social'),
 
     'Roles allowed to access Bit Social have been updated.' => __('Roles allowed to access Bit Social have been updated.', 'bit-social'),
 

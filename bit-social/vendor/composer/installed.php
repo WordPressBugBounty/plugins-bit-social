@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'bitapps/social',
-        'pretty_version' => '1.23.0',
-        'version' => '1.23.0.0',
-        'reference' => '8a4e87ab008fd6708cef5e9d8fcd680084070e05',
+        'pretty_version' => '1.24.0',
+        'version' => '1.24.0.0',
+        'reference' => '4980a2d0efbbfbe403313844c97d0d1e1f2bd493',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'bitapps/social' => array(
-            'pretty_version' => '1.23.0',
-            'version' => '1.23.0.0',
-            'reference' => '8a4e87ab008fd6708cef5e9d8fcd680084070e05',
+            'pretty_version' => '1.24.0',
+            'version' => '1.24.0.0',
+            'reference' => '4980a2d0efbbfbe403313844c97d0d1e1f2bd493',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

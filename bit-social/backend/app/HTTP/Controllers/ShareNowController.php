@@ -10,6 +10,7 @@ use BitApps\Social\Model\Schedule;
 use BitApps\Social\Utils\Common;
 use BitApps\Social\Utils\Creator;
 use BitApps\Social\Utils\ScheduleSummary;
+use WP_Error;
 
 class ShareNowController
 {
@@ -95,16 +96,31 @@ class ShareNowController
 
     public function store(Request $request)
     {
+        $schedule = $this->create($request);
+
+        if (is_wp_error($schedule)) {
+            return Response::error($schedule->get_error_message());
+        }
+
+        return Response::success(isset($request->isDraft) ? 'Saved as draft successfully' : 'Schedule created successfully');
+    }
+
+    /**
+     * Saves a Share Now post and queues its publish event. The MCP
+     * "share-now" ability calls this too, so it needs the new row.
+     *
+     * @return Schedule|WP_Error
+     */
+    public function create(Request $request)
+    {
         if (!$this->canUseRequestedAccounts($request->accounts)) {
-            return $this->accountsNotPermittedResponse();
+            return new WP_Error('bit_social_accounts_not_permitted', $this->accountsNotPermittedMessage());
         }
 
         $settings = $request->settings;
         $request->settings = $settings; // NOTE: This swapping and value assigning process should be improved
 
         $shareNowData = $this->shareNowData($request);
-
-        $message = isset($request->isDraft) ? 'Saved as draft successfully' : 'Schedule created successfully';
 
         $startedAtTimestamp = !empty($shareNowData['started_at']) ? strtotime($shareNowData['started_at']) : false;
         $currentTimestamp = current_time('timestamp');
@@ -118,13 +134,13 @@ class ShareNowController
         $schedule = Schedule::insert($shareNowData);
 
         if (!$schedule) {
-            return Response::error('Something went wrong! please try again.');
+            return new WP_Error('bit_social_insert_failed', 'Something went wrong! please try again.');
         }
 
         // single event schedule, no repeat, no post interval, only start date
         $this->createSingleEventScheduleIsNotRepeat($schedule);
 
-        return Response::success($message);
+        return $schedule;
     }
 
     public function update(Request $request)
@@ -152,6 +168,11 @@ class ShareNowController
         // the current user).
         $existingConfig = \is_string($schedule->config) ? json_decode($schedule->config, true) : (array) $schedule->config;
         $shareNowData['config']['created_by'] = $existingConfig['created_by'] ?? $shareNowData['config']['created_by'];
+
+        // Keep the channel that created the item, for example "mcp".
+        if (Creator::viaFromConfig($existingConfig)) {
+            $shareNowData['config'][Creator::VIA_KEY] = Creator::viaFromConfig($existingConfig);
+        }
 
         $startedAt = $shareNowData['config']['settings']['started_at'] ?? null;
 

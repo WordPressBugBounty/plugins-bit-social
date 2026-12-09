@@ -16,6 +16,7 @@ use BitApps\Social\Utils\ScheduleSummary;
 use BitApps\Social\Utils\SmartTag;
 use BitApps\SocialPro\Config as ProConfig;
 use DateTime;
+use WP_Error;
 
 class ScheduleController
 {
@@ -91,8 +92,25 @@ class ScheduleController
 
     public function store(ScheduleStoreRequest $request)
     {
+        $schedule = $this->create($request);
+
+        if (is_wp_error($schedule)) {
+            return Response::error($schedule->get_error_message());
+        }
+
+        return Response::success('Schedule created successfully');
+    }
+
+    /**
+     * Saves a post schedule. The MCP "create-schedule" ability calls this too,
+     * so it needs the new row.
+     *
+     * @return Schedule|WP_Error
+     */
+    public function create(ScheduleStoreRequest $request)
+    {
         if (!$this->canUseRequestedAccounts($request->accounts)) {
-            return $this->accountsNotPermittedResponse();
+            return new WP_Error('bit_social_accounts_not_permitted', $this->accountsNotPermittedMessage());
         }
 
         $scheduleData = [
@@ -120,9 +138,13 @@ class ScheduleController
             $scheduleData['next_published_at'] = null;
         }
 
-        Schedule::insert($scheduleData);
+        $schedule = Schedule::insert($scheduleData);
 
-        return Response::success('Schedule created successfully');
+        if (!$schedule) {
+            return new WP_Error('bit_social_insert_failed', 'Schedule create failed');
+        }
+
+        return $schedule;
     }
 
     public function update(ScheduleStoreRequest $request, Schedule $schedule)
@@ -153,6 +175,11 @@ class ScheduleController
             ],
             'started_at' => $request->settings['started_at'],
         ];
+
+        // Keep the channel that created the schedule, for example "mcp".
+        if (Creator::viaFromConfig($existingConfig)) {
+            $scheduleData['config'][Creator::VIA_KEY] = Creator::viaFromConfig($existingConfig);
+        }
 
         $scheduleData['last_published_at'] = $schedule->last_published_at;
 

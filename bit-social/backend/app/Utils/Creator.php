@@ -11,6 +11,11 @@ namespace BitApps\Social\Utils;
 class Creator
 {
     /**
+     * Config key for the channel that created the item, for example "mcp".
+     */
+    public const VIA_KEY = 'created_via';
+
+    /**
      * @param int|string $userId
      *
      * @return array{name: null|string, role: null|string}
@@ -76,8 +81,23 @@ class Creator
     }
 
     /**
-     * Stamps created_by_name / created_by_role on a schedule/share-now row so it
-     * serializes to the frontend list.
+     * The channel that created a schedule/share-now item, or null for the
+     * admin screens. Pro saves "mcp" when an AI assistant creates the item.
+     *
+     * @param mixed $config
+     *
+     * @return null|string
+     */
+    public static function viaFromConfig($config)
+    {
+        $config = \is_string($config) ? json_decode($config, true) : (array) $config;
+
+        return isset($config[self::VIA_KEY]) && \is_string($config[self::VIA_KEY]) ? $config[self::VIA_KEY] : null;
+    }
+
+    /**
+     * Stamps created_by_name / created_by_role / created_via on a
+     * schedule/share-now row so it serializes to the frontend list.
      *
      * @param mixed $schedule
      */
@@ -87,6 +107,7 @@ class Creator
 
         $schedule->created_by_name = $info['name'];
         $schedule->created_by_role = $info['role'];
+        $schedule->created_via = self::viaFromConfig($schedule->config);
 
         return $schedule;
     }
