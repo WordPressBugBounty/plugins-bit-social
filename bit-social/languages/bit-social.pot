@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Bit Apps <developer@bitapps.pro>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-09T14:31:13+00:00\n"
-"Project-Id-Version: Bit Social 1.24.0\n"
+"POT-Creation-Date: 2026-12-13T10:47:28+00:00\n"
+"Project-Id-Version: Bit Social 1.24.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bit-social\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
@@ -1765,7 +1765,7 @@ msgid "Temperature"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:781
-msgid "Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. For GPT-5 models, temperature is set to 1.0 by default."
+msgid "Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. GPT-6 models use a fixed temperature of 1.0."
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:783
@@ -2247,11 +2247,11 @@ msgid "Features"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1038
-msgid "Improvements"
+msgid "Fixed"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1040
-msgid "Fixed"
+msgid "Improvements"
 msgstr ""
 
 #: languages/frontend-extracted-strings.php:1042
@@ -4754,52 +4754,52 @@ msgstr ""
 msgid "Publishes a schedule or Share Now post with the status \"missed\" (4) now. Use the list-logs tool to see the result for each account."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:23
+#: pro/backend/app/Abilities/SaveAiPrompt.php:24
 msgid "No AI prompt has this id."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:26
+#: pro/backend/app/Abilities/SaveAiPrompt.php:27
 msgid "Give a \"title\" and a \"prompt\" for a new AI prompt."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:44
+#: pro/backend/app/Abilities/SaveAiPrompt.php:50
 msgid "An AI prompt with this title exists."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:51
-#: pro/backend/app/Abilities/SaveAiPrompt.php:60
+#: pro/backend/app/Abilities/SaveAiPrompt.php:57
+#: pro/backend/app/Abilities/SaveAiPrompt.php:66
 msgid "The AI prompt was not saved."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:54
+#: pro/backend/app/Abilities/SaveAiPrompt.php:60
 msgid "The AI prompt is updated."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:63
+#: pro/backend/app/Abilities/SaveAiPrompt.php:69
 msgid "The AI prompt is created."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:73
+#: pro/backend/app/Abilities/SaveAiPrompt.php:79
 msgid "Create or update an AI prompt"
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:78
+#: pro/backend/app/Abilities/SaveAiPrompt.php:84
 msgid "Creates an AI Hub prompt if \"id\" is empty. Otherwise it changes only the fields you send."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:90
+#: pro/backend/app/Abilities/SaveAiPrompt.php:96
 msgid "The prompt. It can contain smart tags, for example {post_title}."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:94
-msgid "The OpenAI model, for example \"gpt-4\"."
+#: pro/backend/app/Abilities/SaveAiPrompt.php:100
+msgid "The OpenAI model, for example \"gpt-4.1-mini\" for text or \"gpt-image-2\" for an image."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:99
+#: pro/backend/app/Abilities/SaveAiPrompt.php:105
 msgid "Model options as strings, for example {\"temperature\": \"0.8\"}."
 msgstr ""
 
-#: pro/backend/app/Abilities/SaveAiPrompt.php:103
+#: pro/backend/app/Abilities/SaveAiPrompt.php:109
 msgid "Text to use if OpenAI does not return text."
 msgstr ""
 

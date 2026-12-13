@@ -778,7 +778,7 @@ return [
 
     'Temperature' => __('Temperature', 'bit-social'),
 
-    'Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. For GPT-5 models, temperature is set to 1.0 by default.' => __('Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. For GPT-5 models, temperature is set to 1.0 by default.', 'bit-social'),
+    'Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. GPT-6 models use a fixed temperature of 1.0.' => __('Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. GPT-6 models use a fixed temperature of 1.0.', 'bit-social'),
 
     'Image Size' => __('Image Size', 'bit-social'),
 
@@ -1035,9 +1035,9 @@ return [
 
     'Features' => __('Features', 'bit-social'),
 
-    'Improvements' => __('Improvements', 'bit-social'),
-
     'Fixed' => __('Fixed', 'bit-social'),
+
+    'Improvements' => __('Improvements', 'bit-social'),
 
     'More' => __('More', 'bit-social'),
 

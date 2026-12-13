@@ -3,10 +3,11 @@
 Contributors: bitpressadmin
 Tags: auto post, cross posting, auto share, social media automation, social media scheduler
 Requires at least: 5.1
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.24.0
+Stable tag: 1.24.1
 License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Schedule WordPress posts to social media and auto share content across Facebook, Twitter (X), Instagram, Pinterest, TikTok, and LinkedIn.
 
@@ -16,7 +17,7 @@ Schedule WordPress posts to social media and auto share content across Facebook,
 
 Bit Social is a **social media automation plugin for WordPress** that helps you automatically **post to social media**, schedule posts, generate captions, summaries, and images with AI, and manage your **social media accounts** directly from your WordPress dashboard.
 
-Bit Social connects your WordPress website with 13 major **social media networks**. Once your **account** is connected, the plugin can **auto post, schedule posts**, or **share posts automatically** when your content is published.
+Bit Social connects your WordPress website with 14 major **social media networks**. Once your **account** is connected, the plugin can **auto post, schedule posts**, or **share posts automatically** when your content is published.
 
 https://youtu.be/FUU-EcK2jTw?si=QnxdcYww9I3wwgxK
 
@@ -34,7 +35,7 @@ This **social auto poster plugin** is beginner friendly but powerful enough for 
 
 Bit Social provides a complete set of tools for automating and managing social media promotion. With Bit Social, you can:
 
-* Automatically publish posts to 13 social platforms
+* Automatically publish posts to 14 social platforms
 * Build structured social media scheduling workflows
 * Maintain consistent posting using a powerful scheduler
 * Schedule posts for optimal engagement times
@@ -46,13 +47,13 @@ Bit Social provides a complete set of tools for automating and managing social m
 * Manage multiple social accounts from one WordPress dashboard
 * Share any post type, including pages, media, or any CPT
 * Track publishing activity with logs to monitor shared posts
-* Add first comments automatically on Instagram, Threads, and Bluesky
+* Add first comments automatically on Facebook, Instagram, Threads, Bluesky, and Mastodon (Pro)
 
 These capabilities make Bit Social a practical automation tool for content creators who want to increase visibility without spending hours managing social media manually.
 
 
 **Useful Links**
-🚀[Try Full Version Demo](https://towp.io/) | 🚀[Documentation](https://bit-social.com/documentation) | 🚀[Video Tutorials](https://www.youtube.com/playlist?list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK) | 🚀[Support](https://tawk.to/chat/60eac4b6d6e7610a49aab375/1faah0r3e) | 🚀[Facebook Group](https://www.facebook.com/groups/3308027439209387) | 🚀[Upgrade to Pro](https://bit-social.com/) | 
+🚀[Try Full Version Demo](https://towp.io/) | 🚀[Documentation](https://bit-social.com/documentation/) | 🚀[Video Tutorials](https://www.youtube.com/playlist?list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK) | 🚀[Support](https://tawk.to/chat/60eac4b6d6e7610a49aab375/1faah0r3e) | 🚀[Facebook Group](https://www.facebook.com/groups/3308027439209387) | 🚀[Upgrade to Pro](https://bit-social.com/) | 
 
 Join our [Bit Apps Community](https://www.facebook.com/groups/bitapps) for the latest plugin updates.
 
@@ -62,7 +63,7 @@ View the full source code on [GitHub](https://github.com/Bit-Apps-Pro/bit-social
 
 = WP Auto Post =
 
-When the [WP Auto Post](https://bit-social.com/documentation/auto-publish-wordpress-posts-on-social-media) feature is enabled, every time you publish a WordPress article the plugin can automatically distribute it to your connected accounts. Instead of manually copying links and writing messages for each platform, Bit Social automates the entire process.
+When the [WP Auto Post](https://bit-social.com/documentation/auto-publish-wordpress-posts-on-social-media/) feature is enabled, every time you publish a WordPress article the plugin can automatically distribute it to your connected accounts. Instead of manually copying links and writing messages for each platform, Bit Social automates the entire process.
 
 https://youtu.be/3ZsAF1AtmxU?si=1KydeS4LUUa9mGxq
 
@@ -77,11 +78,11 @@ Bit Social works like a flexible WordPress social media scheduler that allows yo
 * Schedule WooCommerce products
 * Build recurring publishing schedules
 
-The [WP Post Scheduler](https://bit-social.com/documentation/schedule-wordpress-posts-on-social-media) also supports custom publishing times, platform-specific schedules, and flexible automation rules. This makes it suitable for marketers who want predictable publishing schedules without manual posting.
+The [WP Post Scheduler](https://bit-social.com/documentation/schedule-wordpress-posts-on-social-media/) also supports custom publishing times, platform-specific schedules, and flexible automation rules. This makes it suitable for marketers who want predictable publishing schedules without manual posting.
 
 = Share Now: Instantly Share Post to Social Media =
 
-The [Share Now](https://bit-social.com/documentation/instantly-share-posts-on-social-media-platforms) feature allows you to instantly publish updates across your social accounts. Instead of creating a full blog post, you can write a quick message and publish it immediately.
+The [Share Now](https://bit-social.com/documentation/instantly-share-posts-on-social-media-platforms/) feature allows you to instantly publish updates across your social accounts. Instead of creating a full blog post, you can write a quick message and publish it immediately.
 
 ** Share Now is useful for: **
 
@@ -97,7 +98,7 @@ https://youtu.be/qfF8OEu5RAI?si=wz_3cQ6nYJhSAvaG
 
 = Social Media Calendar (Pro) =
 
-Bit Social includes a built-in [Calendar](https://bit-social.com/documentation/calendar) that helps you visualize your entire publishing plan.
+Bit Social includes a built-in [Calendar](https://bit-social.com/documentation/calendar/) that helps you visualize your entire publishing plan.
 
 **With the Calendar, you can:**
 
@@ -130,7 +131,7 @@ Bit Social allows you to **automatically share WooCommerce products on social me
 This helps store owners promote **new products, sales, and store updates** without manually sharing every product. By automatically publishing WooCommerce product posts to social media, you can increase product visibility and drive more traffic to your store.
 
 = Smart Tags and Custom Templates =
-Bit Social lets you customize social media posts using **Smart Tags and [templates](https://bit-social.com/documentation/templates)**. These tags automatically pull data from your WordPress posts or WooCommerce products and insert it into your social media messages.
+Bit Social lets you customize social media posts using **Smart Tags and [templates](https://bit-social.com/documentation/templates/)**. These tags automatically pull data from your WordPress posts or WooCommerce products and insert it into your social media messages.
 
 * **Advanced Tags**: Create **hashtags from post tags, product tags, or categories**, and map **custom fields** to include additional data from custom post types.
 * **Post Tags**: Insert WordPress post data such as **post title, link, content, author, categories, tags, and featured image**.
@@ -140,22 +141,22 @@ Templates allow you to control how posts appear on Facebook, Twitter (X), Instag
 
 = AI Prompts: AI-Powered Social Media Content (Pro) =
 
-[AI Prompt](https://bit-social.com/documentation/auto-publish-wordpress-posts-on-social-media/ai-prompt-in-bit-social/) in Bit Social integrates AI tools to simplify content creation. Using the **ChatGPT** model, including **DALL·E**, the plugin can generate captions, summaries, hashtags, and images automatically.
+[AI Prompt](https://bit-social.com/documentation/ai-prompt-in-bit-social/) in Bit Social integrates AI tools to simplify content creation. With **OpenAI** text and image models, the plugin can generate captions, summaries, hashtags, and images automatically.
 
 **AI Features**
 
-* Caption generation using ChatGPT
+* Caption generation with GPT models
 * Automated summaries for posts
 * Hashtag suggestions
-* AI image generation using DALL·E
+* AI image generation with GPT Image models
 
-You can create prompt templates that generate captions directly from your WordPress content. When a post is published or scheduled, Bit Social sends the prompt to ChatGPT and publishes the generated content across connected social media platforms.
+You can create prompt templates that generate captions directly from your WordPress content. When a post is published or scheduled, Bit Social sends the prompt to OpenAI and publishes the generated content across connected social media platforms.
 
 This helps maintain engaging social media posts without writing everything manually.
 
 = Multiple Account Support =
 
-Bit Social supports 13 social media platforms, making it useful for agencies and businesses managing multiple brands.
+Bit Social supports 14 social media platforms, making it useful for agencies and businesses managing multiple brands.
 
 With this feature, you can:
 
@@ -180,7 +181,7 @@ These features help create natural posting patterns and give you full control ov
 
 Bit Social lets you **automatically add a first comment** after a post is published. You can use it to include **hashtags, links, or extra text** without adding them to the main caption.
 
-This feature works on **Instagram, Threads, and Bluesky**.
+This feature works on **Facebook, Instagram, Threads, Bluesky, and Mastodon**.
 
 = External Cron Support (Pro) =
 
@@ -190,13 +191,13 @@ This feature helps maintain a consistent posting schedule and ensures your socia
 
 ### Supported Social Media Platforms
 
-Bit Social supports **13 popular social media platforms** and is available in both Free and Pro versions. The free version provides the essential features needed to start automating social media sharing, while the Pro version unlocks advanced scheduling, additional platforms, and AI-powered automation.
+Bit Social supports **14 popular social media platforms** and is available in both Free and Pro versions. The free version provides the essential features needed to start automating social media sharing, while the Pro version unlocks advanced scheduling, additional platforms, and AI-powered automation.
 
 = Bit Social Free =
 The free version supports two platforms:
 
-* [Facebook](https://bit-social.com/docs/accounts/connect-your-facebook-account-with-bit-social/) | [Watch Video](https://www.youtube.com/watch?v=V7-DqQ4dJg4&list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK&index=11)
-* [LinkedIn (Profile)](https://bit-social.com/docs/accounts/schedule-auto-publish-wordpress-posts-to-linkedin) | [Watch Video](https://www.youtube.com/watch?v=e7sTXvswQgE&list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK&index=4)
+* [Facebook](https://bit-social.com/documentation/accounts/connect-your-facebook-account-with-bit-social/) | [Watch Video](https://www.youtube.com/watch?v=V7-DqQ4dJg4&list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK&index=11)
+* [LinkedIn (Profile)](https://bit-social.com/documentation/accounts/connect-your-linkedin-account-with-bit-social/) | [Watch Video](https://www.youtube.com/watch?v=e7sTXvswQgE&list=PL7c6CDwwm-ALFAjnM5ZPuId8qcGqPBDvK&index=4)
 
 This allows users to begin automating social sharing without requiring complex configuration.
 
@@ -206,16 +207,17 @@ The Pro version unlocks full platform support, including:
 
 * [Linkedin (Page)](https://bit-social.com/documentation/accounts/connect-your-linkedin-account-with-bit-social/)
 * [Instagram](https://bit-social.com/documentation/accounts/connect-your-instagram-account-with-bit-social/)
-* [Google Business Profile](https://bit-social.com/docs/accounts/connect-your-google-business-profile-with-bit-social/)
-* [Twitter (X)](https://bit-social.com/docs/bit-social/accounts/schedule-auto-publish-wordpress-posts-to-twitter/)
-* [Tumblr](https://bit-social.com/docs/bit-social/accounts/schedule-auto-publish-wordpress-posts-to-tumblr/) 
+* [Google Business Profile](https://bit-social.com/documentation/accounts/connect-your-google-business-profile-account-with-bit-social/)
+* [Twitter (X)](https://bit-social.com/documentation/accounts/connect-your-twitter-account-with-bit-social/)
+* [Tumblr](https://bit-social.com/documentation/accounts/connect-your-tumblr-account-with-bit-social/) 
 * [Pinterest](https://bit-social.com/documentation/accounts/connect-your-pinterest-account-with-bit-social/)
 * [TikTok](https://bit-social.com/documentation/accounts/connect-your-tiktok-account-with-bit-social/)
 * [Bluesky](https://bit-social.com/documentation/accounts/connect-your-bluesky-account-with-bit-social/)
-* [Discord](https://bit-social.com/docs/accounts/connect-your-discord-account-with-bit-social/)
+* [Discord](https://bit-social.com/documentation/accounts/connect-your-discord-account-with-bit-social/)
 * [Line](https://bit-social.com/documentation/accounts/connect-your-line-account-with-bit-social/)
 * [Telegram](https://bit-social.com/documentation/accounts/connect-your-telegram-account-with-bit-social/)
 * [Threads](https://bit-social.com/documentation/accounts/connect-your-threads-account-with-bit-social/)
+* Mastodon
 
 
 This expanded platform support allows businesses and creators to distribute content across a much wider audience.
@@ -262,16 +264,12 @@ The Pro version expands functionality significantly and includes:
 * Full smart tag library
 * Advanced Calendar view
 * Advanced Cron settings
-* Auto share custom post types
 * Delay controls for platform publishing
 * LinkedIn page support
-* AI prompts for content generation with ChatGPT (OpenAI)
-* DALL·E powered image generation
+* AI prompts for content generation with OpenAI
+* AI image generation with GPT Image
 
 These features allow businesses to build advanced social automation workflows and manage more complex campaigns.
-
-Bit Social provides a complete **Social Media Auto Poster and Scheduler for WordPress**, allowing you to automate publishing, manage scheduling, promote WooCommerce products, and streamline your entire social media workflow from a single dashboard.
-
 
 ### Explore Our Other Products :
 
@@ -279,7 +277,7 @@ Bit Social provides a complete **Social Media Auto Poster and Scheduler for Word
 * [Bit Integrations](https://bit-integrations.com/): A no-code WordPress automation plugin that lets you connect 320+ apps and services to automate your workflows in minutes. It connects your forms, CRMs, LMS, and eCommerce tools all inside WordPress.
 * [Bit Assist](https://bitassist.co/): Connect all your customer support channels with a single button. Integrate Floating Chat Widget, WhatsApp, Email, SMS, Telegram, Messenger, and more with Bit Assist.
 * [Bit Flows](https://bit-flows.com/): Bit Flows is a powerful WordPress automation plugin that lets you create unlimited multi-step workflows. It also includes an AI agent and advanced tools like Router, Repeater, Iterator, and a JSON parser.
-* [Bit File Manager](https://bitapps.pro/bit-smtp/): Bit File Manager is a WordPress plugin for easy file management. Upload, organize, and control from your WordPress dashboard.
+* [Bit File Manager](https://bitapps.pro/bit-file-manager/): Bit File Manager is a WordPress plugin for easy file management. Upload, organize, and control from your WordPress dashboard.
 * [Bit SMTP](https://bitapps.pro/bit-smtp/): Ensures reliable email delivery by integrating SMTP services into WordPress, preventing email issues.
 
 ### External Services
@@ -288,14 +286,14 @@ Bit Social provides a complete **Social Media Auto Poster and Scheduler for Word
 
 * **What it does**: Connects a LinkedIn account and publishes posts to LinkedIn from WordPress.
 * **What data is sent**: Access tokens, account identifiers, and post payload data (text, links, media URLs, and metadata required by LinkedIn endpoints).
-* When data is sent: When an administrator connects/reconnects a LinkedIn account and when a post is published or scheduled to LinkedIn.
+* **When data is sent**: When an administrator connects/reconnects a LinkedIn account and when a post is published or scheduled to LinkedIn.
 * **Why is it required**: LinkedIn publishing and account authorization cannot work without LinkedIn APIs.
 * **[Terms of Service](https://www.linkedin.com/legal/user-agreement)**
 * **[Privacy Policy](https://www.linkedin.com/legal/privacy-policy)**
 
 **Facebook Graph API** (`graph.facebook.com`)
 
-* **What it does**: Connects Facebook Pages/Profiles and publishes scheduled or instant posts to Facebook.
+* **What it does**: Connects Facebook pages and groups, and publishes scheduled or instant posts to Facebook.
 * **What data is sent**: Access tokens, page/account IDs, and post content data (message text, links, image/video URLs, and publish parameters).
 * **When data is sent**: During Facebook account authorization and each time a Facebook post is published from the plugin.
 * **Why is it required**: Facebook posting and page/account synchronization depend on Facebook Graph API endpoints.
@@ -311,6 +309,15 @@ Bit Social provides a complete **Social Media Auto Poster and Scheduler for Word
 * **[Terms of Service](https://bitapps.pro/terms-of-service/)**
 * **[Privacy Policy](https://bitapps.pro/privacy-policy/)**
 
+**Google Fonts** (`fonts.googleapis.com`, `fonts.gstatic.com`)
+
+* **What it does**: Loads the Outfit font for the Bit Social admin pages.
+* **What data is sent**: The browser of the user sends its IP address and browser details to Google. Bit Social sends no site or account data.
+* **When data is sent**: When a user opens a Bit Social page in the WordPress admin. The font does not load on the public site.
+* **Why is it required**: It gives the admin pages their design. The plugin also works if the font does not load.
+* **[Terms of Service](https://developers.google.com/fonts/terms)**
+* **[Privacy Policy](https://policies.google.com/privacy)**
+
 **BitApps Telemetry** (`wp-api.bitapps.pro`)
 
 * **What it does**: Collects usage data to help us improve the plugin.
@@ -320,42 +327,49 @@ Bit Social provides a complete **Social Media Auto Poster and Scheduler for Word
 * **[Terms of Service](https://bitapps.pro/terms-of-service/)**
 * **[Privacy Policy](https://bitapps.pro/privacy-policy/)**
 
-### Why Is My Post Not Publishing Properly?
-
-When publishing your WordPress posts to social media platforms with Bit Social, various issues can cause failures. Understanding these problems can help you fix them. This section explains common reasons why publishing WordPress posts might fail and offers solutions to ensure your content is shared successfully.
-
-Here are some possible reasons why publishing or scheduling your posts might fail.
-
-* If the social platforms APIs change
-* If cron jobs were not set up or did not work properly
-* If there is a network failure
-
-[Why your post publishing might fail using Bit-Social](https://bit-social.com/documentation/other/why-your-post-publishing-might-fail-using-bit-social/)
-
-
-## FAQ
+== Frequently Asked Questions ==
 
 = How can I automatically share WordPress posts to social media? =
+
 Bit Social allows you to automatically share WordPress posts to connected social media platforms. Once your accounts are connected, the plugin can publish posts when they are published or scheduled, helping you promote content without manual sharing.
 
-=How do I schedule WordPress posts to social media?=
+= How do I schedule WordPress posts to social media? =
+
 Bit Social includes a built-in social media scheduler that lets you plan and schedule posts in advance. You can choose publishing times and automatically publish content to your connected social media accounts.
 
 = Can I auto post WooCommerce products to social media? =
-Yes. Bit Social supports WooCommerce product sharing. When a product is published or updated, the plugin can automatically share it to your connected social media platforms.
+
+Yes, with Bit Social Pro. Bit Social Pro supports WooCommerce product sharing. When a product is published or updated, the plugin can automatically share it to your connected social media platforms.
 
 = Can I connect multiple social media accounts? =
+
 Yes. You can connect multiple accounts for each platform and share posts across them. This is helpful for agencies or businesses managing multiple brands.
 
-=Can I schedule posts for different platforms at different times? =
+= Can I schedule posts for different platforms at different times? =
+
 Yes. Bit Social allows you to set **different schedule times for each platform**. This helps you optimize posting times based on where your audience is most active.
-=Can I re-share old WordPress posts? =
+
+= Can I re-share old WordPress posts? =
+
 Yes. Bit Social allows you to re-share old posts. This helps promote evergreen content and keeps your social media accounts active.
 
-=Does Bit Social work if my website has low traffic?=
-Yes. Bit Social supports External Cron, which helps scheduled posts run even when your website has low traffic.
-=How do I install Bit Social?=
+= Does Bit Social work if my website has low traffic? =
+
+Yes. Bit Social Pro supports External Cron, which helps scheduled posts run even when your website has low traffic.
+
+= How do I install Bit Social? =
+
 Go to **Plugins** → **Add New** in your WordPress dashboard and search for **Bit Social**. Click **Install** and then **Activate** the plugin. After activation, connect your social accounts to start sharing posts.
+
+= Why did my post not publish? =
+
+These are the usual reasons:
+
+* The API of the social platform changed.
+* The cron jobs are not set up, or they do not run.
+* The network connection failed.
+
+For solutions, read [Why your post publishing might fail](https://bit-social.com/documentation/other/why-your-post-publishing-might-fail-using-bit-social/).
 
 == Installation ==
 1. Download the plugin.
@@ -377,6 +391,13 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.24.1 (December 13, 2026) =
+* Features:
+   * AI Prompts (Pro): You can now select the OpenAI models gpt-6-luna, gpt-6.1-terra and gpt-6.2-sol. These models use a fixed temperature of 1.0.
+* Fixed:
+   * AI Prompts (Pro): OpenAI removed the gpt-3.5-turbo, gpt-4, gpt-5, gpt-5-mini and gpt-5-nano models, so AI text failed. Your saved prompts that use these models now use gpt-4.1-mini. The text and the price can be different.
+   * MCP Server (Pro): AI apps no longer use the removed OpenAI models when they write text or save a prompt.
 
 = v1.24.0 (December 9, 2026) =
 * Features:
@@ -633,479 +654,211 @@ Go to **Plugins** → **Add New** in your WordPress dashboard and search for **B
          * Better control over post visuals per schedule
          * Useful for platform-specific image optimization
 
-
 = v1.9.0 (December 17, 2025) =
-* Improvement:
-   * Smart Tag Cursor Support: Smart tag values are now inserted at the current cursor position instead of the end of the text box.
-   * Post Filter Multi-Language Support: Post filtering now supports multi-language posts, categories, and tags.
-
-* Fixed:
-   * Thread Content Length Fix: Thread content is now properly trimmed to the maximum allowed length.
+* Smart tags go in at the cursor position. The post filter supports multi-language content. Threads text stays in the length limit.
 
 = v1.8.1 (November 27, 2025) =
-* Few minor bug fixes & improvements.
+* Small fixes and improvements.
 
 = v1.8.0 (November 24, 2025) =
-* Features:
-    * Hook: Action Hooks for Social Media Publishing. A total of 14 new action hooks have been added to enhance extensibility and automation in Bit Social.
-
-    * Each social media platform now has its own publish hook (bit_social_{platform}_post_publish) that fires after a post is published and returns post details (content, media, link, comment) and response details (account_name, account_id, post_url, status).
-    
-    * bit_social_all_platforms_post_publish fires once after publishing across all selected platforms and returns all combined platform post data.
+* New developer hooks: bit_social_{platform}_post_publish and bit_social_all_platforms_post_publish.
 
 = v1.7.3 (November 15, 2025) =
-* Fixed:
-    * SQL join error in the debug log when the group was empty.
+* Fixed an SQL error in the debug log for an empty group.
 
 = v1.7.2 (November 10, 2025) =
-* Fixed:
-    * Create Schedule: Posts are now published in a random order without duplicates, instead of following a fixed sequence.
-    
-= v1.7.1 (October 29, 2025) =
-* Fixed:
-    * WP Auto Post: Issue with auto-posting old draft posts after publishing has been resolved.
-    
-= v1.7.0 (September 29, 2025) =
-* Features:
-    * Smart tag: A new tag {product_sku} has been added, allowing you to dynamically display the SKU of your product.
-* Improvement:
-    * Pinterest title handling to ensure proper formatting and compatibility.
-    
-= v1.6.0 (September 22, 2025) =
-* Features:
-    * Smart tag: New advance smart tag {hashtags_[key_name]} for post tags, categories, and product tags. Also added {product_tags} and {product_link}.
-* Improvement:
-    * Product description now strips all HTML tags for cleaner output.
+* Random schedules no longer publish duplicate posts.
 
+= v1.7.1 (October 29, 2025) =
+* Fixed auto post for old drafts.
+
+= v1.7.0 (September 29, 2025) =
+* New smart tag {product_sku}. Better Pinterest titles.
+
+= v1.6.0 (September 22, 2025) =
+* New smart tags {hashtags_[key_name]}, {product_tags} and {product_link}. Product descriptions contain no HTML.
 
 = v1.5.5 (September 16, 2025) =
-* Improvement:
-   * LinkedIn posting by escaping unsupported special characters in content.
-   * Added support for WooCommerce product gallery images in the All Images smart tag.
+* LinkedIn special characters fixed. WooCommerce gallery images added to the All Images tag.
 
 = v1.5.4 (August 28, 2025) =
-* Fixed:
-   * Old schedules now sync correctly when a new platform is added, ensuring all templates stay updated across platforms
+* Old schedules sync when you add a new platform.
 
 = v1.5.3 (August 21, 2025) =
-* Feature:
-   * Action Hook: Added `bit_social_log_data` hook to track and extend schedule logs (ID, platform, status, and details).
+* New developer hook: bit_social_log_data.
 
 = v1.5.2 (August 20, 2025) =
-* Fixed:
-   * Plugin loading order to avoid conflicts between Free and Pro versions.
+* Fixed the load order of Free and Pro.
 
 = v1.5.1 (August 20, 2025) =
-* Improvement:
-   * Linkedin: Optimized LinkedIn link card posts to display correctly and improved handling of expired tokens to prevent posting errors.
-
+* Better LinkedIn link cards and expired token handling.
 
 = v1.5.0 (August 17, 2025) =
-
-* Integration:
-   * Threads: Create single and carousel posts with topic, and first comment for streamlined social media management!
+* New platform: Threads.
 
 = v1.4.4 (August 10, 2025) =
-
-* Fixed:
-   * Admin menu CSS conflicts: reset submenu position and hide screen meta links to fix third-party plugin issues.
-   * Popup issue: changelog popup no longer reappears after skipping.
+* Fixed admin menu style conflicts and the repeated changelog popup.
 
 = v1.4.3 (July 24, 2025) =
-
-* Improvement:
-   * Bluesky: Hashtags (e.g. #example) are now automatically detected and formatted according to Bluesky standards. Hyperlinks starting with http:// or https:// are also recognized and included as clickable links in the post content.
+* Bluesky hashtags and links are clickable.
 
 = v1.4.1 (July 17, 2025) =
-
-* Integration:
-    * Telegram: Send text messages, images, and clickable links directly to Telegram groups and channels
-* Improvement:
-   * Google Business Profile: Updated character limits — now supports 1,500 characters for the description.
+* New platform: Telegram. Google Business Profile supports 1,500 characters.
 
 = v1.4.0 (July 12, 2025) =
-
-* Features:
-    * Filter Hook: Developers can now customize post data using the bit_social_post_data filter.
+* New developer filter: bit_social_post_data.
 
 = v1.3.9 (July 03, 2025) =
-
-* Improvement:
-    * Localization: added localization support with language files and more translatable strings.
+* Added language files and more strings to translate.
 
 = v1.3.8 (June 30, 2025) =
-
-* Integration:
-    * Line : Send text messages, images, and clickable links directly to LINE groups and individual users — perfect for engaging your audience in real time!
+* New platform: Line.
 
 = v1.3.7 (June 05, 2025) =
-
-* Improvement:
-    * Bluesky: Improved handling of Bluesky API responses for external URL embeds by falling back to the original URL when some links return empty responses.
+* Better Bluesky link cards.
 
 = v1.3.6 (June 02, 2025) =
-
-* Improvement:
-    * Pinterest: switched to base64 for media upload to fix broken link issues and ensure faster, more reliable pin publishing.
+* More reliable Pinterest media upload.
 
 = v1.3.5 (May 18, 2025) =
-
-* Integration:
-    * Bluesky: Create posts with links, rich cards, single or multiple images, and  first comment!.
+* New platform: Bluesky.
 
 = v1.3.4 (April 24, 2025) =
-
-* Improvement:
-    * Localization: Added more strings to translate.
+* More strings to translate.
 
 = v1.3.3 (April 23, 2025) =
-
-* Integration:
-    * TikTok: Create posts with your authorized custom app — one-click connect coming soon!
-
-* Features:
-   * Re-Schedule Button: Allows you to modify and reschedule previously completed or missed schedules.
-   * Smart Tags: A new tag {post_excerpt_short_40} has been added, allowing you to dynamically shorten the length of your post excerpt to any specified number of characters.
-
+* New platform: TikTok. Added the Re-Schedule button and the {post_excerpt_short_40} tag.
 
 = v1.3.2 (March 29, 2025) =
-
-* Improvement:
-    * X (twitter): Verified and unverified account checks for posting.
-    * Trimmed post length for verified accounts.
-
-*Fixed
-   *X (twitter): unusual post link text trimming issue.
-
+* X checks verified accounts for the post length. Fixed the X link text.
 
 = v1.3.1 (March 12, 2025) =
-
-* Improvement:
-    * Wp Auto Post: Now detects AI to WordPress posts for seamless auto-posting.
-    * License Activation: Automatic for existing Multisite setups; new sites require manual connection. Users can now activate and deactivate plugin licenses directly from the support page.
-
+* Auto post supports AI to WordPress posts. Multisite license activation.
 
 = v1.3.0 (March 03, 2025) =
-
-* Improvement:
-    * Supports all custom post type's taxonomies (tags & category) in Smart Tag!
+* Smart tags support the taxonomies of all custom post types.
 
 = v1.2.9 (February 27, 2025) =
-
-* Improvement:
-    * Optimized log table data rendering for improved performance and user experience.
-    * Implemented log table filtering functionality for enhanced data navigation and accessibility.
+* Faster log table with filters.
 
 = v1.2.8 (February 22, 2025) =
-
-* Improvement:
-    * Instagram template: Trim Message.
+* Instagram messages are trimmed.
 
 = v1.2.7 (January 30, 2025) =
-
-* Improvement:
-    * Localization: Added more strings to translate.
+* More strings to translate.
 
 = v1.2.6 (January 07, 2025) =
-
-* Improvement:
-    * Localization: Added more strings to translate.
-    * Pinterest: Long title will be trimmed automatically.
-    * License: Activate or deactivate plugins from the support page.
+* Long Pinterest titles are trimmed. Manage the license on the support page.
 
 = v1.2.5 (December 30, 2024) =
+* New platform: Instagram.
 
-* Integration:
-   * Instagram: Create single and carousel posts with caption, and first comment for streamlined social media management!
-   
 = v1.2.3 (December 22, 2024) =
-
-* Improvement:
-   * Post content now displays with HTML entities decoded for improved readability and a better user experience!
+* Post content shows decoded HTML entities.
 
 = v1.2.2 (December 12, 2024) =
-
-* Fixed:
-   * Database migration issue
+* Fixed a database migration.
 
 = v1.2.1 (December 11, 2024) =
-
-* Improvement:
-   * Plugin layout style
+* Better layout style.
 
 = v1.2.0 (December 11, 2024) =
-
-* Improvement:
-   * Wp Post Schedule Account select
-   * Layout style
+* Better account selection in WP Post Schedule.
 
 = v1.1.9 (December 10, 2024) =
-
-* Features:
-   * Group: This feature allows multiple accounts to be organized into custom groups, making bulk posting and multi-account publishing easier and more efficient.
+* New feature: account groups.
 
 = v1.1.8 (December 01, 2024) =
-
-* Improvements:
-   * Wordpress post schedule
-
-* Fixed:
-   * Share Now draft post publish
+* Better post schedules. Fixed draft posts in Share Now.
 
 = v1.1.7 (November 21, 2024) =
-
-* Feature:
-   * Link: Share the post link on Pinterest.
-
-* Improvements:
-   * Pinterest media share
+* Pinterest link sharing and better media.
 
 = v1.1.6 (November 18, 2024) =
-
-* Improvements:
-   * Google business profile account connect
+* Better Google Business Profile connection.
 
 = v1.1.5 (November 14, 2024) =
-
-* Improvements:
-   * Sleep time overnight range support
-   * Post filter custom taxonomies support
-
-*Fixed:
-   *Media library style
+* Overnight sleep time and custom taxonomy filters. Fixed the media library style.
 
 = v1.1.4 (October 28, 2024) =
-
-* Others:
-   * Updated dependencies to latest versions
+* Updated dependencies.
 
 = v1.1.3 (October 23, 2024) =
-
-* Improvements:
-   * Account list response on account connect modal
-   * X (twitter) multiple redirect/callback url support
-
+* Better account list. X supports more than one callback URL.
 
 = v1.1.2 (October 15, 2024) =
-
-* Features:
-   * Integrate with MetaBox, Pods, ACF, JetEngine & all custom post types and custom fields plugins
-   * Integrate with Custom Post Type UI & Others
-   * Smart Tag Filter Hooks
-   * Auto Post Custom Delay Time
-
-* Improvements:
-   * Implemented a background process for auto posting to enhance performance and reduce UI delays.
-   * Smart Tags
-
+* Support for MetaBox, Pods, ACF, JetEngine and Custom Post Type UI. Auto post delay, background auto post and smart tag filter hooks.
 
 = v1.0.47 (October 07, 2024) =
-
-* Improvements:
-   * Social platform connect
-   * External cron enable 
-   * Added Google Business Profile call to action button in share now
-   * Smart tag post full content
-    
+* External cron, full post content tag and Google Business Profile action button.
 
 = v1.0.41 (September 30, 2024) =
+* Category and tag filters. Fixed the auto post delay.
 
-* Improvements:
-   * WP Schedule post filter categories and tags
-   
-* Fix:
-   * Auto post settings delay
-
-== Changelog ==
 = v1.0.39 (September 28, 2024) =
-* Features:
-   * Auto post settings delay
-
-* Improvements:
-   * Post content smart tags
-   * WP Schedule post filter
+* Auto post delay, content smart tags and a post filter.
 
 = v1.0.37 (September 23, 2024) =
-* Features:
-   * WooCommerce product post
-   * WooCommerce smart tags
+* WooCommerce product posts and smart tags.
 
 = v1.0.36 (September 21, 2024) =
-* Fixed:
-   * Internal bug fixes
-
-* Improvements:
-   * Facebook Connect (automatically connect your FB account without any credentials)
-   * WordPress 6.6.2 compatibility
-   * Code improvement and optimization
+* One-click Facebook connection. WordPress 6.6.2 support. Bug fixes.
 
 = v1.0.22 (September 10, 2024) =
-* Fixed:
-   * Internal bug fixes
+* Bug fixes.
 
 = v1.0.21 (July 16, 2024) =
-* Fixed:
-   * Auto post settings issue
-   * Missed schedule not removing cron event
-
-* Improvements:
-   * Close button on long filter
-   * Warning and notes to show information
-   * Delete button misplace on the log table
+* Fixed auto post settings and missed schedules. Small design improvements.
 
 = v1.0.20 (July 15, 2024) =
-* Feature:
-   * Reset button added on schedule modal to clear form.
-   * Filter tag added on the logs.
-
-* Fixed:
-   * On schedule and share now submit button not working!
-   * Log filter issue fixed!
-   * Schedule modal not closing!
-   * Js error on schedule modal!
-   * Schedule time mismatch issue!
-   * Account remains after deleting on wp auto post!
-   * Retry no working on linkedin log!
-
-* Improvements:
-   * Template ui change to improve user experience
-   * YouTube tutorial link added
-   * Notes added to multiple module improve ux
-   * Local time visibility improved
-   * Preview of social template changed
+* Log filter and schedule reset button. Fixed schedule, log and Share Now problems.
 
 = v1.0.19 (July 09, 2024) =
-* Fixed:
-   * Auto posting without enabling setting!
-   * Post interval taking negative value!
-   * Schedule modal not closing!
-   * Share now set up schedule starting time issue!
-
-* Improvements:
-   * Initial loading time decrease by reducing resource size!
-   * Loader on all switching button!
+* Faster page load. Fixed auto post, intervals and Share Now schedules.
 
 = v1.0.18 (July 08, 2024) =
-* Fixed: 
-   * LinkedIn feature image publishing issue!
-   * LinkedIn link card post doesn't contain thumbnail image!
-   * Immediate post after updating content on share now!
-   * Immediate post after updating content on schedule!
-
-* Improvements:
-   * Changes style in account
-   * Necessary documentation link added
-   * Added account connect to the share now, schedule and auto-post
+* Fixed LinkedIn images and posts that published immediately after an edit. More documentation links.
 
 = v1.0.17 (June 27, 2024) =
-* Fixed: 
-   * LinkedIn post not published automatically!
-   * Google Business Profile schedule issue!
+* Fixed LinkedIn auto post and Google Business Profile schedules.
 
 = v1.0.16 (June 26, 2024) =
-* Improvements:
-   * State of authorization systems handled more efficiently!
-   * Back button and notification added on authorization modal to improve user experience!
-   * Select account confirmation before enabling the auto post settings!
-* Fixed: 
-   * Auto post not working with or without feature image!
-   * One-Click connect was not working on the first time!
-   * On sub-directory WordPress site redirecting incorrectly!
+* Better account authorization. Fixed auto post, one-click connect and subdirectory redirects.
 
 = v1.0.15 (June 08, 2024) =
-* Integration:
-   * Discord integration added
-* Fixed: 
-   * Window close after clicking account button
-* Other: 
-   * State added to Tumblr integration
+* New platform: Discord.
 
 = v1.0.14 (June 06, 2024) =
-* Improvement: 
-   * Added notes and documentation links to enhance user experience.
-* Other: 
-   * Tested with WordPress version 6.5.4
-
+* More notes and documentation links. Tested with WordPress 6.5.4.
 
 = v1.0.13 (June 03, 2024) =
-* Integration:
-   * Pinterest integration added (Post, Link Card, Single Image)
-* Features: 
-   * Added a toast notification for auto-save operations.
+* New platform: Pinterest. Auto-save messages.
 
 = v1.0.12 (May 22, 2024) =
-* Integration:
-   * Google Business Profile  integration added (Post, Link Card, Single Image)
-* Others: 
-   * Added wp-telemetry package to collect some insights from users.
-
+* New platform: Google Business Profile. Added telemetry.
 
 = v1.0.11 (May 08, 2024) =
-* Integration
-   * Tumblr integration added (Post, Link Card, Single Image)
-* Feature:
-   * Added search option in specific post filter
-* Fix:
-   * Filter issues of categories and tags, pages, and media.
-   * Calendar scheduling post without any filter option.
-   * Social template page error for upcoming platforms.
-* Improvement: 
-   * Removed unnecessary frontend query.
-   * Optimized backend query and refactored code
+* New platform: Tumblr. Search in the post filter. Fixed filters, the calendar and templates.
 
 = v1.0.10 (March 13, 2024) =
-
-* Fix:
-   * Facebook custom app connect.
-   * Schedule post issue.
-* Improvement: 
-   * Share now single platform select.
+* Fixed the Facebook custom app and schedules.
 
 = v1.0.9 (March 04, 2024) =
-
-* Feature:
-   * Display accounts using a tree structure in auto post.
-   * Enable filtering of posts by selecting their titles in Schedule Modal.
-* Fix:
-   * Status complete when filter post are published in social Media.
-   * Solve Z-index issue.
-   * Auto-post functionality error.
-   * Addressed the issue with custom messages in the scheduling modal.
-   * Updated the next post Schedule timing.
-* Improvement: 
-   * Select platform from share now modal and style updated.
+* Account tree in auto post and post title filter. Fixed auto post and schedule times.
 
 = v1.0.8 (Feb 08, 2024) =
-* Feature: 
-   * Account active and disable globally
-* Fix:
-   * Share now media upload replaced with wp.media
-   * Account type issue, table deselect
-   * Schedule time & calender modal issue
-* Improvement: 
-   * Fetch account, show & sanitization
-   * Account removed from schedules
+* Turn accounts on or off. Fixed media upload, account types and the schedule calendar.
 
 = v1.0.7 (Jan 24, 2024) =
-* Fix: 
-   * Schedule table pagination
-   * Share Now table pagination
-   * Log table pagination
-   * JS warning
-  
+* Fixed page navigation in the tables.
+
 = v1.0.6 (Jan 23, 2024) =
-* Improvement: 
-   * Schedule crud ux improved
-* Fix: 
-   * Linkedin integration warring in backend fixed
-   * Share now status change bug fixed
-   * Schedule list not showing in calendar
+* Better schedule editing. Fixed LinkedIn, Share Now status and the calendar list.
 
 = v1.0.4 =
-* Improvement:
-   * LinkedIn authorization updated
-   * Schedule status not change issue fixed
-
+* Better LinkedIn authorization. Fixed the schedule status.
 
 = v1.0.0 =
-* Initial release
+* Initial release.
+
+The entries for version 1.9.0 and older are short. For all details, see the [full changelog](https://plugins.svn.wordpress.org/bit-social/tags/1.24.0/readme.txt).
