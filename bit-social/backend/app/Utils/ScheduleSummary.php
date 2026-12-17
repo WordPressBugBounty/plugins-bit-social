@@ -269,7 +269,6 @@ class ScheduleSummary
                 'post_status'         => 'any',
                 'post_type'           => 'any',
                 'posts_per_page'      => self::SPECIFIC_POST_LIMIT,
-                'suppress_filters'    => true,
                 'ignore_sticky_posts' => true,
             ]);
 

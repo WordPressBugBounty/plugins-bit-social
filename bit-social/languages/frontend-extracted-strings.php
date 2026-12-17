@@ -778,7 +778,7 @@ return [
 
     'Temperature' => __('Temperature', 'bit-social'),
 
-    'Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. GPT-6 models use a fixed temperature of 1.0.' => __('Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. GPT-6 models use a fixed temperature of 1.0.', 'bit-social'),
+    'Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. Only GPT-4 models let you change it. All other models use 1.0.' => __('Temperature controls how creative or predictable the AI’s response is: lower = predictable, higher = creative. Only GPT-4 models let you change it. All other models use 1.0.', 'bit-social'),
 
     'Image Size' => __('Image Size', 'bit-social'),
 
@@ -837,6 +837,20 @@ return [
     'You can find your API key in' => __('You can find your API key in', 'bit-social'),
 
     'settings' => __('settings', 'bit-social'),
+
+    'The test did not finish. Try again.' => __('The test did not finish. Try again.', 'bit-social'),
+
+    'Select a model, or type an OpenAI model ID, for example gpt-4.1-mini.' => __('Select a model, or type an OpenAI model ID, for example gpt-4.1-mini.', 'bit-social'),
+
+    'Model list' => __('Model list', 'bit-social'),
+
+    'Select or type a model' => __('Select or type a model', 'bit-social'),
+
+    'A model ID cannot contain spaces or special characters' => __('A model ID cannot contain spaces or special characters', 'bit-social'),
+
+    'OpenAI retired this model. Select or type a different model.' => __('OpenAI retired this model. Select or type a different model.', 'bit-social'),
+
+    'Test model' => __('Test model', 'bit-social'),
 
     'immediately' => __('immediately', 'bit-social'),
 
@@ -1035,9 +1049,9 @@ return [
 
     'Features' => __('Features', 'bit-social'),
 
-    'Fixed' => __('Fixed', 'bit-social'),
-
     'Improvements' => __('Improvements', 'bit-social'),
+
+    'Fixed' => __('Fixed', 'bit-social'),
 
     'More' => __('More', 'bit-social'),
 
@@ -1620,6 +1634,12 @@ return [
 
     'Other app' => __('Other app', 'bit-social'),
 
+    'Read, write and delete' => __('Read, write and delete', 'bit-social'),
+
+    'Read only' => __('Read only', 'bit-social'),
+
+    'Read and write' => __('Read and write', 'bit-social'),
+
     'Write' => __('Write', 'bit-social'),
 
     'Application Passwords are off on this site. AI apps can still sign in with OAuth.' => __('Application Passwords are off on this site. AI apps can still sign in with OAuth.', 'bit-social'),
@@ -1657,9 +1677,7 @@ return [
     /* translators: 1: placeholder value, 2: placeholder value */
     'Approved by %1$s on %2$s' => __('Approved by %1$s on %2$s', 'bit-social'),
 
-    'Read and write' => __('Read and write', 'bit-social'),
-
-    'Read only' => __('Read only', 'bit-social'),
+    'To give this app more access, disconnect it and connect it again.' => __('To give this app more access, disconnect it and connect it again.', 'bit-social'),
 
     'Access' => __('Access', 'bit-social'),
 
@@ -1670,7 +1688,7 @@ return [
     /* translators: %s: placeholder value */
     'Disconnect %s?' => __('Disconnect %s?', 'bit-social'),
 
-    'These settings apply to all connected apps.' => __('These settings apply to all connected apps.', 'bit-social'),
+    'These settings set the most that an app can do. An app keeps the access that you gave it when it connected. To give an app more access, disconnect it and connect it again.' => __('These settings set the most that an app can do. An app keeps the access that you gave it when it connected. To give an app more access, disconnect it and connect it again.', 'bit-social'),
 
     'Apps can publish and schedule posts, and change settings. If this is off, apps can only read.' => __('Apps can publish and schedule posts, and change settings. If this is off, apps can only read.', 'bit-social'),
 

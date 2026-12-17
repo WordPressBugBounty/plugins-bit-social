@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
-"POT-Creation-Date: Sun Dec 13 2026 10:47:27 GMT+0000 (Coordinated Universal "
+"POT-Creation-Date: Thu Dec 17 2026 10:39:27 GMT+0000 (Coordinated Universal "
 "Time)\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -1104,7 +1104,7 @@ msgstr ""
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterLogs.tsx:146
 #: frontend/src/pages/Logs/internals/FilterLogs/FilterTags.tsx:66
 #: frontend/src/pages/Logs/internals/runColumns.tsx:89
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:431
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:458
 msgid "Type"
 msgstr ""
 
@@ -1133,7 +1133,7 @@ msgstr ""
 #: frontend/src/pages/Logs/Logs.tsx:271
 #: frontend/src/pages/Schedules/internals/ScheduleCard.tsx:105
 #: frontend/src/pages/Schedules/internals/ScheduleList.tsx:408
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:57
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:72
 #: frontend/src/pages/ShareNow/ShareNowList.tsx:365
 msgid "Delete"
 msgstr ""
@@ -1294,7 +1294,7 @@ msgstr ""
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/LineTokenConnection.tsx:114
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/LoginConnection.tsx:79
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/TelegramBotConnection.tsx:69
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:257
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:272
 msgid "Connect %s"
 msgstr ""
 
@@ -1367,7 +1367,7 @@ msgstr ""
 #: frontend/src/pages/Accounts/shared/AccountLoaderSkeleton/AccountWarning.tsx:22
 #: frontend/src/pages/AiHub/ui/PlatformConnecModal.tsx:74
 #: frontend/src/pages/AiHub/ui/PlatformConnecModal.tsx:80
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:266
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:280
 msgid "Connect"
 msgstr ""
 
@@ -1397,8 +1397,8 @@ msgid "The server where you made the app."
 msgstr ""
 
 #: frontend/src/pages/Accounts/internals/AppConnectCard/ui/CustomConnection.tsx:200
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:198
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:200
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:213
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:215
 msgid "Server URL"
 msgstr ""
 
@@ -1761,7 +1761,8 @@ msgid "ID"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/AiPromptConfigsTable.tsx:119
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:129
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:110
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:52
 msgid "Model"
 msgstr ""
 
@@ -1818,114 +1819,114 @@ msgstr ""
 msgid "No prompt configs found!"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:86
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:186
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:218
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:75
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:168
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:200
 msgid "Auto"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:131
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:112
 msgid "Please select a model"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:136
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:117
 msgid "Select your model"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:142
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:124
 msgid "Temperature"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:159
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:141
 msgid ""
 "Temperature controls how creative or predictable the AI’s response is: "
-"lower = predictable, higher = creative. GPT-6 models use a fixed "
-"temperature of 1.0."
+"lower = predictable, higher = creative. Only GPT-4 models let you change "
+"it. All other models use 1.0."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:167
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:149
 msgid "Image Size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:168
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:150
 msgid "Please select an image size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:173
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:155
 msgid "Select image size"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:180
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:162
 msgid "Quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:181
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:163
 msgid "Please select quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:187
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:169
 msgid "Low"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:188
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:170
 msgid "Medium"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:189
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:171
 msgid "High"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:191
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:173
 msgid "Select quality"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:195
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:177
 msgid ""
 "Higher quality generates more detailed images but may take longer to "
 "process."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:200
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:182
 msgid "Output Format"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:208
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:190
 msgid "Select output format"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:214
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:196
 msgid "Background"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:219
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:201
 msgid "Opaque"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:222
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:204
 msgid "Transparent"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:226
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:208
 msgid "Select background"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:231
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:213
 msgid "Transparent background requires PNG or WebP format."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:232
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:214
 msgid "This model does not support a transparent background."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:237
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:219
 msgid "Keep image in media library"
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:244
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:226
 msgid "Image will be auto-deleted 5 minutes after posting."
 msgstr ""
 
-#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:245
+#: frontend/src/pages/AiHub/ui/OpenAiForm.tsx:227
 msgid "Image will be kept in the media library after posting."
 msgstr ""
 
@@ -1942,8 +1943,8 @@ msgid "Yes, Disconnect"
 msgstr ""
 
 #: frontend/src/pages/AiHub/ui/PlatformCard.tsx:72
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:340
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:345
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:362
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:367
 msgid "Disconnect"
 msgstr ""
 
@@ -1961,6 +1962,36 @@ msgstr ""
 
 #: frontend/src/pages/AiHub/ui/PlatformConnecModal.tsx:111
 msgid "settings"
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:30
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:49
+msgid "The test did not finish. Try again."
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:43
+msgid "Select a model, or type an OpenAI model ID, for example gpt-4.1-mini."
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:45
+msgid "Model list"
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:61
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:84
+msgid "Select or type a model"
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:63
+msgid "A model ID cannot contain spaces or special characters"
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:70
+msgid "OpenAI retired this model. Select or type a different model."
+msgstr ""
+
+#: frontend/src/pages/AiHub/ui/TextModelField.tsx:92
+msgid "Test model"
 msgstr ""
 
 #: frontend/src/pages/AutoPost/data/usePostDelayTypes.tsx:19
@@ -2384,54 +2415,57 @@ msgid "Click Here"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:10
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:28
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:45
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:109
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:170
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:195
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:220
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:287
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:322
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:358
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:388
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:406
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:38
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:56
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:73
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:137
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:198
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:223
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:248
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:315
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:350
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:386
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:416
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:434
 msgid "Features"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:16
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:51
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:69
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:88
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:100
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:122
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:134
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:148
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:161
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:183
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:208
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:247
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:275
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:305
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:328
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:344
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:364
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:377
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:395
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:420
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:432
-msgid "Fixed"
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:62
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:90
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:110
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:144
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:204
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:229
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:265
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:326
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:365
+msgid "Improvements"
 msgstr ""
 
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:34
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:62
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:82
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:24
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:44
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:79
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:97
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:116
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:128
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:150
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:162
 #: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:176
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:201
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:237
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:298
-#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:337
-msgid "Improvements"
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:189
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:211
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:236
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:275
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:303
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:333
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:356
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:372
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:392
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:405
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:423
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:448
+#: frontend/src/pages/Layout/ui/Header/internals/Changelog/data/changelogInfo.tsx:460
+msgid "Fixed"
 msgstr ""
 
 #: frontend/src/pages/Layout/ui/Header/MoreOptionButton.tsx:99
@@ -2659,7 +2693,7 @@ msgid "Retry every account that did not publish"
 msgstr ""
 
 #: frontend/src/pages/Logs/internals/runColumns.tsx:172
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:349
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:371
 msgid "Actions"
 msgstr ""
 
@@ -3373,7 +3407,7 @@ msgid "Please select an account"
 msgstr ""
 
 #: frontend/src/pages/Settings/data/mcpTools.ts:16
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:58
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:73
 msgid "Read"
 msgstr ""
 
@@ -3707,12 +3741,12 @@ msgid "Time"
 msgstr ""
 
 #: frontend/src/pages/Settings/mcp/McpActivityPanel.tsx:95
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:424
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:451
 msgid "Tool"
 msgstr ""
 
 #: frontend/src/pages/Settings/mcp/McpActivityPanel.tsx:97
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:320
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:334
 msgid "App"
 msgstr ""
 
@@ -3824,160 +3858,171 @@ msgstr ""
 msgid "Other app"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:59
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:66
+msgid "Read, write and delete"
+msgstr ""
+
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:67
+msgid "Read only"
+msgstr ""
+
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:68
+msgid "Read and write"
+msgstr ""
+
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:74
 msgid "Write"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:64
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:79
 msgid ""
 "Application Passwords are off on this site. AI apps can still sign in with "
 "OAuth."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:67
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:82
 msgid ""
 "AI apps need HTTPS to sign in. Turn on HTTPS before you connect an app on a "
 "live site."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:71
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:86
 msgid "Not used yet"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:174
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:189
 msgid "The URL is copied."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:174
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:189
 msgid "Copied."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:176
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:191
 msgid "Select the text and copy it."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:202
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:217
 msgid "Copy"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:226
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:241
 msgid "After you connect, approve the app on the sign-in screen of this site."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:227
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:242
 msgid "Turn on the MCP server to connect an app."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:229
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:244
 msgid "Connect an app"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:284
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:298
 msgid "All connected apps lose access at once."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:286
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:290
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:300
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:304
 msgid "Disconnect all"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:288
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:302
 msgid "Disconnect all apps?"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:295
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:309
 msgid "Disconnect an app to stop its access at once."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:296
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:310
 msgid ""
 "The server is off, so these apps cannot use it. Disconnect an app to remove "
 "its access."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:300
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:314
 msgid "Connected apps"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:313
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:327
 msgid "Approved by %1$s on %2$s"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:326
-msgid "Read and write"
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:346
+msgid "To give this app more access, disconnect it and connect it again."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:328
-msgid "Read only"
-msgstr ""
-
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:330
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:360
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:352
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:386
 msgid "Access"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:332
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:354
 msgid "Last used"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:338
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:360
 msgid "The app loses access at once."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:342
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:364
 msgid "Disconnect %s?"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:360
-msgid "These settings apply to all connected apps."
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:383
+msgid ""
+"These settings set the most that an app can do. An app keeps the access "
+"that you gave it when it connected. To give an app more access, disconnect "
+"it and connect it again."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:364
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:391
 msgid ""
 "Apps can publish and schedule posts, and change settings. If this is off, "
 "apps can only read."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:368
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:395
 msgid "Allow changes"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:375
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:402
 msgid ""
 "Apps can delete schedules, logs, groups and accounts. If this is off, apps "
 "cannot delete."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:379
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:406
 msgid "Allow deletes"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:387
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:414
 msgid "The app stops and asks you before it deletes."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:389
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:416
 msgid "Ask before each delete"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:396
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:423
 msgid "If this is off, apps see masked emails and login names."
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:398
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:425
 msgid "Show personal data"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:445
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:472
 #: frontend/src/pages/Settings/McpSettings.pro.tsx:84
 msgid "On"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:457
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:484
 msgid "What apps can do"
 msgstr ""
 
-#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:459
+#: frontend/src/pages/Settings/mcp/McpServerPanel.tsx:486
 msgid "%1$d of %2$d tools on"
 msgstr ""
 

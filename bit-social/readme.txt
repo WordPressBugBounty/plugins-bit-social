@@ -5,7 +5,7 @@ Tags: auto post, cross posting, auto share, social media automation, social medi
 Requires at least: 5.1
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.24.1
+Stable tag: 1.25.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -391,6 +391,19 @@ For solutions, read [Why your post publishing might fail](https://bit-social.com
 9. Post Scheduling Progress
 
 == Changelog ==
+
+= v1.25.0 (December 17, 2026) =
+* Features:
+   * AI Prompts (Pro): You can now type the ID of any OpenAI text model. Click Test model to make sure that the model works before you save the prompt.
+* Improvements:
+   * AI Prompts (Pro): New prompts now use gpt-6-luna. OpenAI stops gpt-4.1 and gpt-4.1-mini on January 14, 2027, so these models are no longer in the list. Your saved prompts keep them until you change the model.
+   * MCP Server (Pro): The MCP Server settings now show the access that each connected app has. An app keeps the access that it got when it connected.
+   * MCP Server (Pro): An AI app must now ask you before it publishes a post to all your accounts.
+* Fixed:
+   * AI Prompts (Pro): AI text from the GPT-6 models no longer fails after 30 seconds.
+   * AI Prompts (Pro): Saved prompts that use a model that OpenAI removed now use gpt-6-luna.
+   * MCP Server (Pro): AI apps can no longer save a schedule or a post with a wrong start time, post type or post ID.
+   * MCP Server (Pro): Schedules that an AI app saved with a wrong start time now show the date when the AI app created them. Before, the Schedules page showed "Invalid Date".
 
 = v1.24.1 (December 13, 2026) =
 * Features:
